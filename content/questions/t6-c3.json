@@ -1,0 +1,1439 @@
+[
+  {
+    "id": "T6-B13-0001",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số nào sau đây là số nguyên âm?",
+    "options": [
+      "$0$",
+      "$5$",
+      "$-7$",
+      "$+6$"
+    ],
+    "answer": 2,
+    "solution": "Các số $-1; -2; -3; \\ldots$ là các số nguyên âm. Vậy $-7$ là số nguyên âm.\nSố $0$ không là số nguyên dương, cũng không là số nguyên âm; $5$ và $+6$ là số nguyên dương.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "0 < 0",
+        "5 < 0",
+        "-7 < 0",
+        "6 < 0"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B13-0002",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "true_false",
+    "level": "nhan_biet",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$0$ là số nguyên dương",
+      "$0$ không là số nguyên âm",
+      "$-3 \\in \\mathbb{Z}$",
+      "$-3 \\in \\mathbb{N}$"
+    ],
+    "answer": [
+      false,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Sai: số $0$ không là số nguyên dương, cũng không là số nguyên âm.\nb) Đúng.\nc) Đúng: $-3$ là số nguyên âm nên thuộc tập hợp số nguyên $\\mathbb{Z}$.\nd) Sai: $-3$ không phải số tự nhiên.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "0 > 0",
+        "Not(0 < 0)",
+        "Contains(-3, Integers)",
+        "Contains(-3, Naturals0)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B13-0003",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Mùa đông ở một vùng, nhiệt độ trung bình tháng 1 là $25^\\circ\\mathrm{C}$ dưới $0^\\circ\\mathrm{C}$. Dùng số nguyên âm, nhiệt độ đó được viết là:",
+    "options": [
+      "$25^\\circ\\mathrm{C}$",
+      "$-25^\\circ\\mathrm{C}$",
+      "$+25^\\circ\\mathrm{C}$",
+      "$-2{,}5^\\circ\\mathrm{C}$"
+    ],
+    "answer": 1,
+    "solution": "Nhiệt độ dưới $0^\\circ\\mathrm{C}$ được biểu thị bằng số âm.\nVậy $25^\\circ\\mathrm{C}$ dưới $0^\\circ\\mathrm{C}$ được viết là $-25^\\circ\\mathrm{C}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B13-0004",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Rãnh Mariana sâu khoảng $10\\,971$ m dưới mực nước biển. Độ cao của rãnh Mariana (quy ước độ cao mực nước biển là $0$ m) là:",
+    "options": [
+      "$10\\,971$ m",
+      "$+10\\,971$ m",
+      "$-10\\,971$ m",
+      "$0$ m"
+    ],
+    "answer": 2,
+    "solution": "Độ cao dưới mực nước biển được biểu thị bằng số âm.\nVậy độ cao của rãnh Mariana là $-10\\,971$ m.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B13-0005",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Khẳng định nào sau đây đúng?",
+    "options": [
+      "$-12 < -15$",
+      "$-12 > -15$",
+      "$-12 = -15$",
+      "$-12 > 0$"
+    ],
+    "answer": 1,
+    "solution": "Vì $12 < 15$ nên $-12 > -15$ (nếu $a, b$ là hai số nguyên dương và $a > b$ thì $-a < -b$).\n$-12$ là số nguyên âm nên $-12 < 0$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "-12 < -15",
+        "-12 > -15",
+        "Eq(-12, -15)",
+        "-12 > 0"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B13-0006",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Sắp xếp các số $2; -4; 0; 5; -11; -3; 9$ theo thứ tự tăng dần, ta được:",
+    "options": [
+      "$0; 2; -3; -4; 5; 9; -11$",
+      "$-3; -4; -11; 0; 2; 5; 9$",
+      "$-11; -4; -3; 0; 2; 5; 9$",
+      "$9; 5; 2; 0; -3; -4; -11$"
+    ],
+    "answer": 2,
+    "solution": "Mọi số nguyên âm đều nhỏ hơn $0$, do đó nhỏ hơn mọi số nguyên dương.\nCác số nguyên âm: vì $11 > 4 > 3$ nên $-11 < -4 < -3$.\nThứ tự tăng dần: $-11; -4; -3; 0; 2; 5; 9$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B13-0007",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Trên trục số, điểm $-4$ nằm cách gốc $O$ bao nhiêu đơn vị?",
+    "options": null,
+    "answer": "4",
+    "solution": "Điểm $-4$ nằm bên trái gốc $O$ và cách $O$ một khoảng $4$ đơn vị.",
+    "source": "ai",
+    "verify": {
+      "expr": "Abs(-4)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B13-0008",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Xuất phát từ gốc $O$ trên trục số, di chuyển $5$ đơn vị theo chiều âm, ta đến điểm biểu diễn số nào?",
+    "options": null,
+    "answer": "-5",
+    "solution": "Chiều âm là chiều từ phải sang trái. Di chuyển $5$ đơn vị theo chiều âm từ gốc $O$ ta đến điểm $-5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "0 - 5"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B13-0009",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Trong tập hợp $\\{x \\in \\mathbb{Z} \\mid -5 < x \\le 2\\}$, những số lớn hơn $-1$ là:",
+    "options": [
+      "$-1; 0; 1; 2$",
+      "$0; 1; 2$",
+      "$0; 1$",
+      "$1; 2$"
+    ],
+    "answer": 1,
+    "solution": "$\\{x \\in \\mathbb{Z} \\mid -5 < x \\le 2\\} = \\{-4; -3; -2; -1; 0; 1; 2\\}$.\nCác số lớn hơn $-1$ là $0; 1; 2$ (số $-1$ không lớn hơn chính nó).",
+    "source": "ai",
+    "verify": {
+      "expr": "FiniteSet(0,1,2)",
+      "options": [
+        "FiniteSet(-1,0,1,2)",
+        "FiniteSet(0,1,2)",
+        "FiniteSet(0,1)",
+        "FiniteSet(1,2)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B13-0010",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tập hợp $A = \\{x \\in \\mathbb{Z} \\mid -2 \\le x < 4\\}$ có bao nhiêu phần tử?",
+    "options": null,
+    "answer": "6",
+    "solution": "$A = \\{-2; -1; 0; 1; 2; 3\\}$.\nVậy $A$ có $6$ phần tử.",
+    "source": "ai",
+    "verify": {
+      "expr": "3 - (-2) + 1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B13-0011",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Nhiệt độ trung bình tháng Giêng của ba thành phố: Moscow (Ma-xcơ-va) là $-9^\\circ\\mathrm{C}$, Saint Petersburg (Xanh Pê-téc-bua) là $-8^\\circ\\mathrm{C}$, Vladivostok (Vơ-la-đi-vô-xtốc) là $-12^\\circ\\mathrm{C}$. Thành phố nào lạnh nhất?",
+    "options": [
+      "Moscow",
+      "Saint Petersburg",
+      "Vladivostok",
+      "Moscow và Saint Petersburg lạnh như nhau"
+    ],
+    "answer": 2,
+    "solution": "Vì $12 > 9 > 8$ nên $-12 < -9 < -8$.\nNhiệt độ thấp nhất là $-12^\\circ\\mathrm{C}$ nên Vladivostok lạnh nhất.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B13-0012",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "true_false",
+    "level": "van_dung",
+    "content": "Một con kiến bò trên sợi dây (giống như trục số). Nếu nó đi được $4$ đơn vị theo chiều dương, ta nói kiến bò được $4$ đơn vị; nếu đi được $4$ đơn vị theo chiều âm, ta nói kiến bò được $-4$ đơn vị. Kiến A bò được $12$ đơn vị, kiến B bò được $-15$ đơn vị. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Kiến B bò được $15$ đơn vị theo chiều âm",
+      "$12 > -15$",
+      "Kiến A bò được quãng đường dài hơn kiến B",
+      "Nếu kiến C bò được $-12$ đơn vị thì quãng đường kiến C bò được bằng quãng đường kiến A bò được"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: theo quy ước, $-15$ đơn vị nghĩa là bò $15$ đơn vị theo chiều âm.\nb) Đúng: số nguyên dương lớn hơn mọi số nguyên âm.\nc) Sai: kiến A bò được quãng đường $12$ đơn vị, kiến B bò được quãng đường $15$ đơn vị, nên kiến B bò được quãng đường dài hơn. Dấu chỉ cho biết chiều, không phải độ dài quãng đường.\nd) Đúng: kiến C bò $12$ đơn vị theo chiều âm, kiến A bò $12$ đơn vị theo chiều dương; quãng đường đều là $12$ đơn vị, chỉ khác chiều.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        null,
+        "12 > -15",
+        "12 > 15",
+        null
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B13-0013",
+    "lesson_id": "t6-b13",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tìm số nguyên âm lớn nhất có hai chữ số.",
+    "options": null,
+    "answer": "-10",
+    "solution": "Các số nguyên âm có hai chữ số là $-10; -11; \\ldots; -99$.\nVì $10 < 11 < \\ldots < 99$ nên $-10 > -11 > \\ldots > -99$.\nVậy số nguyên âm lớn nhất có hai chữ số là $-10$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0001",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $(-28) + (-37)$.",
+    "options": null,
+    "answer": "-65",
+    "solution": "Cộng hai số nguyên âm: cộng phần số tự nhiên rồi đặt dấu $-$ trước kết quả.\n$(-28) + (-37) = -(28 + 37) = -65$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-28) + (-37)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0002",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số đối của $-5$ là:",
+    "options": [
+      "$-5$",
+      "$5$",
+      "$0$",
+      "$10$"
+    ],
+    "answer": 1,
+    "solution": "Muốn tìm số đối của một số, ta chỉ việc đổi dấu của nó.\nSố đối của $-5$ là $-(-5) = 5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "-(-5)",
+      "options": [
+        "-5",
+        "5",
+        "0",
+        "10"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0003",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $9 + (-5)$.",
+    "options": null,
+    "answer": "4",
+    "solution": "Cộng hai số nguyên khác dấu: $9 + (-5) = 9 - 5 = 4$ (do $9 > 5$).",
+    "source": "ai",
+    "verify": {
+      "expr": "9 + (-5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0004",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $(-12) + 9$.",
+    "options": null,
+    "answer": "-3",
+    "solution": "$(-12) + 9 = -(12 - 9) = -3$ (do $12 > 9$, kết quả mang dấu của $-12$).",
+    "source": "ai",
+    "verify": {
+      "expr": "(-12) + 9"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0005",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $203 + (-195)$.",
+    "options": null,
+    "answer": "8",
+    "solution": "$203 + (-195) = 203 - 195 = 8$.",
+    "source": "ai",
+    "verify": {
+      "expr": "203 + (-195)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0006",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $(-137) + 86$.",
+    "options": null,
+    "answer": "-51",
+    "solution": "$(-137) + 86 = -(137 - 86) = -51$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-137) + 86"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0007",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $(-5) - (-9)$.",
+    "options": null,
+    "answer": "4",
+    "solution": "Muốn trừ số nguyên $a$ cho số nguyên $b$, ta cộng $a$ với số đối của $b$.\n$(-5) - (-9) = (-5) + 9 = 4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-5) - (-9)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0008",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Với $a, b$ là các số nguyên, xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Tổng của hai số nguyên âm là một số nguyên âm",
+      "Tổng của hai số nguyên khác dấu luôn là một số nguyên dương",
+      "$-(-a) = a$",
+      "$a - b = a + (-b)$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: cộng hai số nguyên âm, ta cộng phần số tự nhiên rồi đặt dấu $-$ trước kết quả.\nb) Sai: chẳng hạn $(-12) + 9 = -3$ là số nguyên âm; $9 + (-9) = 0$.\nc) Đúng: số đối của $-a$ là $a$.\nd) Đúng: quy tắc trừ hai số nguyên.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "(-1) + (-1) < 0",
+        "(-12) + 9 > 0",
+        "Eq(-(-a), a)",
+        "Eq(a - b, a + (-b))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0009",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một chiếc tàu ngầm lặn theo phương thẳng đứng xuống điểm $A$ dưới đáy biển. Khi tàu đến điểm $B$ ở độ cao $-135$ m, máy đo cho biết tàu còn cách $A$ một khoảng $45$ m. Hỏi điểm $A$ nằm ở độ cao bao nhiêu mét?",
+    "options": null,
+    "answer": "-180",
+    "solution": "Điểm $A$ nằm thấp hơn $B$ là $45$ m, tức là tàu còn phải lặn thêm $45$ m.\nĐộ cao của $A$ là $(-135) + (-45) = -180$ (m).",
+    "source": "ai",
+    "verify": {
+      "expr": "(-135) + (-45)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0010",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một máy thăm dò đáy biển ngày hôm trước hoạt động ở độ cao $-946$ m (so với mực nước biển). Ngày hôm sau, người ta cho máy nổi lên $55$ m so với hôm trước. Hỏi ngày hôm sau máy hoạt động ở độ cao nào (đơn vị: m)?",
+    "options": null,
+    "answer": "-891",
+    "solution": "Nổi lên $55$ m nghĩa là độ cao tăng thêm $55$ m.\nĐộ cao mới: $(-946) + 55 = -(946 - 55) = -891$ (m).",
+    "source": "ai",
+    "verify": {
+      "expr": "(-946) + 55"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0011",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Nhiệt độ ban ngày ở đỉnh Mẫu Sơn (Lạng Sơn) vào một ngày mùa đông là $-3^\\circ\\mathrm{C}$. Nếu ban đêm nhiệt độ giảm thêm $5^\\circ\\mathrm{C}$ thì nhiệt độ ban đêm ở đó là bao nhiêu độ C?",
+    "options": null,
+    "answer": "-8",
+    "solution": "Giảm $5^\\circ\\mathrm{C}$ nghĩa là tăng $-5^\\circ\\mathrm{C}$.\nNhiệt độ ban đêm là $(-3) + (-5) = -8$ ($^\\circ\\mathrm{C}$).",
+    "source": "ai",
+    "verify": {
+      "expr": "(-3) + (-5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0012",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một ngày tại Paris có nhiệt độ là $-5^\\circ\\mathrm{C}$. Ngày hôm sau nhiệt độ tăng thêm $8^\\circ\\mathrm{C}$. Hỏi nhiệt độ ngày hôm sau là bao nhiêu độ C?",
+    "options": null,
+    "answer": "3",
+    "solution": "Nhiệt độ ngày hôm sau là $(-5) + 8 = 8 - 5 = 3$ ($^\\circ\\mathrm{C}$).",
+    "source": "ai",
+    "verify": {
+      "expr": "(-5) + 8"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0013",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính một cách hợp lí: $137 + (-40) + 2\\,020 + (-157)$.",
+    "options": null,
+    "answer": "1960",
+    "solution": "$137 + (-40) + 2\\,020 + (-157) = [137 + (-157)] + [(-40) + 2\\,020]$\n$= (-20) + 1\\,980 = 1\\,960$.",
+    "source": "ai",
+    "verify": {
+      "expr": "137 + (-40) + 2020 + (-157)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B14-0014",
+    "lesson_id": "t6-b14",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tính tổng tất cả các số nguyên $x$ thoả mãn $-25 \\le x \\le 27$.",
+    "options": null,
+    "answer": "53",
+    "solution": "Các số nguyên đó là $-25; -24; \\ldots; -1; 0; 1; \\ldots; 25; 26; 27$.\nGhép mỗi số với số đối của nó: $(-25) + 25 = 0$, $(-24) + 24 = 0$, …, $(-1) + 1 = 0$.\nTổng còn lại là $0 + 26 + 27 = 53$.",
+    "source": "ai",
+    "verify": {
+      "expr": "summation(k, (k, -25, 27))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0001",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Bỏ dấu ngoặc trong biểu thức $4 - (12 - 15)$, ta được:",
+    "options": [
+      "$4 - 12 - 15$",
+      "$4 + 12 - 15$",
+      "$4 - 12 + 15$",
+      "$4 + 12 + 15$"
+    ],
+    "answer": 2,
+    "solution": "Khi bỏ dấu ngoặc có dấu $-$ đằng trước, ta phải đổi dấu tất cả các số hạng trong ngoặc.\n$4 - (12 - 15) = 4 - 12 + 15$.",
+    "source": "ai",
+    "verify": {
+      "expr": "4 - (12 - 15)",
+      "options": [
+        "4 - 12 - 15",
+        "4 + 12 - 15",
+        "4 - 12 + 15",
+        "4 + 12 + 15"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0002",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Khi bỏ dấu ngoặc có dấu “$-$” đằng trước, ta phải:",
+    "options": [
+      "Giữ nguyên dấu của các số hạng trong ngoặc",
+      "Chỉ đổi dấu số hạng đầu tiên trong ngoặc",
+      "Đổi dấu tất cả các số hạng trong ngoặc",
+      "Chỉ đổi dấu các số hạng âm trong ngoặc"
+    ],
+    "answer": 2,
+    "solution": "Quy tắc dấu ngoặc: khi bỏ dấu ngoặc có dấu “$-$” đằng trước, ta phải đổi dấu tất cả các số hạng trong ngoặc: dấu “$+$” đổi thành “$-$” và dấu “$-$” đổi thành “$+$”.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0003",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Bỏ dấu ngoặc rồi tính: $(-385 + 210) + (385 - 217)$.",
+    "options": null,
+    "answer": "-7",
+    "solution": "$(-385 + 210) + (385 - 217) = -385 + 210 + 385 - 217$\n$= (-385 + 385) + (210 - 217) = 0 + (-7) = -7$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-385 + 210) + (385 - 217)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0004",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Bỏ dấu ngoặc rồi tính: $(72 - 1\\,956) - (-1\\,956 + 28)$.",
+    "options": null,
+    "answer": "44",
+    "solution": "$(72 - 1\\,956) - (-1\\,956 + 28) = 72 - 1\\,956 + 1\\,956 - 28$\n$= 72 - 28 + (-1\\,956 + 1\\,956) = 44$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(72 - 1956) - (-1956 + 28)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0005",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính một cách hợp lí: $12 + 13 + 14 - 15 - 16 - 17$.",
+    "options": null,
+    "answer": "-9",
+    "solution": "$12 + 13 + 14 - 15 - 16 - 17 = (12 - 15) + (13 - 16) + (14 - 17)$\n$= (-3) + (-3) + (-3) = -9$.",
+    "source": "ai",
+    "verify": {
+      "expr": "12 + 13 + 14 - 15 - 16 - 17"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0006",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính một cách hợp lí: $(35 - 17) - (25 - 7 + 22)$.",
+    "options": null,
+    "answer": "-22",
+    "solution": "$(35 - 17) - (25 - 7 + 22) = 35 - 17 - 25 + 7 - 22$\n$= (35 - 25) + (-17 + 7) - 22 = 10 - 10 - 22 = -22$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(35 - 17) - (25 - 7 + 22)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0007",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính một cách hợp lí: $21 - 22 + 23 - 24$.",
+    "options": null,
+    "answer": "-2",
+    "solution": "$21 - 22 + 23 - 24 = (21 - 22) + (23 - 24) = (-1) + (-1) = -2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "21 - 22 + 23 - 24"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0008",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính một cách hợp lí: $232 - (581 + 132 - 331)$.",
+    "options": null,
+    "answer": "-150",
+    "solution": "$232 - (581 + 132 - 331) = 232 - 581 - 132 + 331$\n$= (232 - 132) + (331 - 581) = 100 + (-250) = -150$.",
+    "source": "ai",
+    "verify": {
+      "expr": "232 - (581 + 132 - 331)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0009",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính giá trị của biểu thức $(23 + x) - (56 - x)$ với $x = 7$.",
+    "options": null,
+    "answer": "-19",
+    "solution": "$(23 + x) - (56 - x) = 23 + x - 56 + x$.\nVới $x = 7$: $23 + 7 - 56 + 7 = 37 - 56 = -19$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(23 + 7) - (56 - 7)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0010",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính giá trị của biểu thức $25 - x - (29 + y - 8)$ với $x = 13$, $y = 11$.",
+    "options": null,
+    "answer": "-20",
+    "solution": "$25 - x - (29 + y - 8) = 25 - x - 29 - y + 8$.\nVới $x = 13$, $y = 11$: $25 - 13 - 29 - 11 + 8 = -20$.",
+    "source": "ai",
+    "verify": {
+      "expr": "25 - 13 - (29 + 11 - 8)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0011",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính nhanh: $283 - 286 - 83 + 86$.",
+    "options": null,
+    "answer": "0",
+    "solution": "$283 - 286 - 83 + 86 = (283 - 83) - (286 - 86) = 200 - 200 = 0$.",
+    "source": "ai",
+    "verify": {
+      "expr": "283 - 286 - 83 + 86"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0012",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "true_false",
+    "level": "van_dung",
+    "content": "Với $a, b, c$ là các số nguyên, xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$a - b - c = a - (b + c)$",
+      "$-(a - b) = -a - b$",
+      "$a - (b - c) = a - b + c$",
+      "$-(-a + b) = a - b$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: $a - (b + c) = a - b - c$.\nb) Sai: $-(a - b) = -a + b$.\nc) Đúng: bỏ ngoặc có dấu $-$ đằng trước, đổi dấu $b$ thành $-b$ và $-c$ thành $+c$.\nd) Đúng: $-(-a + b) = a - b$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(a - b - c, a - (b + c))",
+        "Eq(-(a - b), -a - b)",
+        "Eq(a - (b - c), a - b + c)",
+        "Eq(-(-a + b), a - b)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B15-0013",
+    "lesson_id": "t6-b15",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tính tổng $S = 1 - 2 + 3 - 4 + 5 - 6 + \\ldots + 99 - 100$.",
+    "options": null,
+    "answer": "-50",
+    "solution": "Nhóm hai số hạng liên tiếp: $S = (1 - 2) + (3 - 4) + \\ldots + (99 - 100)$.\nCó $100 : 2 = 50$ nhóm, mỗi nhóm bằng $-1$.\nVậy $S = 50 \\cdot (-1) = -50$, tức là $S = -50$.",
+    "source": "ai",
+    "verify": {
+      "expr": "summation((-1)**(k+1)*k, (k, 1, 100))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0001",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $25 \\cdot (-4)$.",
+    "options": null,
+    "answer": "-100",
+    "solution": "Nhân hai số nguyên khác dấu: $25 \\cdot (-4) = -(25 \\cdot 4) = -100$.",
+    "source": "ai",
+    "verify": {
+      "expr": "25*(-4)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0002",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $(-10) \\cdot (-15)$.",
+    "options": null,
+    "answer": "150",
+    "solution": "Nhân hai số nguyên âm: $(-10) \\cdot (-15) = 10 \\cdot 15 = 150$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-10)*(-15)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0003",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Tích của hai số nguyên khác dấu luôn là:",
+    "options": [
+      "Một số nguyên dương",
+      "Số $0$",
+      "Một số nguyên âm",
+      "Một số tự nhiên"
+    ],
+    "answer": 2,
+    "solution": "Muốn nhân hai số nguyên khác dấu, ta nhân phần số tự nhiên của chúng rồi đặt dấu $-$ trước kết quả. Do đó tích của hai số nguyên khác dấu luôn là một số nguyên âm.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0004",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $(-12) \\cdot 12$.",
+    "options": null,
+    "answer": "-144",
+    "solution": "$(-12) \\cdot 12 = -(12 \\cdot 12) = -144$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-12)*12"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0005",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $137 \\cdot (-15)$.",
+    "options": null,
+    "answer": "-2055",
+    "solution": "$137 \\cdot (-15) = -(137 \\cdot 15) = -2\\,055$.",
+    "source": "ai",
+    "verify": {
+      "expr": "137*(-15)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0006",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $(-137) \\cdot (-15)$.",
+    "options": null,
+    "answer": "2055",
+    "solution": "$(-137) \\cdot (-15) = 137 \\cdot 15 = 2\\,055$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-137)*(-15)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0007",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Giá trị của tích $(-3) \\cdot (-5) \\cdot (-7)$ là:",
+    "options": [
+      "$105$",
+      "$-105$",
+      "$-15$",
+      "$15$"
+    ],
+    "answer": 1,
+    "solution": "$(-3) \\cdot (-5) = 15$; $15 \\cdot (-7) = -105$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-3)*(-5)*(-7)",
+      "options": [
+        "105",
+        "-105",
+        "-15",
+        "15"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0008",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính $a(b + c)$ khi $a = -2$, $b = 14$, $c = -4$.",
+    "options": null,
+    "answer": "-20",
+    "solution": "$a(b + c) = (-2) \\cdot [14 + (-4)] = (-2) \\cdot 10 = -20$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-2)*(14 + (-4))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0009",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Để quản lí chi tiêu, bạn Cao ghi các khoản chi bằng số nguyên âm. Cuối tháng, Cao thấy trong sổ có ba lần ghi $-15\\,000$ đồng. Tổng ba lần ghi đó bằng bao nhiêu?",
+    "options": null,
+    "answer": "-45000",
+    "solution": "Tổng ba lần ghi là $3 \\cdot (-15\\,000) = -45\\,000$ (đồng), nghĩa là Cao đã chi tất cả $45\\,000$ đồng.",
+    "source": "ai",
+    "verify": {
+      "expr": "3*(-15000)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0010",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "true_false",
+    "level": "van_dung",
+    "content": "Với $a$ là số nguyên, xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$(-1) \\cdot a = -a$",
+      "Tích của hai số nguyên âm là một số nguyên âm",
+      "$a \\cdot 0 = 0$",
+      "$(-5) \\cdot (-4) > 0$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng.\nb) Sai: tích của hai số nguyên cùng dấu luôn là số nguyên dương, chẳng hạn $(-2) \\cdot (-3) = 6$.\nc) Đúng: tích của một số nguyên với $0$ luôn bằng $0$.\nd) Đúng: $(-5) \\cdot (-4) = 20 > 0$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq((-1)*a, -a)",
+        "(-2)*(-3) < 0",
+        "Eq(a*0, 0)",
+        "(-5)*(-4) > 0"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0011",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính một cách hợp lí: $(-25) \\cdot 37 \\cdot (-4)$.",
+    "options": null,
+    "answer": "3700",
+    "solution": "$(-25) \\cdot 37 \\cdot (-4) = [(-25) \\cdot (-4)] \\cdot 37 = 100 \\cdot 37 = 3\\,700$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-25)*37*(-4)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0012",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính một cách hợp lí: $(-8) \\cdot (-125) \\cdot (-7)$.",
+    "options": null,
+    "answer": "-7000",
+    "solution": "$(-8) \\cdot (-125) \\cdot (-7) = [(-8) \\cdot (-125)] \\cdot (-7) = 1\\,000 \\cdot (-7) = -7\\,000$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-8)*(-125)*(-7)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B16-0013",
+    "lesson_id": "t6-b16",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Một bài thi có $20$ câu hỏi. Mỗi câu trả lời đúng được $5$ điểm, mỗi câu trả lời sai bị trừ $2$ điểm (tức là được $-2$ điểm). Bạn An trả lời tất cả $20$ câu và được $72$ điểm. Hỏi An trả lời đúng bao nhiêu câu?",
+    "options": null,
+    "answer": "16",
+    "solution": "Nếu An trả lời đúng cả $20$ câu thì được $20 \\cdot 5 = 100$ điểm.\nMỗi câu sai thay cho một câu đúng thì số điểm thay đổi $(-2) - 5 = -7$, tức là giảm $7$ điểm.\nSố điểm bị giảm là $100 - 72 = 28$, nên số câu sai là $28 : 7 = 4$.\nSố câu đúng là $20 - 4 = 16$. Thử lại: $16 \\cdot 5 + 4 \\cdot (-2) = 80 - 8 = 72$.",
+    "source": "ai",
+    "verify": {
+      "expr": "20 - (20*5 - 72)/7"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B17-0001",
+    "lesson_id": "t6-b17",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $297 : (-3)$.",
+    "options": null,
+    "answer": "-99",
+    "solution": "$297 : (-3) = -(297 : 3) = -99$ (thương của hai số khác dấu mang dấu $-$).",
+    "source": "ai",
+    "verify": {
+      "expr": "297/(-3)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B17-0002",
+    "lesson_id": "t6-b17",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $(-396) : (-12)$.",
+    "options": null,
+    "answer": "33",
+    "solution": "$(-396) : (-12) = 396 : 12 = 33$ (thương của hai số cùng dấu mang dấu $+$).",
+    "source": "ai",
+    "verify": {
+      "expr": "(-396)/(-12)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B17-0003",
+    "lesson_id": "t6-b17",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Tất cả các ước của $4$ là:",
+    "options": [
+      "$1; 2; 4$",
+      "$1; -1; 2; -2; 4; -4$",
+      "$-1; -2; -4$",
+      "$0; 4; -4$"
+    ],
+    "answer": 1,
+    "solution": "Các ước dương của $4$ là $1; 2; 4$.\nĐể tìm các ước của số nguyên $a$, ta tìm các ước dương của $a$ cùng với các số đối của chúng.\nVậy các ước của $4$ là $1; -1; 2; -2; 4; -4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "FiniteSet(1,-1,2,-2,4,-4)",
+      "options": [
+        "FiniteSet(1,2,4)",
+        "FiniteSet(1,-1,2,-2,4,-4)",
+        "FiniteSet(-1,-2,-4)",
+        "FiniteSet(0,4,-4)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B17-0004",
+    "lesson_id": "t6-b17",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $(-600) : 15$.",
+    "options": null,
+    "answer": "-40",
+    "solution": "$(-600) : 15 = -(600 : 15) = -40$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-600)/15"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B17-0005",
+    "lesson_id": "t6-b17",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Số nào sau đây là bội của $-7$?",
+    "options": [
+      "$-15$",
+      "$20$",
+      "$-14$",
+      "$6$"
+    ],
+    "answer": 2,
+    "solution": "$-14 = (-7) \\cdot 2$ nên $-14$ chia hết cho $-7$, do đó $-14$ là bội của $-7$.\n$-15$, $20$, $6$ không chia hết cho $-7$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "Eq(Mod(-15,7),0)",
+        "Eq(Mod(20,7),0)",
+        "Eq(Mod(-14,7),0)",
+        "Eq(Mod(6,7),0)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B17-0006",
+    "lesson_id": "t6-b17",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Số $-9$ có bao nhiêu ước (là số nguyên)?",
+    "options": null,
+    "answer": "6",
+    "solution": "Các ước dương của $-9$ (cũng là các ước dương của $9$) là $1; 3; 9$.\nCác ước của $-9$ là $1; -1; 3; -3; 9; -9$. Vậy có $6$ ước.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*divisor_count(9)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B17-0007",
+    "lesson_id": "t6-b17",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Có bao nhiêu bội của $4$ lớn hơn $-20$ và nhỏ hơn $20$?",
+    "options": null,
+    "answer": "9",
+    "solution": "Các bội của $4$ là $0; 4; -4; 8; -8; 12; -12; 16; -16; 20; -20; \\ldots$\nCác bội lớn hơn $-20$ và nhỏ hơn $20$ là $-16; -12; -8; -4; 0; 4; 8; 12; 16$.\nVậy có $9$ số.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*floor(19/4) + 1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B17-0008",
+    "lesson_id": "t6-b17",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$(-63) : 9 = -7$",
+      "$(-24) : (-8) = -3$",
+      "$135 : (-9) = -15$",
+      "$(-135) : (-9) = 15$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: hai số khác dấu, $63 : 9 = 7$, thương mang dấu $-$.\nb) Sai: hai số cùng dấu nên thương mang dấu $+$: $(-24) : (-8) = 3$.\nc) Đúng: $135 : 9 = 15$, thương mang dấu $-$.\nd) Đúng: hai số cùng dấu, thương là $15$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq((-63)/9, -7)",
+        "Eq((-24)/(-8), -3)",
+        "Eq(135/(-9), -15)",
+        "Eq((-135)/(-9), 15)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B17-0009",
+    "lesson_id": "t6-b17",
+    "grade": 6,
+    "type": "true_false",
+    "level": "van_dung",
+    "content": "Với $a, b$ là các số nguyên, $b \\ne 0$, xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Nếu $a$ là một bội của $b$ thì $-a$ cũng là một bội của $b$",
+      "Nếu $b$ là một ước của $a$ thì $-b$ cũng là một ước của $a$",
+      "$0$ là ước của mọi số nguyên",
+      "$-35$ là một bội của $-7$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: nếu $a = bq$ thì $-a = b \\cdot (-q)$.\nb) Đúng: nếu $a = bq$ thì $a = (-b) \\cdot (-q)$.\nc) Sai: số chia phải khác $0$, nên $0$ không là ước của số nguyên nào.\nd) Đúng: $-35 = (-7) \\cdot 5$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        null,
+        null,
+        null,
+        "Eq(Mod(-35, 7), 0)"
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B17-0010",
+    "lesson_id": "t6-b17",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho tập hợp $M = \\{x \\in \\mathbb{Z} \\mid x \\text{ chia hết cho } 4 \\text{ và } -16 \\le x < 20\\}$. Tính tổng các phần tử của $M$.",
+    "options": null,
+    "answer": "0",
+    "solution": "$M = \\{-16; -12; -8; -4; 0; 4; 8; 12; 16\\}$ (số $20$ không thuộc $M$ vì $x < 20$).\nGhép mỗi số với số đối của nó, tổng các phần tử của $M$ bằng $0$.",
+    "source": "ai",
+    "verify": {
+      "expr": "-16-12-8-4+0+4+8+12+16"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B17-0011",
+    "lesson_id": "t6-b17",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Hai số $30$ và $42$ có bao nhiêu ước chung (là số nguyên)?",
+    "options": null,
+    "answer": "8",
+    "solution": "Ư(30) gồm $\\pm 1; \\pm 2; \\pm 3; \\pm 5; \\pm 6; \\pm 10; \\pm 15; \\pm 30$; Ư(42) gồm $\\pm 1; \\pm 2; \\pm 3; \\pm 6; \\pm 7; \\pm 14; \\pm 21; \\pm 42$.\nCác ước chung là $1; -1; 2; -2; 3; -3; 6; -6$.\nVậy có $8$ ước chung.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*divisor_count(gcd(30, 42))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B17-0012",
+    "lesson_id": "t6-b17",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Có bao nhiêu số nguyên $x$ sao cho $x + 3$ là ước của $5$?",
+    "options": null,
+    "answer": "4",
+    "solution": "Các ước của $5$ là $1; -1; 5; -5$.\n$x + 3 = 1 \\Rightarrow x = -2$; $x + 3 = -1 \\Rightarrow x = -4$; $x + 3 = 5 \\Rightarrow x = 2$; $x + 3 = -5 \\Rightarrow x = -8$.\nVậy có $4$ số nguyên $x$ là $-8; -4; -2; 2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*divisor_count(5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]
