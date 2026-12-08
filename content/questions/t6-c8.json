@@ -1,0 +1,1291 @@
+[
+  {
+    "id": "T6-B32-0001",
+    "lesson_id": "t6-b32",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Điểm $M$ thuộc đường thẳng $d$ được kí hiệu là:",
+    "options": [
+      "$M \\notin d$",
+      "$M \\in d$",
+      "$d \\in M$",
+      "$M \\subset d$"
+    ],
+    "answer": 1,
+    "solution": "Điểm $M$ thuộc đường thẳng $d$, kí hiệu $M \\in d$. Điểm $N$ không thuộc đường thẳng $d$, kí hiệu $N \\notin d$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B32-0002",
+    "lesson_id": "t6-b32",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Qua hai điểm phân biệt $A$ và $B$ có bao nhiêu đường thẳng?",
+    "options": [
+      "Không có đường thẳng nào",
+      "Có đúng một đường thẳng",
+      "Có đúng hai đường thẳng",
+      "Có vô số đường thẳng"
+    ],
+    "answer": 1,
+    "solution": "Có một đường thẳng và chỉ một đường thẳng đi qua hai điểm phân biệt.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B32-0003",
+    "lesson_id": "t6-b32",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hai đường thẳng phân biệt có đúng một điểm chung được gọi là hai đường thẳng:",
+    "options": [
+      "Song song",
+      "Trùng nhau",
+      "Cắt nhau",
+      "Không có tên gọi"
+    ],
+    "answer": 2,
+    "solution": "Hai đường thẳng có đúng một điểm chung là hai đường thẳng cắt nhau; điểm chung đó là giao điểm.\nHai đường thẳng không có điểm chung nào là hai đường thẳng song song.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B32-0004",
+    "lesson_id": "t6-b32",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho ba điểm $A, B, C$ cùng thuộc đường thẳng $d$ và điểm $E$ không thuộc $d$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Ba điểm $A, B, C$ thẳng hàng",
+      "Ba điểm $A, B, E$ thẳng hàng",
+      "$E \\notin d$",
+      "Đường thẳng $AB$ trùng với đường thẳng $d$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: ba điểm cùng thuộc một đường thẳng thì thẳng hàng.\nb) Sai: đường thẳng đi qua $A$ và $B$ là $d$, mà $E$ không thuộc $d$ nên $A, B, E$ không thẳng hàng.\nc) Đúng.\nd) Đúng: chỉ có một đường thẳng đi qua hai điểm phân biệt $A, B$, đó là $d$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B32-0005",
+    "lesson_id": "t6-b32",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Hai đường thẳng phân biệt có thể có nhiều nhất bao nhiêu điểm chung?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "Vô số"
+    ],
+    "answer": 1,
+    "solution": "Nếu hai đường thẳng có hai điểm chung phân biệt thì chúng trùng nhau (vì qua hai điểm phân biệt chỉ có một đường thẳng).\nVậy hai đường thẳng phân biệt có nhiều nhất $1$ điểm chung (khi chúng cắt nhau).",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B32-0006",
+    "lesson_id": "t6-b32",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho bốn điểm $A, B, C, D$ trong đó không có ba điểm nào thẳng hàng. Vẽ các đường thẳng đi qua hai trong bốn điểm đó. Có tất cả bao nhiêu đường thẳng?",
+    "options": null,
+    "answer": "6",
+    "solution": "Các đường thẳng là $AB, AC, AD, BC, BD, CD$.\nVậy có $6$ đường thẳng.",
+    "source": "ai",
+    "verify": {
+      "expr": "4*3/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B32-0007",
+    "lesson_id": "t6-b32",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho đường thẳng $a$ và đường thẳng $b$ không có điểm chung nào. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$a$ và $b$ cắt nhau",
+      "$a$ và $b$ song song",
+      "$a$ và $b$ trùng nhau",
+      "$a$ và $b$ có một giao điểm"
+    ],
+    "answer": 1,
+    "solution": "Hai đường thẳng không có điểm chung nào là hai đường thẳng song song.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B32-0008",
+    "lesson_id": "t6-b32",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho năm điểm trong đó không có ba điểm nào thẳng hàng. Vẽ các đường thẳng đi qua từng cặp điểm. Có tất cả bao nhiêu đường thẳng?",
+    "options": null,
+    "answer": "10",
+    "solution": "Mỗi điểm nối với $4$ điểm còn lại tạo thành $4$ đường thẳng; có $5$ điểm nên được $5 \\cdot 4 = 20$ đường thẳng.\nMỗi đường thẳng được đếm hai lần (ví dụ $AB$ và $BA$), nên số đường thẳng là $20 : 2 = 10$.",
+    "source": "ai",
+    "verify": {
+      "expr": "5*4/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B32-0009",
+    "lesson_id": "t6-b32",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho bốn điểm $A, B, C, D$ trong đó ba điểm $A, B, C$ thẳng hàng và điểm $D$ không thuộc đường thẳng $AB$. Có bao nhiêu đường thẳng đi qua ít nhất hai trong bốn điểm đó?",
+    "options": null,
+    "answer": "4",
+    "solution": "Ba điểm $A, B, C$ cùng nằm trên một đường thẳng, đó là $1$ đường thẳng.\nĐiểm $D$ nối với mỗi điểm $A, B, C$ cho $3$ đường thẳng $DA, DB, DC$ (phân biệt vì $D$ không thuộc đường thẳng $AB$).\nTổng cộng có $1 + 3 = 4$ đường thẳng.",
+    "source": "ai",
+    "verify": {
+      "expr": "1 + 3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B32-0010",
+    "lesson_id": "t6-b32",
+    "grade": 6,
+    "type": "true_false",
+    "level": "van_dung",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Hai đường thẳng phân biệt thì hoặc cắt nhau, hoặc song song",
+      "Hai đường thẳng có hai điểm chung phân biệt thì trùng nhau",
+      "Ba điểm bất kì luôn thẳng hàng",
+      "Có vô số đường thẳng đi qua một điểm"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: hai đường thẳng phân biệt có $1$ điểm chung (cắt nhau) hoặc không có điểm chung (song song).\nb) Đúng: qua hai điểm phân biệt chỉ có một đường thẳng.\nc) Sai: chẳng hạn ba đỉnh của một tam giác không thẳng hàng.\nd) Đúng.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B32-0011",
+    "lesson_id": "t6-b32",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho $10$ điểm trong đó không có ba điểm nào thẳng hàng. Vẽ các đường thẳng đi qua từng cặp điểm. Có tất cả bao nhiêu đường thẳng?",
+    "options": null,
+    "answer": "45",
+    "solution": "Mỗi điểm nối với $9$ điểm còn lại; $10$ điểm cho $10 \\cdot 9 = 90$ lần nối.\nMỗi đường thẳng được đếm hai lần nên có $90 : 2 = 45$ đường thẳng.",
+    "source": "ai",
+    "verify": {
+      "expr": "10*9/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B33-0001",
+    "lesson_id": "t6-b33",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cho ba điểm $A, B, C$ thẳng hàng, điểm $B$ nằm giữa hai điểm $A$ và $C$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "Hai điểm $A$ và $C$ nằm cùng phía đối với điểm $B$",
+      "Hai điểm $A$ và $B$ nằm khác phía đối với điểm $C$",
+      "Hai điểm $A$ và $C$ nằm khác phía đối với điểm $B$",
+      "Điểm $A$ nằm giữa hai điểm $B$ và $C$"
+    ],
+    "answer": 2,
+    "solution": "$B$ nằm giữa $A$ và $C$ nên $A$ và $C$ nằm khác phía đối với $B$; $A$ và $B$ nằm cùng phía đối với $C$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B33-0002",
+    "lesson_id": "t6-b33",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Điểm $O$ nằm trên đường thẳng $xy$. Hai tia $Ox$ và $Oy$ được gọi là:",
+    "options": [
+      "Hai tia trùng nhau",
+      "Hai tia đối nhau",
+      "Hai đường thẳng",
+      "Hai đoạn thẳng"
+    ],
+    "answer": 1,
+    "solution": "Điểm $O$ chia đường thẳng $xy$ thành hai phần; hai tia $Ox$ và $Oy$ là hai tia đối nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B33-0003",
+    "lesson_id": "t6-b33",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho ba điểm $A, B, C$ thẳng hàng theo thứ tự đó trên đường thẳng $xy$ ($x, A, B, C, y$ theo thứ tự từ trái sang phải). Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Tia $BA$ và tia $BC$ là hai tia đối nhau",
+      "Tia $AB$ và tia $AC$ là hai tia trùng nhau",
+      "Tia $Ax$ và tia $AC$ là hai tia đối nhau",
+      "Điểm $C$ thuộc tia $BA$"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $B$ nằm giữa $A$ và $C$, hai tia $BA$ và $BC$ có chung gốc $B$ và tạo thành đường thẳng.\nb) Đúng: hai tia $AB$ và $AC$ chung gốc $A$, cùng hướng về phía $y$.\nc) Đúng: tia $Ax$ hướng về phía $x$, tia $AC$ hướng về phía $y$.\nd) Sai: $C$ nằm khác phía với $A$ đối với $B$ nên $C$ không thuộc tia $BA$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B33-0004",
+    "lesson_id": "t6-b33",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Điểm $B$ thuộc tia $Am$ ($B$ khác $A$). Khi đó tia $Am$ còn được gọi là:",
+    "options": [
+      "Tia $BA$",
+      "Tia $AB$",
+      "Tia $mA$",
+      "Tia $Bm$"
+    ],
+    "answer": 1,
+    "solution": "Khi điểm $B$ thuộc tia $Am$ thì tia $Am$ còn được gọi là tia $AB$ (gốc $A$ viết trước).",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B33-0005",
+    "lesson_id": "t6-b33",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Trên đường thẳng $xy$ lấy ba điểm $A, B, C$ phân biệt. Có bao nhiêu tia có gốc là một trong ba điểm đó và nằm trên đường thẳng $xy$?",
+    "options": null,
+    "answer": "6",
+    "solution": "Mỗi điểm trên đường thẳng là gốc của đúng hai tia đối nhau nằm trên đường thẳng đó.\nBa điểm cho $3 \\cdot 2 = 6$ tia (các tia có gốc khác nhau là các tia khác nhau).",
+    "source": "ai",
+    "verify": {
+      "expr": "3*2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B33-0006",
+    "lesson_id": "t6-b33",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho bốn điểm $A, B, C, D$ thẳng hàng theo thứ tự đó. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Điểm $B$ nằm giữa hai điểm $A$ và $D$",
+      "Hai điểm $C$ và $D$ nằm cùng phía đối với điểm $A$",
+      "Hai điểm $A$ và $D$ nằm cùng phía đối với điểm $C$",
+      "Điểm $C$ nằm giữa hai điểm $B$ và $D$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng. b) Đúng: $C$ và $D$ đều nằm bên phải $A$.\nc) Sai: $C$ nằm giữa $A$ và $D$ nên $A$ và $D$ nằm khác phía đối với $C$.\nd) Đúng.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B33-0007",
+    "lesson_id": "t6-b33",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Khi xảy ra nhật thực, Mặt Trăng nằm giữa Mặt Trời và Trái Đất trên một đường thẳng. Khẳng định nào sau đây đúng?",
+    "options": [
+      "Mặt Trời và Mặt Trăng nằm khác phía đối với Trái Đất",
+      "Mặt Trời và Trái Đất nằm khác phía đối với Mặt Trăng",
+      "Trái Đất nằm giữa Mặt Trời và Mặt Trăng",
+      "Mặt Trời nằm giữa Trái Đất và Mặt Trăng"
+    ],
+    "answer": 1,
+    "solution": "Mặt Trăng nằm giữa Mặt Trời và Trái Đất nên Mặt Trời và Trái Đất nằm khác phía đối với Mặt Trăng.\nĐồng thời Mặt Trời và Mặt Trăng nằm cùng phía đối với Trái Đất.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B33-0008",
+    "lesson_id": "t6-b33",
+    "grade": 6,
+    "type": "true_false",
+    "level": "van_dung",
+    "content": "Cho hai tia $Ox$ và $Oy$ đối nhau. Lấy điểm $A$ thuộc tia $Ox$, điểm $B$ thuộc tia $Oy$ ($A, B$ khác $O$). Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Điểm $O$ nằm giữa hai điểm $A$ và $B$",
+      "Hai tia $OA$ và $OB$ đối nhau",
+      "Hai điểm $A$ và $B$ nằm cùng phía đối với điểm $O$",
+      "Tia $OA$ trùng với tia $Ox$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: $A$ và $B$ thuộc hai tia đối nhau gốc $O$ nên $O$ nằm giữa $A$ và $B$.\nb) Đúng: tia $OA$ là tia $Ox$, tia $OB$ là tia $Oy$.\nc) Sai: $A$ và $B$ nằm khác phía đối với $O$.\nd) Đúng.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B33-0009",
+    "lesson_id": "t6-b33",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Trên đường thẳng lấy $4$ điểm phân biệt. Có bao nhiêu cặp tia đối nhau có gốc là một trong bốn điểm đó?",
+    "options": null,
+    "answer": "4",
+    "solution": "Mỗi điểm là gốc của đúng một cặp tia đối nhau nằm trên đường thẳng.\nBốn điểm cho $4$ cặp tia đối nhau.",
+    "source": "ai",
+    "verify": {
+      "expr": "4"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B33-0010",
+    "lesson_id": "t6-b33",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung_cao",
+    "content": "Cho hai điểm phân biệt $A$ và $B$. Hình gồm điểm $A$ và tất cả các điểm nằm khác phía với điểm $B$ đối với điểm $A$ (trên đường thẳng $AB$) là:",
+    "options": [
+      "Tia $AB$",
+      "Tia đối của tia $AB$",
+      "Đoạn thẳng $AB$",
+      "Đường thẳng $AB$"
+    ],
+    "answer": 1,
+    "solution": "Các điểm nằm khác phía với $B$ đối với $A$ cùng với điểm $A$ tạo thành một tia gốc $A$ hướng ngược phía với $B$.\nĐó là tia đối của tia $AB$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B34-0001",
+    "lesson_id": "t6-b34",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Đoạn thẳng $AB$ là hình gồm:",
+    "options": [
+      "Hai điểm $A$ và $B$",
+      "Điểm $A$, điểm $B$ và tất cả các điểm nằm giữa $A$ và $B$",
+      "Tất cả các điểm nằm giữa $A$ và $B$ (không kể $A$, $B$)",
+      "Đường thẳng đi qua $A$ và $B$"
+    ],
+    "answer": 1,
+    "solution": "Đoạn thẳng $AB$ là hình gồm hai điểm $A$, $B$ và tất cả các điểm nằm giữa $A$ và $B$. Hai điểm $A$, $B$ là hai đầu mút.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B34-0002",
+    "lesson_id": "t6-b34",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Cho ba điểm $A, B, C$ không thẳng hàng. Có bao nhiêu đoạn thẳng có hai đầu mút là hai trong ba điểm đó?",
+    "options": null,
+    "answer": "3",
+    "solution": "Các đoạn thẳng là $AB, BC, CA$.\nVậy có $3$ đoạn thẳng.",
+    "source": "ai",
+    "verify": {
+      "expr": "3*2/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B34-0003",
+    "lesson_id": "t6-b34",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho $AB = 23$ mm, $CD = 4$ cm, $EG = 2{,}3$ cm. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$AB = EG$",
+      "$AB < CD$",
+      "$CD < EG$",
+      "Khoảng cách giữa hai điểm $C$ và $D$ là $40$ mm"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "Đổi $4$ cm $= 40$ mm; $2{,}3$ cm $= 23$ mm.\na) Đúng: $AB = EG = 23$ mm.\nb) Đúng: $23 < 40$.\nc) Sai: $CD = 40$ mm $> EG = 23$ mm.\nd) Đúng.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(23, Rational('2.3')*10)",
+        "23 < 40",
+        "40 < 23",
+        "Eq(4*10, 40)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B34-0004",
+    "lesson_id": "t6-b34",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Điểm $M$ nằm giữa hai điểm $A$ và $B$, biết $AM = 20$ cm, $MB = 4$ cm. Tính độ dài đoạn thẳng $AB$ (đơn vị: cm).",
+    "options": null,
+    "answer": "24",
+    "solution": "$M$ nằm giữa $A$ và $B$ nên $AB = AM + MB = 20 + 4 = 24$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "20 + 4"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B34-0005",
+    "lesson_id": "t6-b34",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Điểm $C$ nằm giữa hai điểm $A$ và $B$, biết $AB = 9$ cm, $AC = 5$ cm. Tính độ dài đoạn thẳng $CB$ (đơn vị: cm).",
+    "options": null,
+    "answer": "4",
+    "solution": "$C$ nằm giữa $A$ và $B$ nên $AC + CB = AB$.\n$CB = AB - AC = 9 - 5 = 4$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "9 - 5"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B34-0006",
+    "lesson_id": "t6-b34",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho bốn điểm $A, B, C, D$ trong đó không có ba điểm nào thẳng hàng. Có bao nhiêu đoạn thẳng có hai đầu mút là hai trong bốn điểm đó?",
+    "options": null,
+    "answer": "6",
+    "solution": "Các đoạn thẳng: $AB, AC, AD, BC, BD, CD$. Vậy có $6$ đoạn thẳng.",
+    "source": "ai",
+    "verify": {
+      "expr": "4*3/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B34-0007",
+    "lesson_id": "t6-b34",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Có $5$ hòn đảo $A, B, C, D, E$, trong đó không có ba đảo nào thẳng hàng. Người ta đã xây một cây cầu nối hai đảo $A$ và $B$ (biểu thị bởi đoạn thẳng $AB$). Muốn giữa hai đảo bất kì đều có một cây cầu nối trực tiếp (mỗi cây cầu chỉ nối hai đảo với nhau), phải xây thêm bao nhiêu cây cầu nữa?",
+    "options": null,
+    "answer": "9",
+    "solution": "Mỗi cây cầu ứng với một đoạn thẳng có hai đầu mút là hai trong năm điểm $A, B, C, D, E$.\nSố đoạn thẳng: mỗi điểm nối với $4$ điểm còn lại, $5 \\cdot 4 = 20$, mỗi đoạn được đếm hai lần nên có $20 : 2 = 10$ đoạn thẳng.\nĐã có cầu $AB$, nên cần xây thêm $10 - 1 = 9$ cây cầu.",
+    "source": "ai",
+    "verify": {
+      "expr": "5*4/2 - 1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B34-0008",
+    "lesson_id": "t6-b34",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Trên tia $Ox$ lấy hai điểm $A$ và $B$ sao cho $OA = 3$ cm, $OB = 7$ cm (khi đó điểm $A$ nằm giữa $O$ và $B$). Tính độ dài đoạn thẳng $AB$ (đơn vị: cm).",
+    "options": null,
+    "answer": "4",
+    "solution": "$A$ và $B$ cùng thuộc tia $Ox$ và $OA < OB$ nên $A$ nằm giữa $O$ và $B$.\n$OA + AB = OB$, suy ra $AB = 7 - 3 = 4$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "7 - 3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B34-0009",
+    "lesson_id": "t6-b34",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Điểm $O$ nằm giữa hai điểm $A$ và $B$, biết $OA = 2{,}5$ cm và $OB = 3{,}5$ cm. Tính độ dài đoạn thẳng $AB$ (đơn vị: cm).",
+    "options": null,
+    "answer": "6",
+    "solution": "$O$ nằm giữa $A$ và $B$ nên $AB = OA + OB = 2{,}5 + 3{,}5 = 6$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('2.5') + Rational('3.5')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B34-0010",
+    "lesson_id": "t6-b34",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Trên một đường thẳng lấy $6$ điểm phân biệt. Có bao nhiêu đoạn thẳng có hai đầu mút là hai trong sáu điểm đó?",
+    "options": null,
+    "answer": "15",
+    "solution": "Mỗi điểm là đầu mút chung của $5$ đoạn thẳng nối với $5$ điểm còn lại: $6 \\cdot 5 = 30$.\nMỗi đoạn thẳng được đếm hai lần nên có $30 : 2 = 15$ đoạn thẳng.",
+    "source": "ai",
+    "verify": {
+      "expr": "6*5/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B35-0001",
+    "lesson_id": "t6-b35",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Điểm $I$ là trung điểm của đoạn thẳng $AB$ nếu:",
+    "options": [
+      "$IA = IB$",
+      "$I$ nằm giữa $A$ và $B$",
+      "$I$ nằm giữa $A$, $B$ và $IA = IB$",
+      "$IA + IB = AB$"
+    ],
+    "answer": 2,
+    "solution": "Nếu điểm $I$ nằm giữa hai điểm $A$ và $B$ sao cho $IA = IB$ thì $I$ là trung điểm của đoạn thẳng $AB$.\nChỉ có $IA = IB$ chưa đủ (điểm $I$ có thể không nằm trên đoạn $AB$); chỉ nằm giữa cũng chưa đủ.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B35-0002",
+    "lesson_id": "t6-b35",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Cho đoạn thẳng $AB = 4$ cm, $M$ là trung điểm của $AB$. Tính độ dài $AM$ (đơn vị: cm).",
+    "options": null,
+    "answer": "2",
+    "solution": "$AM = MB = \\dfrac{AB}{2} = \\dfrac{4}{2} = 2$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "4/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B35-0003",
+    "lesson_id": "t6-b35",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một thanh gỗ dài $3$ m được dùng để làm bập bênh. Điểm gắn trục phải là trung điểm của thanh gỗ. Điểm gắn trục cách hai đầu thanh gỗ bao nhiêu mét?",
+    "options": null,
+    "answer": "1,5",
+    "solution": "Điểm gắn trục là trung điểm của thanh gỗ nên cách mỗi đầu $3 : 2 = 1{,}5$ (m).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(3,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B35-0004",
+    "lesson_id": "t6-b35",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính độ dài đoạn thẳng $AB$ nếu trung điểm $I$ của đoạn thẳng $AB$ nằm cách mút $A$ một khoảng bằng $4{,}5$ cm (đơn vị: cm).",
+    "options": null,
+    "answer": "9",
+    "solution": "$I$ là trung điểm của $AB$ nên $AB = 2 \\cdot AI = 2 \\cdot 4{,}5 = 9$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "2*Rational('4.5')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B35-0005",
+    "lesson_id": "t6-b35",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một xe chạy với vận tốc không đổi trên quãng đường thẳng dài $100$ km từ $A$ đến $B$ hết $2$ giờ. Sau $1$ giờ, xe cách $A$ bao nhiêu ki-lô-mét?",
+    "options": null,
+    "answer": "50",
+    "solution": "Sau $1$ giờ (một nửa thời gian), xe đi được một nửa quãng đường, tức là xe ở trung điểm của đoạn $AB$.\nXe cách $A$: $100 : 2 = 50$ (km).",
+    "source": "ai",
+    "verify": {
+      "expr": "100/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B35-0006",
+    "lesson_id": "t6-b35",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho đoạn thẳng $AB = 6$ cm và điểm $M$ là trung điểm của $AB$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$MA = MB = 3$ cm",
+      "$M$ nằm giữa $A$ và $B$",
+      "Mỗi đoạn thẳng có đúng một trung điểm",
+      "$AM = AB$"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $MA = MB = 6 : 2 = 3$ (cm).\nb) Đúng theo định nghĩa trung điểm.\nc) Đúng.\nd) Sai: $AM = 3$ cm $\\ne 6$ cm.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(6/2, 3)",
+        null,
+        null,
+        "Eq(3, 6)"
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B35-0007",
+    "lesson_id": "t6-b35",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho đoạn thẳng $PQ$ dài $12$ đơn vị. Gọi $E$ là trung điểm của $PQ$ và $F$ là trung điểm của $PE$. Tính độ dài đoạn thẳng $EF$.",
+    "options": null,
+    "answer": "3",
+    "solution": "$E$ là trung điểm của $PQ$ nên $PE = 12 : 2 = 6$.\n$F$ là trung điểm của $PE$ nên $EF = 6 : 2 = 3$ (đơn vị).",
+    "source": "ai",
+    "verify": {
+      "expr": "12/2/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B35-0008",
+    "lesson_id": "t6-b35",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Vòng quay mặt trời có điểm cao nhất là $60$ m, điểm thấp nhất là $6$ m (so với mặt đất). Trục của vòng quay là trung điểm của đoạn thẳng nối điểm cao nhất và điểm thấp nhất. Trục nằm ở độ cao bao nhiêu mét?",
+    "options": null,
+    "answer": "33",
+    "solution": "Đoạn thẳng nối điểm thấp nhất và cao nhất dài $60 - 6 = 54$ (m).\nTrục cách điểm thấp nhất $54 : 2 = 27$ (m).\nĐộ cao của trục: $6 + 27 = 33$ (m).",
+    "source": "ai",
+    "verify": {
+      "expr": "6 + (60-6)/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B35-0009",
+    "lesson_id": "t6-b35",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Biết $C$ là trung điểm của đoạn thẳng $AB$, $D$ là trung điểm của đoạn thẳng $AC$, và $CD = 2$ cm. Tính độ dài đoạn thẳng $AB$ (đơn vị: cm).",
+    "options": null,
+    "answer": "8",
+    "solution": "$D$ là trung điểm của $AC$ nên $AC = 2 \\cdot CD = 4$ (cm).\n$C$ là trung điểm của $AB$ nên $AB = 2 \\cdot AC = 8$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "2*2*2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B35-0010",
+    "lesson_id": "t6-b35",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Trên tia $Ox$ lấy hai điểm $A$ và $B$ sao cho $OA = 2$ cm, $OB = 8$ cm. Gọi $M$ là trung điểm của đoạn thẳng $AB$. Tính độ dài đoạn thẳng $OM$ (đơn vị: cm).",
+    "options": null,
+    "answer": "5",
+    "solution": "$A$ nằm giữa $O$ và $B$ (vì $OA < OB$) nên $AB = 8 - 2 = 6$ (cm).\n$M$ là trung điểm của $AB$ nên $AM = 3$ cm, và $M$ nằm giữa $A$ và $B$.\n$OM = OA + AM = 2 + 3 = 5$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "2 + (8-2)/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B36-0001",
+    "lesson_id": "t6-b36",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Góc là hình gồm:",
+    "options": [
+      "Hai đường thẳng cắt nhau",
+      "Hai tia chung gốc",
+      "Hai đoạn thẳng có chung một đầu mút",
+      "Một tia và một đường thẳng"
+    ],
+    "answer": 1,
+    "solution": "Góc là hình gồm hai tia chung gốc. Gốc chung của hai tia là đỉnh của góc. Hai tia là hai cạnh của góc.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B36-0002",
+    "lesson_id": "t6-b36",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Góc $xOy$ (kí hiệu $\\widehat{xOy}$) có đỉnh và các cạnh là:",
+    "options": [
+      "Đỉnh $x$, cạnh $Ox$ và $Oy$",
+      "Đỉnh $O$, cạnh $Ox$ và $Oy$",
+      "Đỉnh $O$, cạnh $xy$",
+      "Đỉnh $y$, cạnh $Ox$ và $xy$"
+    ],
+    "answer": 1,
+    "solution": "Góc $xOy$ gồm hai tia chung gốc $Ox$ và $Oy$. Điểm $O$ là đỉnh, hai tia $Ox$, $Oy$ là các cạnh của góc.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B36-0003",
+    "lesson_id": "t6-b36",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Khi hai tia $Ox$ và $Oy$ đối nhau, góc $xOy$ được gọi là:",
+    "options": [
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc bẹt",
+      "Góc tù"
+    ],
+    "answer": 2,
+    "solution": "Khi $Ox$ và $Oy$ là hai tia đối nhau, ta có góc bẹt $xOy$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B36-0004",
+    "lesson_id": "t6-b36",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Góc $xOy$ với điểm $A$ thuộc tia $Ox$, điểm $B$ thuộc tia $Oy$ ($A, B$ khác $O$) còn có thể gọi là:",
+    "options": [
+      "Góc $OAB$",
+      "Góc $AOB$",
+      "Góc $ABO$",
+      "Góc $xAy$"
+    ],
+    "answer": 1,
+    "solution": "Góc $xOy$ có đỉnh $O$; $A \\in Ox$, $B \\in Oy$ nên có thể gọi là góc $AOB$ (hoặc $BOA$, góc $O$, góc $yOx$). Đỉnh luôn viết ở giữa.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B36-0005",
+    "lesson_id": "t6-b36",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Vẽ đường thẳng $xy$, lấy điểm $A$ thuộc $xy$ và điểm $B$ không thuộc $xy$, nối $A$ với $B$. Trong hình vừa vẽ có bao nhiêu góc có đỉnh $A$ (kể cả góc bẹt)?",
+    "options": null,
+    "answer": "3",
+    "solution": "Từ điểm $A$ có ba tia $Ax$, $Ay$, $AB$.\nCác góc có đỉnh $A$: $xAB$, $BAy$, $xAy$ (góc bẹt).\nVậy có $3$ góc.",
+    "source": "ai",
+    "verify": {
+      "expr": "3*2/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B36-0006",
+    "lesson_id": "t6-b36",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho góc $xOy$ không là góc bẹt. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Điểm nằm trên cạnh $Ox$ là điểm trong của góc $xOy$",
+      "Góc $xOy$ và góc $yOx$ là một",
+      "Đỉnh $O$ là điểm trong của góc $xOy$",
+      "Góc $xOy$ có hai cạnh là hai tia $Ox$ và $Oy$"
+    ],
+    "answer": [
+      false,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Sai: các điểm nằm trên hai cạnh của góc không phải là điểm trong của góc.\nb) Đúng: hai cách gọi cùng một góc.\nc) Sai: đỉnh $O$ nằm trên hai cạnh của góc nên không phải là điểm trong.\nd) Đúng.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B36-0007",
+    "lesson_id": "t6-b36",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Từ điểm $O$ vẽ ba tia phân biệt $Ox$, $Oy$, $Oz$ (không có hai tia nào đối nhau). Có bao nhiêu góc có đỉnh $O$ và hai cạnh là hai trong ba tia đó?",
+    "options": null,
+    "answer": "3",
+    "solution": "Các góc là $xOy$, $yOz$, $xOz$. Vậy có $3$ góc.",
+    "source": "ai",
+    "verify": {
+      "expr": "3*2/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B36-0008",
+    "lesson_id": "t6-b36",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Hình chữ nhật $ABCD$ có hai đường chéo $AC$ và $BD$. Trong hình vẽ (gồm bốn cạnh và hai đường chéo), có bao nhiêu góc có đỉnh $A$?",
+    "options": null,
+    "answer": "3",
+    "solution": "Từ đỉnh $A$ có ba tia $AB$, $AC$, $AD$.\nCác góc có đỉnh $A$: $BAC$, $CAD$, $BAD$.\nVậy có $3$ góc.",
+    "source": "ai",
+    "verify": {
+      "expr": "3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B36-0009",
+    "lesson_id": "t6-b36",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Từ điểm $O$ vẽ $5$ tia phân biệt, trong đó không có hai tia nào đối nhau. Có bao nhiêu góc có đỉnh $O$ và hai cạnh là hai trong năm tia đó?",
+    "options": null,
+    "answer": "10",
+    "solution": "Mỗi tia tạo với $4$ tia còn lại $4$ góc; $5$ tia cho $5 \\cdot 4 = 20$ lần đếm.\nMỗi góc được đếm hai lần nên có $20 : 2 = 10$ góc.",
+    "source": "ai",
+    "verify": {
+      "expr": "5*4/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B37-0001",
+    "lesson_id": "t6-b37",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Góc có số đo bằng $90^\\circ$ là:",
+    "options": [
+      "Góc nhọn",
+      "Góc vuông",
+      "Góc tù",
+      "Góc bẹt"
+    ],
+    "answer": 1,
+    "solution": "Góc có số đo bằng $90^\\circ$ là góc vuông.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B37-0002",
+    "lesson_id": "t6-b37",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Góc có số đo $120^\\circ$ là:",
+    "options": [
+      "Góc nhọn",
+      "Góc vuông",
+      "Góc tù",
+      "Góc bẹt"
+    ],
+    "answer": 2,
+    "solution": "Góc lớn hơn góc vuông, nhỏ hơn góc bẹt là góc tù: $90^\\circ < 120^\\circ < 180^\\circ$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B37-0003",
+    "lesson_id": "t6-b37",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số đo của góc bẹt bằng:",
+    "options": [
+      "$90^\\circ$",
+      "$100^\\circ$",
+      "$180^\\circ$",
+      "$360^\\circ$"
+    ],
+    "answer": 2,
+    "solution": "Góc bẹt có số đo bằng $180^\\circ$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B37-0004",
+    "lesson_id": "t6-b37",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Sắp xếp các góc sau theo thứ tự số đo từ bé đến lớn: góc vuông, góc nhọn, góc tù, góc bẹt.",
+    "options": [
+      "Góc nhọn, góc vuông, góc tù, góc bẹt",
+      "Góc vuông, góc nhọn, góc tù, góc bẹt",
+      "Góc nhọn, góc tù, góc vuông, góc bẹt",
+      "Góc bẹt, góc tù, góc vuông, góc nhọn"
+    ],
+    "answer": 0,
+    "solution": "Góc nhọn nhỏ hơn $90^\\circ$; góc vuông bằng $90^\\circ$; góc tù lớn hơn $90^\\circ$ và nhỏ hơn $180^\\circ$; góc bẹt bằng $180^\\circ$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B37-0005",
+    "lesson_id": "t6-b37",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Góc $45^\\circ$ là góc nhọn",
+      "Góc $90^\\circ$ là góc tù",
+      "Số đo của một góc không vượt quá $180^\\circ$",
+      "Nếu $\\widehat{xAy} = 50^\\circ$ và $\\widehat{tBz} = 70^\\circ$ thì $\\widehat{xAy} < \\widehat{tBz}$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: $0^\\circ < 45^\\circ < 90^\\circ$.\nb) Sai: góc $90^\\circ$ là góc vuông.\nc) Đúng (SGK).\nd) Đúng: ta so sánh hai góc bằng cách so sánh số đo của chúng, $50^\\circ < 70^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "And(0 < 45, 45 < 90)",
+        "And(90 > 90, 90 < 180)",
+        null,
+        "50 < 70"
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B37-0006",
+    "lesson_id": "t6-b37",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Biết mỗi khoảng giữa hai số liền nhau trên mặt đồng hồ ứng với một góc $30^\\circ$. Lúc $3$ giờ đúng, kim giờ và kim phút của đồng hồ tạo thành một góc có số đo bao nhiêu độ?",
+    "options": null,
+    "answer": "90",
+    "solution": "Mỗi khoảng giữa hai số liền nhau ứng với $30^\\circ$.\nLúc $3$ giờ, kim phút chỉ số $12$, kim giờ chỉ số $3$, cách nhau $3$ phần: $3 \\cdot 30^\\circ = 90^\\circ$ (góc vuông).",
+    "source": "ai",
+    "verify": {
+      "expr": "3*30"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B37-0007",
+    "lesson_id": "t6-b37",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Lúc $6$ giờ đúng, góc tạo bởi kim giờ và kim phút là:",
+    "options": [
+      "Góc nhọn",
+      "Góc vuông",
+      "Góc tù",
+      "Góc bẹt"
+    ],
+    "answer": 3,
+    "solution": "Lúc $6$ giờ, kim phút chỉ số $12$, kim giờ chỉ số $6$; hai kim tạo thành hai tia đối nhau.\nVậy góc tạo bởi hai kim là góc bẹt.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B37-0008",
+    "lesson_id": "t6-b37",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Biết mỗi khoảng giữa hai số liền nhau trên mặt đồng hồ ứng với một góc $30^\\circ$. Lúc $2$ giờ đúng, góc tạo bởi kim giờ và kim phút là:",
+    "options": [
+      "Góc nhọn",
+      "Góc vuông",
+      "Góc tù",
+      "Góc bẹt"
+    ],
+    "answer": 0,
+    "solution": "Lúc $2$ giờ, kim phút chỉ số $12$, kim giờ chỉ số $2$, cách nhau $2$ phần. Góc giữa hai kim là $2 \\cdot 30^\\circ = 60^\\circ < 90^\\circ$.\nVậy đó là góc nhọn.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B37-0009",
+    "lesson_id": "t6-b37",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Biết mỗi khoảng giữa hai số liền nhau trên mặt đồng hồ ứng với một góc $30^\\circ$. Lúc $8$ giờ đúng, góc tạo bởi kim giờ và kim phút (góc không vượt quá $180^\\circ$) là:",
+    "options": [
+      "Góc nhọn",
+      "Góc vuông",
+      "Góc tù",
+      "Góc bẹt"
+    ],
+    "answer": 2,
+    "solution": "Lúc $8$ giờ, kim phút chỉ số $12$, kim giờ chỉ số $8$. Theo chiều ngược lại, kim giờ cách số $12$ là $4$ phần.\nGóc giữa hai kim là $4 \\cdot 30^\\circ = 120^\\circ$, là góc tù.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B37-0010",
+    "lesson_id": "t6-b37",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Có bao nhiêu thời điểm “giờ đúng” trong khoảng từ $1$ giờ đến $11$ giờ (kể cả $1$ giờ và $11$ giờ) mà kim giờ và kim phút tạo thành góc vuông?",
+    "options": null,
+    "answer": "2",
+    "solution": "Lúc giờ đúng, kim phút chỉ số $12$. Góc giữa hai kim là $90^\\circ$ khi kim giờ cách số $12$ đúng $3$ phần.\nĐó là lúc $3$ giờ và $9$ giờ. Vậy có $2$ thời điểm.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B37-0011",
+    "lesson_id": "t6-b37",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Biết mỗi khoảng giữa hai số liền nhau trên mặt đồng hồ ứng với một góc $30^\\circ$. Lúc $4$ giờ đúng, góc tạo bởi kim giờ và kim phút có số đo bao nhiêu độ?",
+    "options": null,
+    "answer": "120",
+    "solution": "Mỗi khoảng giữa hai số liền nhau ứng với $30^\\circ$.\nLúc $4$ giờ, kim giờ cách kim phút (chỉ số $12$) $4$ khoảng: $4 \\cdot 30^\\circ = 120^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "4*30"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]

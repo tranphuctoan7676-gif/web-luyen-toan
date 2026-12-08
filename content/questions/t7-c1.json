@@ -1,0 +1,1152 @@
+[
+  {
+    "id": "T7-B01-0001",
+    "lesson_id": "t7-b01",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số hữu tỉ là số viết được dưới dạng phân số $\\dfrac{a}{b}$ với:",
+    "options": [
+      "$a, b \\in \\mathbb{N}$, $b \\ne 0$",
+      "$a, b \\in \\mathbb{Z}$, $b \\ne 0$",
+      "$a, b \\in \\mathbb{Z}$",
+      "$a \\in \\mathbb{Z}$, $b \\in \\mathbb{N}$"
+    ],
+    "answer": 1,
+    "solution": "Số hữu tỉ là số viết được dưới dạng phân số $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}$, $b \\ne 0$. Tập hợp các số hữu tỉ kí hiệu là $\\mathbb{Q}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B01-0002",
+    "lesson_id": "t7-b01",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số đối của số hữu tỉ $-\\dfrac{3}{7}$ là:",
+    "options": [
+      "$\\dfrac{3}{7}$",
+      "$-\\dfrac{7}{3}$",
+      "$\\dfrac{7}{3}$",
+      "$-\\dfrac{3}{7}$"
+    ],
+    "answer": 0,
+    "solution": "Số đối của số hữu tỉ $m$ là $-m$. Số đối của $-\\dfrac{3}{7}$ là $\\dfrac{3}{7}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "-(Rational(-3,7))",
+      "options": [
+        "Rational(3,7)",
+        "Rational(-7,3)",
+        "Rational(7,3)",
+        "Rational(-3,7)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B01-0003",
+    "lesson_id": "t7-b01",
+    "grade": 7,
+    "type": "true_false",
+    "level": "nhan_biet",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$-7 \\in \\mathbb{Q}$",
+      "$0{,}6 \\in \\mathbb{Q}$",
+      "$1\\dfrac{4}{5} \\notin \\mathbb{Q}$",
+      "$\\dfrac{2}{3} \\in \\mathbb{Z}$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "solution": "a) Đúng: $-7 = \\dfrac{-7}{1}$.\nb) Đúng: $0{,}6 = \\dfrac{6}{10}$.\nc) Sai: $1\\dfrac{4}{5} = \\dfrac{9}{5} \\in \\mathbb{Q}$.\nd) Sai: $\\dfrac{2}{3}$ không phải số nguyên.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Contains(-7, Rationals)",
+        "Contains(Rational('0.6'), Rationals)",
+        "Not(Contains(1+Rational(4,5), Rationals))",
+        "Contains(Rational(2,3), Integers)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B01-0004",
+    "lesson_id": "t7-b01",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Khẳng định nào sau đây đúng?",
+    "options": [
+      "$-0{,}5 < -0{,}7$",
+      "$\\dfrac{-2}{3} > \\dfrac{-1}{2}$",
+      "$-1{,}25 < -\\dfrac{5}{6}$",
+      "$\\dfrac{1}{3} > 0{,}5$"
+    ],
+    "answer": 2,
+    "solution": "$-1{,}25 = -\\dfrac{5}{4} = -\\dfrac{15}{12}$ và $-\\dfrac{5}{6} = -\\dfrac{10}{12}$. Vì $-15 < -10$ nên $-1{,}25 < -\\dfrac{5}{6}$.\nCác khẳng định còn lại sai: $-0{,}5 > -0{,}7$; $\\dfrac{-2}{3} = \\dfrac{-4}{6} < \\dfrac{-3}{6} = \\dfrac{-1}{2}$; $\\dfrac{1}{3} < 0{,}5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "Rational('-0.5') < Rational('-0.7')",
+        "Rational(-2,3) > Rational(-1,2)",
+        "Rational('-1.25') < Rational(-5,6)",
+        "Rational(1,3) > Rational('0.5')"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B01-0005",
+    "lesson_id": "t7-b01",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Trên trục số, điểm biểu diễn số hữu tỉ $-\\dfrac{3}{2}$ nằm:",
+    "options": [
+      "Bên phải gốc $O$, cách $O$ một đoạn $1{,}5$ đơn vị",
+      "Bên trái gốc $O$, cách $O$ một đoạn $1{,}5$ đơn vị",
+      "Bên trái gốc $O$, cách $O$ một đoạn $3$ đơn vị",
+      "Trùng với gốc $O$"
+    ],
+    "answer": 1,
+    "solution": "$-\\dfrac{3}{2} = -1{,}5 < 0$ nên điểm biểu diễn nằm bên trái gốc $O$ và cách $O$ một đoạn bằng $1{,}5$ đơn vị.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B01-0006",
+    "lesson_id": "t7-b01",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Sắp xếp các số hữu tỉ $-1{,}5;\\ \\dfrac{1}{2};\\ 0;\\ -\\dfrac{2}{3};\\ 1{,}2$ theo thứ tự tăng dần:",
+    "options": [
+      "$-\\dfrac{2}{3};\\ -1{,}5;\\ 0;\\ \\dfrac{1}{2};\\ 1{,}2$",
+      "$-1{,}5;\\ -\\dfrac{2}{3};\\ 0;\\ \\dfrac{1}{2};\\ 1{,}2$",
+      "$0;\\ \\dfrac{1}{2};\\ 1{,}2;\\ -\\dfrac{2}{3};\\ -1{,}5$",
+      "$-1{,}5;\\ -\\dfrac{2}{3};\\ 0;\\ 1{,}2;\\ \\dfrac{1}{2}$"
+    ],
+    "answer": 1,
+    "solution": "Các số âm: $-1{,}5 < -\\dfrac{2}{3}$ (vì $1{,}5 > \\dfrac{2}{3}$). Các số dương: $\\dfrac{1}{2} = 0{,}5 < 1{,}2$.\nThứ tự tăng dần: $-1{,}5;\\ -\\dfrac{2}{3};\\ 0;\\ \\dfrac{1}{2};\\ 1{,}2$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B01-0007",
+    "lesson_id": "t7-b01",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Chỉ số WHtR bằng tỉ số giữa số đo vòng bụng và chiều cao. Ông An cao $180$ cm, vòng bụng $108$ cm. Tính chỉ số WHtR của ông An (viết dưới dạng số thập phân).",
+    "options": null,
+    "answer": "0,6",
+    "solution": "WHtR $= \\dfrac{108}{180} = \\dfrac{3}{5} = 0{,}6$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(108,180)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B01-0008",
+    "lesson_id": "t7-b01",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho hai số hữu tỉ $a = -\\dfrac{4}{5}$ và $b = -0{,}75$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$a < b$",
+      "Trên trục số, điểm $a$ nằm bên trái điểm $b$",
+      "Số đối của $b$ là $0{,}75$",
+      "$a$ và $b$ đều lớn hơn $-1$"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "solution": "$a = -0{,}8$, $b = -0{,}75$.\na) Đúng: $0{,}8 > 0{,}75$ nên $-0{,}8 < -0{,}75$.\nb) Đúng: số nhỏ hơn nằm bên trái.\nc) Đúng.\nd) Đúng: $-1 < -0{,}8 < -0{,}75$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Rational(-4,5) < Rational('-0.75')",
+        "Rational(-4,5) < Rational('-0.75')",
+        "Eq(-(Rational('-0.75')), Rational('0.75'))",
+        "And(Rational(-4,5) > -1, Rational('-0.75') > -1)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B01-0009",
+    "lesson_id": "t7-b01",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Theo chỉ số WHtR: nhỏ hơn hoặc bằng $0{,}42$ là “Gầy”; lớn hơn $0{,}42$ và nhỏ hơn hoặc bằng $0{,}52$ là “Tốt”; lớn hơn $0{,}52$ và nhỏ hơn hoặc bằng $0{,}57$ là “Hơi béo”; lớn hơn $0{,}57$ và nhỏ hơn hoặc bằng $0{,}63$ là “Thừa cân”. Ông Chung cao $160$ cm, vòng bụng $70$ cm. Ông Chung thuộc nhóm nào?",
+    "options": [
+      "Gầy",
+      "Tốt",
+      "Hơi béo",
+      "Thừa cân"
+    ],
+    "answer": 1,
+    "solution": "WHtR của ông Chung: $\\dfrac{70}{160} = 0{,}4375$.\n$0{,}42 < 0{,}4375 \\le 0{,}52$ nên ông Chung thuộc nhóm \"Tốt\".",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B01-0010",
+    "lesson_id": "t7-b01",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Có bao nhiêu số nguyên $x$ thoả mãn $-\\dfrac{7}{2} < x < \\dfrac{5}{3}$?",
+    "options": null,
+    "answer": "5",
+    "solution": "$-\\dfrac{7}{2} = -3{,}5$ và $\\dfrac{5}{3} \\approx 1{,}67$.\nCác số nguyên $x$: $-3; -2; -1; 0; 1$. Vậy có $5$ số.",
+    "source": "ai",
+    "verify": {
+      "expr": "1-(-3)+1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B01-0011",
+    "lesson_id": "t7-b01",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tìm số nguyên $x$ để $\\dfrac{x}{5}$ lớn hơn $-\\dfrac{3}{4}$ và nhỏ hơn $-\\dfrac{1}{2}$.",
+    "options": null,
+    "answer": "-3",
+    "solution": "Quy đồng mẫu $20$: $-\\dfrac{15}{20} < \\dfrac{4x}{20} < -\\dfrac{10}{20}$, suy ra $-15 < 4x < -10$.\nSố nguyên $x$ thoả mãn: $4x = -12$, tức $x = -3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "-3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B02-0001",
+    "lesson_id": "t7-b02",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $-21{,}25 + 13{,}3$.",
+    "options": null,
+    "answer": "-7,95",
+    "solution": "$-21{,}25 + 13{,}3 = -(21{,}25 - 13{,}3) = -7{,}95$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-21.25')+Rational('13.3')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B02-0002",
+    "lesson_id": "t7-b02",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Kết quả của phép tính $(-7) - \\left(-\\dfrac{5}{8}\\right)$ là:",
+    "options": [
+      "$-\\dfrac{51}{8}$",
+      "$-\\dfrac{61}{8}$",
+      "$\\dfrac{51}{8}$",
+      "$-\\dfrac{2}{8}$"
+    ],
+    "answer": 0,
+    "solution": "$(-7) + \\dfrac{5}{8} = \\dfrac{-56}{8} + \\dfrac{5}{8} = -\\dfrac{51}{8}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "-7-Rational(-5,8)",
+      "options": [
+        "Rational(-51,8)",
+        "Rational(-61,8)",
+        "Rational(51,8)",
+        "Rational(-2,8)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B02-0003",
+    "lesson_id": "t7-b02",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số nghịch đảo của $-0{,}25$ là:",
+    "options": [
+      "$0{,}25$",
+      "$4$",
+      "$-4$",
+      "$-\\dfrac{1}{4}$"
+    ],
+    "answer": 2,
+    "solution": "$-0{,}25 = -\\dfrac{1}{4}$, số nghịch đảo là $-4$ vì $\\left(-\\dfrac{1}{4}\\right) \\cdot (-4) = 1$.",
+    "source": "ai",
+    "verify": {
+      "expr": "1/Rational('-0.25')",
+      "options": [
+        "Rational('0.25')",
+        "4",
+        "-4",
+        "Rational(-1,4)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B02-0004",
+    "lesson_id": "t7-b02",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép tính $\\dfrac{9}{10} - \\left(\\dfrac{6}{5} - \\dfrac{7}{4}\\right)$ là:",
+    "options": [
+      "$\\dfrac{29}{20}$",
+      "$\\dfrac{7}{20}$",
+      "$-\\dfrac{11}{20}$",
+      "$\\dfrac{11}{20}$"
+    ],
+    "answer": 0,
+    "solution": "$\\dfrac{9}{10} - \\dfrac{6}{5} + \\dfrac{7}{4} = \\dfrac{18}{20} - \\dfrac{24}{20} + \\dfrac{35}{20} = \\dfrac{29}{20}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(9,10)-(Rational(6,5)-Rational(7,4))",
+      "options": [
+        "Rational(29,20)",
+        "Rational(7,20)",
+        "Rational(-11,20)",
+        "Rational(11,20)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B02-0005",
+    "lesson_id": "t7-b02",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Bỏ dấu ngoặc rồi tính: $6{,}5 + [0{,}75 - (8{,}25 - 1{,}75)]$.",
+    "options": null,
+    "answer": "0,75",
+    "solution": "$6{,}5 + 0{,}75 - 8{,}25 + 1{,}75 = (6{,}5 + 1{,}75) + (0{,}75 - 8{,}25) = 8{,}25 - 7{,}5 = 0{,}75$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('6.5')+(Rational('0.75')-(Rational('8.25')-Rational('1.75')))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B02-0006",
+    "lesson_id": "t7-b02",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép tính $\\dfrac{-5}{9} \\cdot \\dfrac{3}{10}$ là:",
+    "options": [
+      "$-\\dfrac{1}{6}$",
+      "$\\dfrac{1}{6}$",
+      "$-\\dfrac{15}{19}$",
+      "$-\\dfrac{8}{19}$"
+    ],
+    "answer": 0,
+    "solution": "$\\dfrac{-5}{9} \\cdot \\dfrac{3}{10} = \\dfrac{-15}{90} = -\\dfrac{1}{6}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-5,9)*Rational(3,10)",
+      "options": [
+        "Rational(-1,6)",
+        "Rational(1,6)",
+        "Rational(-15,19)",
+        "Rational(-8,19)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B02-0007",
+    "lesson_id": "t7-b02",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $(-0{,}5) : \\dfrac{5}{4}$ (viết kết quả dưới dạng số thập phân).",
+    "options": null,
+    "answer": "-0,4",
+    "solution": "$(-0{,}5) : \\dfrac{5}{4} = -\\dfrac{1}{2} \\cdot \\dfrac{4}{5} = -\\dfrac{2}{5} = -0{,}4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-0.5')/Rational(5,4)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B02-0008",
+    "lesson_id": "t7-b02",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép tính $\\left(-\\dfrac{2}{3}\\right) + \\dfrac{5}{2} + \\dfrac{1}{3} + \\dfrac{3}{2}$ là:",
+    "options": [
+      "$\\dfrac{11}{3}$",
+      "$\\dfrac{13}{3}$",
+      "$4$",
+      "$\\dfrac{10}{3}$"
+    ],
+    "answer": 0,
+    "solution": "$\\left(-\\dfrac{2}{3} + \\dfrac{1}{3}\\right) + \\left(\\dfrac{5}{2} + \\dfrac{3}{2}\\right) = -\\dfrac{1}{3} + 4 = \\dfrac{11}{3}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-2,3)+Rational(5,2)+Rational(1,3)+Rational(3,2)",
+      "options": [
+        "Rational(11,3)",
+        "Rational(13,3)",
+        "4",
+        "Rational(10,3)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B02-0009",
+    "lesson_id": "t7-b02",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$0{,}25 \\cdot \\left(-\\dfrac{4}{3}\\right) = -\\dfrac{1}{3}$",
+      "$\\dfrac{-3}{4} : \\dfrac{3}{8} = -2$",
+      "$\\left(-9{,}15\\right) + 8{,}09 = -1{,}06$",
+      "$-\\dfrac{1}{2} - \\dfrac{1}{3} = -\\dfrac{1}{6}$"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $\\dfrac{1}{4} \\cdot \\left(-\\dfrac{4}{3}\\right) = -\\dfrac{1}{3}$.\nb) Đúng: $\\dfrac{-3}{4} \\cdot \\dfrac{8}{3} = -2$.\nc) Đúng: $-(9{,}15 - 8{,}09) = -1{,}06$.\nd) Sai: $-\\dfrac{3}{6} - \\dfrac{2}{6} = -\\dfrac{5}{6}$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Rational('0.25')*Rational(-4,3), Rational(-1,3))",
+        "Eq(Rational(-3,4)/Rational(3,8), -2)",
+        "Eq(Rational('-9.15')+Rational('8.09'), Rational('-1.06'))",
+        "Eq(Rational(-1,2)-Rational(1,3), Rational(-1,6))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B02-0010",
+    "lesson_id": "t7-b02",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính một cách hợp lí: $\\dfrac{-3}{7} \\cdot \\dfrac{2}{5} + \\dfrac{-3}{7} \\cdot \\dfrac{3}{5} + \\dfrac{3}{7}$.",
+    "options": null,
+    "answer": "0",
+    "solution": "$\\dfrac{-3}{7} \\cdot \\left(\\dfrac{2}{5} + \\dfrac{3}{5}\\right) + \\dfrac{3}{7} = \\dfrac{-3}{7} \\cdot 1 + \\dfrac{3}{7} = 0$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-3,7)*Rational(2,5)+Rational(-3,7)*Rational(3,5)+Rational(3,7)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B02-0011",
+    "lesson_id": "t7-b02",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một cửa hàng có $45{,}5$ kg gạo. Buổi sáng bán được $\\dfrac{2}{7}$ số gạo, buổi chiều bán được $12{,}5$ kg. Cửa hàng còn lại bao nhiêu ki-lô-gam gạo?",
+    "options": null,
+    "answer": "20",
+    "solution": "Buổi sáng bán: $45{,}5 \\cdot \\dfrac{2}{7} = 13$ (kg).\nCòn lại: $45{,}5 - 13 - 12{,}5 = 20$ (kg).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('45.5')-Rational('45.5')*Rational(2,7)-Rational('12.5')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B02-0012",
+    "lesson_id": "t7-b02",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tính: $\\left(1 - \\dfrac{1}{2}\\right) \\cdot \\left(1 - \\dfrac{1}{3}\\right) \\cdot \\left(1 - \\dfrac{1}{4}\\right) \\cdots \\left(1 - \\dfrac{1}{20}\\right)$. Kết quả là $\\dfrac{1}{n}$, tìm $n$.",
+    "options": null,
+    "answer": "20",
+    "solution": "Mỗi thừa số: $1 - \\dfrac{1}{k} = \\dfrac{k-1}{k}$.\nTích $= \\dfrac{1}{2} \\cdot \\dfrac{2}{3} \\cdot \\dfrac{3}{4} \\cdots \\dfrac{19}{20} = \\dfrac{1}{20}$.\nVậy $n = 20$.",
+    "source": "ai",
+    "verify": {
+      "expr": "1/product(1-1/k, (k, 2, 20))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0001",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính $(-3)^3$.",
+    "options": null,
+    "answer": "-27",
+    "solution": "$(-3)^3 = (-3) \\cdot (-3) \\cdot (-3) = -27$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-3)**3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0002",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Kết quả của $\\left(\\dfrac{1}{3}\\right)^4$ là:",
+    "options": [
+      "$\\dfrac{4}{3}$",
+      "$\\dfrac{1}{12}$",
+      "$\\dfrac{1}{81}$",
+      "$\\dfrac{4}{81}$"
+    ],
+    "answer": 2,
+    "solution": "$\\left(\\dfrac{1}{3}\\right)^4 = \\dfrac{1^4}{3^4} = \\dfrac{1}{81}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(1,3)**4",
+      "options": [
+        "Rational(4,3)",
+        "Rational(1,12)",
+        "Rational(1,81)",
+        "Rational(4,81)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0003",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Với $x \\ne 0$, quy ước nào sau đây đúng?",
+    "options": [
+      "$x^0 = 0$",
+      "$x^0 = 1$",
+      "$x^1 = 1$",
+      "$x^0 = x$"
+    ],
+    "answer": 1,
+    "solution": "Quy ước: $x^0 = 1$ ($x \\ne 0$); $x^1 = x$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0004",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của $(-0{,}5)^2 \\cdot (-0{,}5)^3$ viết dưới dạng luỹ thừa là:",
+    "options": [
+      "$(-0{,}5)^6$",
+      "$(-0{,}5)^5$",
+      "$(0{,}25)^5$",
+      "$(-0{,}5)^1$"
+    ],
+    "answer": 1,
+    "solution": "$x^m \\cdot x^n = x^{m+n}$: $(-0{,}5)^2 \\cdot (-0{,}5)^3 = (-0{,}5)^5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-0.5')**2*Rational('-0.5')**3",
+      "options": [
+        "Rational('-0.5')**6",
+        "Rational('-0.5')**5",
+        "Rational('0.25')**5",
+        "Rational('-0.5')"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0005",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của $\\left[\\left(-\\dfrac{2}{3}\\right)^2\\right]^3$ viết dưới dạng luỹ thừa là:",
+    "options": [
+      "$\\left(-\\dfrac{2}{3}\\right)^5$",
+      "$\\left(-\\dfrac{2}{3}\\right)^6$",
+      "$\\left(-\\dfrac{2}{3}\\right)^8$",
+      "$\\left(-\\dfrac{2}{3}\\right)^9$"
+    ],
+    "answer": 1,
+    "solution": "Luỹ thừa của luỹ thừa: $(x^m)^n = x^{m \\cdot n}$.\n$\\left[\\left(-\\dfrac{2}{3}\\right)^2\\right]^3 = \\left(-\\dfrac{2}{3}\\right)^6$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(Rational(-2,3)**2)**3",
+      "options": [
+        "Rational(-2,3)**5",
+        "Rational(-2,3)**6",
+        "Rational(-2,3)**8",
+        "Rational(-2,3)**9"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0006",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính $\\left(\\dfrac{2}{3}\\right)^{10} \\cdot 3^{10}$.",
+    "options": null,
+    "answer": "1024",
+    "solution": "Luỹ thừa của một tích bằng tích các luỹ thừa: $\\left(\\dfrac{2}{3}\\right)^{10} \\cdot 3^{10} = \\left(\\dfrac{2}{3} \\cdot 3\\right)^{10} = 2^{10} = 1\\,024$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(2,3)**10*3**10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0007",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính $(-125)^3 : 25^3$.",
+    "options": null,
+    "answer": "-125",
+    "solution": "$(-125)^3 : 25^3 = \\left(\\dfrac{-125}{25}\\right)^3 = (-5)^3 = -125$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-125)**3/25**3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0008",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính $(0{,}08)^3 \\cdot 10^3$ (viết dưới dạng số thập phân).",
+    "options": null,
+    "answer": "0,512",
+    "solution": "$(0{,}08)^3 \\cdot 10^3 = (0{,}08 \\cdot 10)^3 = 0{,}8^3 = 0{,}512$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('0.08')**3*10**3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0009",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$\\left(-\\dfrac{4}{5}\\right)^4 = \\dfrac{256}{625}$",
+      "$(0{,}7)^3 = 0{,}343$",
+      "$2^2 \\cdot 3^2 = (2 \\cdot 3)^2$",
+      "$(-2)^4 = -16$"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: luỹ thừa bậc chẵn của số âm là số dương, $\\dfrac{4^4}{5^4} = \\dfrac{256}{625}$.\nb) Đúng.\nc) Đúng: cùng bằng $36$.\nd) Sai: $(-2)^4 = 16$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Rational(-4,5)**4, Rational(256,625))",
+        "Eq(Rational('0.7')**3, Rational('0.343'))",
+        "Eq(2**2*3**2, (2*3)**2)",
+        "Eq((-2)**4, -16)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0010",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép tính $0{,}6^3 : 0{,}6^2$ là:",
+    "options": [
+      "$0{,}6$",
+      "$0{,}6^5$",
+      "$1$",
+      "$0{,}36$"
+    ],
+    "answer": 0,
+    "solution": "$x^m : x^n = x^{m-n}$ ($x \\ne 0$, $m \\ge n$): $0{,}6^3 : 0{,}6^2 = 0{,}6^1 = 0{,}6$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('0.6')**3/Rational('0.6')**2",
+      "options": [
+        "Rational('0.6')",
+        "Rational('0.6')**5",
+        "1",
+        "Rational('0.36')"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0011",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tìm số tự nhiên $n$ biết $\\left(-\\dfrac{1}{2}\\right)^n = \\dfrac{1}{16}$.",
+    "options": null,
+    "answer": "4",
+    "solution": "$\\dfrac{1}{16} = \\dfrac{1}{2^4} = \\left(-\\dfrac{1}{2}\\right)^4$ (luỹ thừa bậc chẵn của số âm là số dương).\nVậy $n = 4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "4"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0012",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính giá trị của biểu thức $\\dfrac{2^{15} \\cdot 9^4}{6^6 \\cdot 8^3}$.",
+    "options": null,
+    "answer": "9",
+    "solution": "$9^4 = 3^8$; $6^6 = 2^6 \\cdot 3^6$; $8^3 = 2^9$.\n$\\dfrac{2^{15} \\cdot 3^8}{2^6 \\cdot 3^6 \\cdot 2^9} = \\dfrac{2^{15} \\cdot 3^8}{2^{15} \\cdot 3^6} = 3^2 = 9$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2**15*9**4/(6**6*8**3)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0013",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Thể tích của hình lập phương cạnh $a$ là $a^3$. Nếu cạnh của một hình lập phương giảm đi một nửa thì thể tích của nó giảm đi bao nhiêu lần?",
+    "options": null,
+    "answer": "8",
+    "solution": "Cạnh mới bằng $\\dfrac{a}{2}$, thể tích mới bằng $\\left(\\dfrac{a}{2}\\right)^3 = \\dfrac{a^3}{8}$.\nVậy thể tích giảm đi $8$ lần.",
+    "source": "ai",
+    "verify": {
+      "expr": "2**3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B03-0014",
+    "lesson_id": "t7-b03",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tìm số tự nhiên $n$ biết $3^n \\cdot 3^2 = 3^{10} : 3^3$.",
+    "options": null,
+    "answer": "5",
+    "solution": "$3^{n+2} = 3^{7}$, suy ra $n + 2 = 7$, $n = 5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "7-2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B04-0001",
+    "lesson_id": "t7-b04",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính giá trị của biểu thức $1{,}2 - 3^2 + 7{,}5 : 3$.",
+    "options": null,
+    "answer": "-5,3",
+    "solution": "$1{,}2 - 9 + 2{,}5 = -7{,}8 + 2{,}5 = -5{,}3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('1.2')-3**2+Rational('7.5')/3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B04-0002",
+    "lesson_id": "t7-b04",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính giá trị của biểu thức $9{,}8 + 1{,}5 \\cdot 6 + (6{,}8 - 2) : 3$.",
+    "options": null,
+    "answer": "20,4",
+    "solution": "$9{,}8 + 9 + 4{,}8 : 3 = 18{,}8 + 1{,}6 = 20{,}4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('9.8')+Rational('1.5')*6+(Rational('6.8')-2)/3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B04-0003",
+    "lesson_id": "t7-b04",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Quy tắc chuyển vế: nếu $a + b = c$ thì:",
+    "options": [
+      "$a = c + b$",
+      "$a = c - b$",
+      "$a = b - c$",
+      "$a = -c - b$"
+    ],
+    "answer": 1,
+    "solution": "Khi chuyển một số hạng từ vế này sang vế kia của một đẳng thức, ta phải đổi dấu số hạng đó. Nếu $a + b = c$ thì $a = c - b$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B04-0004",
+    "lesson_id": "t7-b04",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm $x$, biết $x + \\dfrac{1}{2} = -\\dfrac{6}{7}$. Kết quả là $\\dfrac{a}{14}$, tìm $a$.",
+    "options": null,
+    "answer": "-19",
+    "solution": "$x = -\\dfrac{6}{7} - \\dfrac{1}{2} = -\\dfrac{12}{14} - \\dfrac{7}{14} = -\\dfrac{19}{14}$.\nVậy $a = -19$.",
+    "source": "ai",
+    "verify": {
+      "expr": "14*(Rational(-6,7)-Rational(1,2))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B04-0005",
+    "lesson_id": "t7-b04",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm $x$, biết $x - \\dfrac{3}{4} = \\dfrac{9}{8}$. Kết quả là $\\dfrac{a}{8}$, tìm $a$.",
+    "options": null,
+    "answer": "15",
+    "solution": "$x = \\dfrac{9}{8} + \\dfrac{3}{4} = \\dfrac{9}{8} + \\dfrac{6}{8} = \\dfrac{15}{8}$.\nVậy $a = 15$.",
+    "source": "ai",
+    "verify": {
+      "expr": "8*(Rational(9,8)+Rational(3,4))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B04-0006",
+    "lesson_id": "t7-b04",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Biết cân thăng bằng: đĩa trái có quả bưởi và quả cân $5{,}1$ kg, đĩa phải có quả cân $7$ kg. Quả bưởi nặng bao nhiêu ki-lô-gam?",
+    "options": null,
+    "answer": "1,9",
+    "solution": "Gọi $x$ là cân nặng quả bưởi: $5{,}1 + x = 7$.\n$x = 7 - 5{,}1 = 1{,}9$ (kg).",
+    "source": "ai",
+    "verify": {
+      "expr": "7-Rational('5.1')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B04-0007",
+    "lesson_id": "t7-b04",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Giá trị của biểu thức $\\left(\\dfrac{2}{3} + \\dfrac{1}{6}\\right) : \\dfrac{5}{4} + \\left(\\dfrac{1}{4} + \\dfrac{3}{8}\\right) : \\dfrac{5}{2}$ là:",
+    "options": [
+      "$\\dfrac{11}{12}$",
+      "$\\dfrac{2}{3}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{5}{6}$"
+    ],
+    "answer": 0,
+    "solution": "$\\dfrac{5}{6} \\cdot \\dfrac{4}{5} + \\dfrac{5}{8} \\cdot \\dfrac{2}{5} = \\dfrac{2}{3} + \\dfrac{1}{4} = \\dfrac{11}{12}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(Rational(2,3)+Rational(1,6))/Rational(5,4)+(Rational(1,4)+Rational(3,8))/Rational(5,2)",
+      "options": [
+        "Rational(11,12)",
+        "Rational(2,3)",
+        "Rational(1,4)",
+        "Rational(5,6)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B04-0008",
+    "lesson_id": "t7-b04",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Nếu $a - b = c$ thì $a = c + b$",
+      "Nếu $x - 2{,}5 = 1$ thì $x = -1{,}5$",
+      "Với biểu thức không có dấu ngoặc: luỹ thừa trước, rồi nhân chia, rồi cộng trừ",
+      "$2 \\cdot (b + 1) = 2b + 2$ là một đẳng thức đúng với mọi $b$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: quy tắc chuyển vế.\nb) Sai: $x = 1 + 2{,}5 = 3{,}5$.\nc) Đúng.\nd) Đúng: tính chất phân phối.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        null,
+        "Eq(1+Rational('2.5'), Rational('-1.5'))",
+        null,
+        "Eq(2*(b+1), 2*b+2)"
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B04-0009",
+    "lesson_id": "t7-b04",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tìm $x$, biết $\\dfrac{3}{4} - \\left(x - \\dfrac{1}{2}\\right) = \\dfrac{1}{4}$.",
+    "options": null,
+    "answer": "1",
+    "solution": "$x - \\dfrac{1}{2} = \\dfrac{3}{4} - \\dfrac{1}{4} = \\dfrac{1}{2}$.\n$x = \\dfrac{1}{2} + \\dfrac{1}{2} = 1$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve(Rational(3,4)-(x-Rational(1,2))-Rational(1,4), x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B04-0010",
+    "lesson_id": "t7-b04",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tìm $x$, biết $2x - 0{,}5 = 1{,}7$ (viết kết quả dưới dạng số thập phân).",
+    "options": null,
+    "answer": "1,1",
+    "solution": "$2x = 1{,}7 + 0{,}5 = 2{,}2$.\n$x = 2{,}2 : 2 = 1{,}1$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(Rational('1.7')+Rational('0.5'))/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B04-0011",
+    "lesson_id": "t7-b04",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một người mua $3{,}5$ kg táo giá $40$ nghìn đồng/kg và $2$ kg cam giá $27{,}5$ nghìn đồng/kg. Người đó đưa $250$ nghìn đồng. Người đó được trả lại bao nhiêu nghìn đồng?",
+    "options": null,
+    "answer": "55",
+    "solution": "Số tiền phải trả: $3{,}5 \\cdot 40 + 2 \\cdot 27{,}5 = 140 + 55 = 195$ (nghìn đồng).\nTiền trả lại: $250 - 195 = 55$ (nghìn đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "250-(Rational('3.5')*40+2*Rational('27.5'))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B04-0012",
+    "lesson_id": "t7-b04",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tính giá trị của biểu thức $\\dfrac{5}{9} : \\left(\\dfrac{1}{11} - \\dfrac{5}{22}\\right) + \\dfrac{7}{4} \\cdot \\left(\\dfrac{1}{14} - \\dfrac{2}{7}\\right)$. Kết quả là $\\dfrac{a}{216}$, tìm $a$.",
+    "options": null,
+    "answer": "-961",
+    "solution": "$\\dfrac{1}{11} - \\dfrac{5}{22} = -\\dfrac{3}{22}$; $\\dfrac{5}{9} : \\left(-\\dfrac{3}{22}\\right) = -\\dfrac{110}{27}$.\n$\\dfrac{1}{14} - \\dfrac{2}{7} = -\\dfrac{3}{14}$; $\\dfrac{7}{4} \\cdot \\left(-\\dfrac{3}{14}\\right) = -\\dfrac{3}{8}$.\nGiá trị biểu thức: $-\\dfrac{110}{27} - \\dfrac{3}{8} = -\\dfrac{880}{216} - \\dfrac{81}{216} = -\\dfrac{961}{216}$. Vậy $a = -961$.",
+    "source": "ai",
+    "verify": {
+      "expr": "216*(Rational(5,9)/(Rational(1,11)-Rational(5,22))+Rational(7,4)*(Rational(1,14)-Rational(2,7)))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]

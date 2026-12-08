@@ -1,0 +1,348 @@
+{
+  "subject": "toan",
+  "grade": 6,
+  "book": "ket-noi-tri-thuc",
+  "bookName": "Kết nối tri thức với cuộc sống (NXB Giáo dục Việt Nam)",
+  "source": "Mục lục SGK Toán 6 tập một và tập hai",
+  "chapters": [
+    {
+      "id": "t6-ci",
+      "code": "I",
+      "title": "Tập hợp các số tự nhiên",
+      "strand": "so-dai-so",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t6-b01",
+          "number": 1,
+          "title": "Tập hợp",
+          "page": 5
+        },
+        {
+          "id": "t6-b02",
+          "number": 2,
+          "title": "Cách ghi số tự nhiên",
+          "page": 9
+        },
+        {
+          "id": "t6-b03",
+          "number": 3,
+          "title": "Thứ tự trong tập hợp các số tự nhiên",
+          "page": 13
+        },
+        {
+          "id": "t6-b04",
+          "number": 4,
+          "title": "Phép cộng và phép trừ số tự nhiên",
+          "page": 15
+        },
+        {
+          "id": "t6-b05",
+          "number": 5,
+          "title": "Phép nhân và phép chia số tự nhiên",
+          "page": 17
+        },
+        {
+          "id": "t6-b06",
+          "number": 6,
+          "title": "Luỹ thừa với số mũ tự nhiên",
+          "page": 22
+        },
+        {
+          "id": "t6-b07",
+          "number": 7,
+          "title": "Thứ tự thực hiện các phép tính",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "t6-cii",
+      "code": "II",
+      "title": "Tính chia hết trong tập hợp các số tự nhiên",
+      "strand": "so-dai-so",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t6-b08",
+          "number": 8,
+          "title": "Quan hệ chia hết và tính chất",
+          "page": 29
+        },
+        {
+          "id": "t6-b09",
+          "number": 9,
+          "title": "Dấu hiệu chia hết",
+          "page": 34
+        },
+        {
+          "id": "t6-b10",
+          "number": 10,
+          "title": "Số nguyên tố",
+          "page": 38
+        },
+        {
+          "id": "t6-b11",
+          "number": 11,
+          "title": "Ước chung. Ước chung lớn nhất",
+          "page": 44
+        },
+        {
+          "id": "t6-b12",
+          "number": 12,
+          "title": "Bội chung. Bội chung nhỏ nhất",
+          "page": 49
+        }
+      ]
+    },
+    {
+      "id": "t6-ciii",
+      "code": "III",
+      "title": "Số nguyên",
+      "strand": "so-dai-so",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t6-b13",
+          "number": 13,
+          "title": "Tập hợp các số nguyên",
+          "page": 57
+        },
+        {
+          "id": "t6-b14",
+          "number": 14,
+          "title": "Phép cộng và phép trừ số nguyên",
+          "page": 62
+        },
+        {
+          "id": "t6-b15",
+          "number": 15,
+          "title": "Quy tắc dấu ngoặc",
+          "page": 67
+        },
+        {
+          "id": "t6-b16",
+          "number": 16,
+          "title": "Phép nhân số nguyên",
+          "page": 70
+        },
+        {
+          "id": "t6-b17",
+          "number": 17,
+          "title": "Phép chia hết. Ước và bội của một số nguyên",
+          "page": 73
+        }
+      ]
+    },
+    {
+      "id": "t6-civ",
+      "code": "IV",
+      "title": "Một số hình phẳng trong thực tiễn",
+      "strand": "hinh-hoc-do-luong",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t6-b18",
+          "number": 18,
+          "title": "Hình tam giác đều. Hình vuông. Hình lục giác đều",
+          "page": 77
+        },
+        {
+          "id": "t6-b19",
+          "number": 19,
+          "title": "Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+          "page": 83
+        },
+        {
+          "id": "t6-b20",
+          "number": 20,
+          "title": "Chu vi và diện tích của một số tứ giác đã học",
+          "page": 90
+        }
+      ]
+    },
+    {
+      "id": "t6-cv",
+      "code": "V",
+      "title": "Tính đối xứng của hình phẳng trong tự nhiên",
+      "strand": "hinh-hoc-do-luong",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t6-b21",
+          "number": 21,
+          "title": "Hình có trục đối xứng",
+          "page": 98
+        },
+        {
+          "id": "t6-b22",
+          "number": 22,
+          "title": "Hình có tâm đối xứng",
+          "page": 103
+        }
+      ]
+    },
+    {
+      "id": "t6-cvi",
+      "code": "VI",
+      "title": "Phân số",
+      "strand": "so-dai-so",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t6-b23",
+          "number": 23,
+          "title": "Mở rộng khái niệm phân số. Phân số bằng nhau",
+          "page": 4
+        },
+        {
+          "id": "t6-b24",
+          "number": 24,
+          "title": "So sánh phân số. Hỗn số dương",
+          "page": 9
+        },
+        {
+          "id": "t6-b25",
+          "number": 25,
+          "title": "Phép cộng và phép trừ phân số",
+          "page": 15
+        },
+        {
+          "id": "t6-b26",
+          "number": 26,
+          "title": "Phép nhân và phép chia phân số",
+          "page": 19
+        },
+        {
+          "id": "t6-b27",
+          "number": 27,
+          "title": "Hai bài toán về phân số",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "id": "t6-cvii",
+      "code": "VII",
+      "title": "Số thập phân",
+      "strand": "so-dai-so",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t6-b28",
+          "number": 28,
+          "title": "Số thập phân",
+          "page": 28
+        },
+        {
+          "id": "t6-b29",
+          "number": 29,
+          "title": "Tính toán với số thập phân",
+          "page": 31
+        },
+        {
+          "id": "t6-b30",
+          "number": 30,
+          "title": "Làm tròn và ước lượng",
+          "page": 35
+        },
+        {
+          "id": "t6-b31",
+          "number": 31,
+          "title": "Một số bài toán về tỉ số và tỉ số phần trăm",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "id": "t6-cviii",
+      "code": "VIII",
+      "title": "Những hình hình học cơ bản",
+      "strand": "hinh-hoc-do-luong",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t6-b32",
+          "number": 32,
+          "title": "Điểm và đường thẳng",
+          "page": 43
+        },
+        {
+          "id": "t6-b33",
+          "number": 33,
+          "title": "Điểm nằm giữa hai điểm. Tia",
+          "page": 48
+        },
+        {
+          "id": "t6-b34",
+          "number": 34,
+          "title": "Đoạn thẳng. Độ dài đoạn thẳng",
+          "page": 51
+        },
+        {
+          "id": "t6-b35",
+          "number": 35,
+          "title": "Trung điểm của đoạn thẳng",
+          "page": 55
+        },
+        {
+          "id": "t6-b36",
+          "number": 36,
+          "title": "Góc",
+          "page": 58
+        },
+        {
+          "id": "t6-b37",
+          "number": 37,
+          "title": "Số đo góc",
+          "page": 61
+        }
+      ]
+    },
+    {
+      "id": "t6-cix",
+      "code": "IX",
+      "title": "Dữ liệu và xác suất thực nghiệm",
+      "strand": "thong-ke-xac-suat",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t6-b38",
+          "number": 38,
+          "title": "Dữ liệu và thu thập dữ liệu",
+          "page": 68
+        },
+        {
+          "id": "t6-b39",
+          "number": 39,
+          "title": "Bảng thống kê và biểu đồ tranh",
+          "page": 73
+        },
+        {
+          "id": "t6-b40",
+          "number": 40,
+          "title": "Biểu đồ cột",
+          "page": 77
+        },
+        {
+          "id": "t6-b41",
+          "number": 41,
+          "title": "Biểu đồ cột kép",
+          "page": 82
+        },
+        {
+          "id": "t6-b42",
+          "number": 42,
+          "title": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm",
+          "page": 89
+        },
+        {
+          "id": "t6-b43",
+          "number": 43,
+          "title": "Xác suất thực nghiệm",
+          "page": 94
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "T6-B28-0001",
+    "lesson_id": "t6-b28",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Phân số thập phân $\\dfrac{-71}{100}$ viết dưới dạng số thập phân là:",
+    "options": [
+      "$-7{,}1$",
+      "$-0{,}71$",
+      "$-0{,}071$",
+      "$0{,}71$"
+    ],
+    "answer": 1,
+    "solution": "$\\dfrac{-71}{100} = -\\dfrac{71}{100} = -0{,}71$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-71,100)",
+      "options": [
+        "Rational('-7.1')",
+        "Rational('-0.71')",
+        "Rational('-0.071')",
+        "Rational('0.71')"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B28-0002",
+    "lesson_id": "t6-b28",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số đối của số thập phân $-2{,}4$ là:",
+    "options": [
+      "$-2{,}4$",
+      "$2{,}4$",
+      "$-4{,}2$",
+      "$0{,}24$"
+    ],
+    "answer": 1,
+    "solution": "Số đối của $-2{,}4$ là $2{,}4$ (vì $-2{,}4 + 2{,}4 = 0$).",
+    "source": "ai",
+    "verify": {
+      "expr": "-Rational('-2.4')",
+      "options": [
+        "Rational('-2.4')",
+        "Rational('2.4')",
+        "Rational('-4.2')",
+        "Rational('0.24')"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B28-0003",
+    "lesson_id": "t6-b28",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số thập phân $-1{,}25$ viết dưới dạng phân số thập phân là:",
+    "options": [
+      "$\\dfrac{-125}{10}$",
+      "$\\dfrac{-125}{100}$",
+      "$\\dfrac{-125}{1\\,000}$",
+      "$\\dfrac{125}{100}$"
+    ],
+    "answer": 1,
+    "solution": "$-1{,}25$ có hai chữ số ở phần thập phân nên $-1{,}25 = \\dfrac{-125}{100}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-1.25')",
+      "options": [
+        "Rational(-125,10)",
+        "Rational(-125,100)",
+        "Rational(-125,1000)",
+        "Rational(125,100)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B28-0004",
+    "lesson_id": "t6-b28",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Khẳng định nào sau đây đúng?",
+    "options": [
+      "$-2{,}4 < -4{,}2$",
+      "$-0{,}5 > -0{,}49$",
+      "$-12{,}5 < -12{,}45$",
+      "$-3{,}9 > 0$"
+    ],
+    "answer": 2,
+    "solution": "Với hai số thập phân âm, số nào có số đối lớn hơn thì số đó nhỏ hơn.\n$12{,}5 > 12{,}45$ nên $-12{,}5 < -12{,}45$. Khẳng định này đúng.\n$2{,}4 < 4{,}2$ nên $-2{,}4 > -4{,}2$; $0{,}5 > 0{,}49$ nên $-0{,}5 < -0{,}49$; số âm nhỏ hơn $0$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "Rational('-2.4') < Rational('-4.2')",
+        "Rational('-0.5') > Rational('-0.49')",
+        "Rational('-12.5') < Rational('-12.45')",
+        "Rational('-3.9') > 0"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B28-0005",
+    "lesson_id": "t6-b28",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Sắp xếp các số $-1{,}2;\\ -2{,}5;\\ 0{,}3;\\ -0{,}8;\\ 1{,}5$ theo thứ tự tăng dần:",
+    "options": [
+      "$-1{,}2;\\ -2{,}5;\\ -0{,}8;\\ 0{,}3;\\ 1{,}5$",
+      "$-2{,}5;\\ -1{,}2;\\ -0{,}8;\\ 0{,}3;\\ 1{,}5$",
+      "$-0{,}8;\\ -1{,}2;\\ -2{,}5;\\ 0{,}3;\\ 1{,}5$",
+      "$1{,}5;\\ 0{,}3;\\ -0{,}8;\\ -1{,}2;\\ -2{,}5$"
+    ],
+    "answer": 1,
+    "solution": "Các số âm: $2{,}5 > 1{,}2 > 0{,}8$ nên $-2{,}5 < -1{,}2 < -0{,}8$. Các số dương: $0{,}3 < 1{,}5$.\nThứ tự tăng dần: $-2{,}5;\\ -1{,}2;\\ -0{,}8;\\ 0{,}3;\\ 1{,}5$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B28-0006",
+    "lesson_id": "t6-b28",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$-0{,}25 = \\dfrac{-1}{4}$",
+      "$-4{,}2 > -2{,}4$",
+      "$-0{,}07 > -0{,}1$",
+      "$\\dfrac{3}{-10} = -0{,}3$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: $\\dfrac{-1}{4} = \\dfrac{-25}{100} = -0{,}25$.\nb) Sai: $4{,}2 > 2{,}4$ nên $-4{,}2 < -2{,}4$.\nc) Đúng: $0{,}07 < 0{,}1$ nên $-0{,}07 > -0{,}1$.\nd) Đúng: $\\dfrac{3}{-10} = \\dfrac{-3}{10} = -0{,}3$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Rational('-0.25'), Rational(-1,4))",
+        "Rational('-4.2') > Rational('-2.4')",
+        "Rational('-0.07') > Rational('-0.1')",
+        "Eq(Rational(3,-10), Rational('-0.3'))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B28-0007",
+    "lesson_id": "t6-b28",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Nhiệt độ tại Pha Đin (Điện Biên) lúc 19 giờ ngày 24-1 là $-2{,}4^\\circ\\mathrm{C}$, lúc 6 giờ ngày 25-1 là $-4{,}2^\\circ\\mathrm{C}$. Nhập nhiệt độ thấp hơn trong hai nhiệt độ trên (đơn vị: $^\\circ\\mathrm{C}$).",
+    "options": null,
+    "answer": "-4,2",
+    "solution": "Vì $4{,}2 > 2{,}4$ nên $-4{,}2 < -2{,}4$.\nNhiệt độ thấp hơn là $-4{,}2^\\circ\\mathrm{C}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-4.2')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B28-0008",
+    "lesson_id": "t6-b28",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tìm số thập phân lớn nhất có một chữ số ở phần thập phân và nhỏ hơn $-3$.",
+    "options": null,
+    "answer": "-3,1",
+    "solution": "Các số thập phân có một chữ số ở phần thập phân và nhỏ hơn $-3$ là $-3{,}1;\\ -3{,}2;\\ \\ldots$\nVì $3{,}1 < 3{,}2 < \\ldots$ nên $-3{,}1 > -3{,}2 > \\ldots$\nSố lớn nhất là $-3{,}1$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-3.1')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B28-0009",
+    "lesson_id": "t6-b28",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Có bao nhiêu số nguyên $x$ thoả mãn $-3{,}5 < x < 2{,}1$?",
+    "options": null,
+    "answer": "6",
+    "solution": "Các số nguyên lớn hơn $-3{,}5$ và nhỏ hơn $2{,}1$ là $-3; -2; -1; 0; 1; 2$.\nVậy có $6$ số.",
+    "source": "ai",
+    "verify": {
+      "expr": "2 - (-3) + 1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B28-0010",
+    "lesson_id": "t6-b28",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tìm chữ số $a$ biết $-5{,}a8 > -5{,}18$.",
+    "options": null,
+    "answer": "0",
+    "solution": "$-5{,}a8 > -5{,}18$ khi và chỉ khi số đối $5{,}a8 < 5{,}18$.\nSo sánh chữ số hàng phần mười: $a < 1$ (nếu $a = 1$ thì hai số bằng nhau).\nVậy $a = 0$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0001",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $(-0{,}346) + (-12{,}78)$.",
+    "options": null,
+    "answer": "-13,126",
+    "solution": "Cộng hai số thập phân âm: $(-0{,}346) + (-12{,}78) = -(0{,}346 + 12{,}78) = -13{,}126$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-0.346')+Rational('-12.78')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0002",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $24{,}716 - 327{,}5$.",
+    "options": null,
+    "answer": "-302,784",
+    "solution": "$24{,}716 - 327{,}5 = 24{,}716 + (-327{,}5) = -(327{,}5 - 24{,}716) = -302{,}784$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('24.716')-Rational('327.5')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0003",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $(-1{,}4) + 2{,}1$.",
+    "options": null,
+    "answer": "0,7",
+    "solution": "$(-1{,}4) + 2{,}1 = 2{,}1 - 1{,}4 = 0{,}7$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-1.4')+Rational('2.1')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0004",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $3{,}2 - 5{,}7$.",
+    "options": null,
+    "answer": "-2,5",
+    "solution": "$3{,}2 - 5{,}7 = -(5{,}7 - 3{,}2) = -2{,}5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('3.2')-Rational('5.7')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0005",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $(-2{,}5) \\cdot 0{,}4$.",
+    "options": null,
+    "answer": "-1",
+    "solution": "$(-2{,}5) \\cdot 0{,}4 = -(2{,}5 \\cdot 0{,}4) = -1$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-2.5')*Rational('0.4')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0006",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $(-5{,}24) : 1{,}31$.",
+    "options": null,
+    "answer": "-4",
+    "solution": "$(-5{,}24) : 1{,}31 = -(5{,}24 : 1{,}31) = -4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-5.24')/Rational('1.31')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0007",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $(-4{,}9) : (-0{,}35)$.",
+    "options": null,
+    "answer": "14",
+    "solution": "Thương hai số cùng dấu là số dương: $(-4{,}9) : (-0{,}35) = 4{,}9 : 0{,}35 = 14$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-4.9')/Rational('-0.35')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0008",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một tàu thăm dò đáy biển đang ở độ cao $-0{,}32$ km so với mực nước biển. Tính độ cao mới của tàu sau khi tàu nổi lên thêm $0{,}11$ km (đơn vị: km).",
+    "options": null,
+    "answer": "-0,21",
+    "solution": "Độ cao mới: $-0{,}32 + 0{,}11 = -(0{,}32 - 0{,}11) = -0{,}21$ (km).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-0.32')+Rational('0.11')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0009",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Giá trị của biểu thức $2{,}5 \\cdot (-0{,}124) + 10{,}124 \\cdot 2{,}5$ là:",
+    "options": [
+      "$25$",
+      "$-25$",
+      "$2{,}5$",
+      "$250$"
+    ],
+    "answer": 0,
+    "solution": "Áp dụng tính chất phân phối: $2{,}5 \\cdot (-0{,}124 + 10{,}124) = 2{,}5 \\cdot 10 = 25$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('2.5')*Rational('-0.124')+Rational('10.124')*Rational('2.5')",
+      "options": [
+        "25",
+        "-25",
+        "Rational('2.5')",
+        "250"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0010",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính một cách hợp lí: $6{,}3 + (-6{,}3) + 4{,}9$.",
+    "options": null,
+    "answer": "4,9",
+    "solution": "$6{,}3 + (-6{,}3) + 4{,}9 = 0 + 4{,}9 = 4{,}9$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('6.3')+Rational('-6.3')+Rational('4.9')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0011",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính một cách hợp lí: $(-4{,}5) \\cdot 2{,}3 + (-4{,}5) \\cdot 7{,}7$.",
+    "options": null,
+    "answer": "-45",
+    "solution": "$(-4{,}5) \\cdot 2{,}3 + (-4{,}5) \\cdot 7{,}7 = (-4{,}5) \\cdot (2{,}3 + 7{,}7) = (-4{,}5) \\cdot 10 = -45$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('-4.5')*Rational('2.3')+Rational('-4.5')*Rational('7.7')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0012",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một cửa hàng trong ba tháng: tháng thứ nhất lãi $2{,}5$ triệu đồng, tháng thứ hai lỗ $1{,}2$ triệu đồng, tháng thứ ba lỗ $0{,}8$ triệu đồng. Sau ba tháng, cửa hàng lãi (hay lỗ) bao nhiêu triệu đồng? (Lãi ghi số dương, lỗ ghi số âm.)",
+    "options": null,
+    "answer": "0,5",
+    "solution": "Lỗ $1{,}2$ triệu đồng nghĩa là lãi $-1{,}2$ triệu đồng.\nKết quả sau ba tháng: $2{,}5 + (-1{,}2) + (-0{,}8) = 2{,}5 - 2 = 0{,}5$ (triệu đồng).\nVậy cửa hàng lãi $0{,}5$ triệu đồng.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('2.5')+Rational('-1.2')+Rational('-0.8')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0013",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "true_false",
+    "level": "van_dung",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$(-0{,}2) \\cdot (-0{,}3) = 0{,}06$",
+      "$(-2{,}5) + (-0{,}25) = -2{,}75$",
+      "$(-1{,}2) : 0{,}4 = 3$",
+      "$0{,}5 - 1 = -0{,}5$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: tích hai số âm là số dương, $0{,}2 \\cdot 0{,}3 = 0{,}06$.\nb) Đúng: $-(2{,}5 + 0{,}25) = -2{,}75$.\nc) Sai: thương hai số khác dấu là số âm: $(-1{,}2) : 0{,}4 = -3$.\nd) Đúng.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Rational('-0.2')*Rational('-0.3'), Rational('0.06'))",
+        "Eq(Rational('-2.5')+Rational('-0.25'), Rational('-2.75'))",
+        "Eq(Rational('-1.2')/Rational('0.4'), 3)",
+        "Eq(Rational('0.5')-1, Rational('-0.5'))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B29-0014",
+    "lesson_id": "t6-b29",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tính giá trị của biểu thức $[(-0{,}8) + 1{,}3] \\cdot 4 - 2{,}6 : (-1{,}3)$.",
+    "options": null,
+    "answer": "4",
+    "solution": "$[(-0{,}8) + 1{,}3] \\cdot 4 = 0{,}5 \\cdot 4 = 2$.\n$2{,}6 : (-1{,}3) = -2$.\nGiá trị biểu thức: $2 - (-2) = 4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(Rational('-0.8')+Rational('1.3'))*4 - Rational('2.6')/Rational('-1.3')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B30-0001",
+    "lesson_id": "t6-b30",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Làm tròn số $24{,}037$ đến hàng phần mười.",
+    "options": null,
+    "answer": "24,0",
+    "solution": "Chữ số hàng phần mười là $0$, chữ số ngay bên phải là $3 < 5$ nên giữ nguyên chữ số hàng làm tròn và bỏ các chữ số sau.\nKết quả: $24{,}0$.",
+    "source": "ai",
+    "verify": {
+      "expr": "round(Rational('24.037')*10)/10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B30-0002",
+    "lesson_id": "t6-b30",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Làm tròn số $2\\,156{,}8$ đến hàng chục.",
+    "options": null,
+    "answer": "2160",
+    "solution": "Chữ số hàng chục là $5$, chữ số ngay bên phải là $6 > 5$ nên tăng chữ số hàng chục lên $1$ đơn vị.\nThay chữ số hàng đơn vị bằng $0$, bỏ phần thập phân. Kết quả: $2\\,160$.",
+    "source": "ai",
+    "verify": {
+      "expr": "round(Rational('2156.8')/10)*10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B30-0003",
+    "lesson_id": "t6-b30",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Làm tròn số $3{,}14159$ đến hàng phần nghìn.",
+    "options": null,
+    "answer": "3,142",
+    "solution": "Chữ số hàng phần nghìn là $1$, chữ số ngay bên phải là $5$ nên tăng chữ số hàng phần nghìn lên $1$ đơn vị.\nKết quả: $3{,}142$.",
+    "source": "ai",
+    "verify": {
+      "expr": "round(Rational('3.14159')*1000)/1000"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B30-0004",
+    "lesson_id": "t6-b30",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Làm tròn số $387{,}0094$ đến hàng phần mười.",
+    "options": null,
+    "answer": "387,0",
+    "solution": "Chữ số hàng phần mười là $0$, chữ số ngay bên phải là $0 < 5$ nên giữ nguyên.\nKết quả: $387{,}0$.",
+    "source": "ai",
+    "verify": {
+      "expr": "round(Rational('387.0094')*10)/10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B30-0005",
+    "lesson_id": "t6-b30",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Làm tròn số $387{,}0094$ đến hàng trăm.",
+    "options": null,
+    "answer": "400",
+    "solution": "Chữ số hàng trăm là $3$, chữ số ngay bên phải là $8 > 5$ nên tăng chữ số hàng trăm lên $1$ đơn vị thành $4$.\nThay các chữ số hàng chục, đơn vị bằng $0$ và bỏ phần thập phân. Kết quả: $400$.",
+    "source": "ai",
+    "verify": {
+      "expr": "round(Rational('387.0094')/100)*100"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B30-0006",
+    "lesson_id": "t6-b30",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Làm tròn số $-5{,}637$ đến hàng phần trăm.",
+    "options": null,
+    "answer": "-5,64",
+    "solution": "Để làm tròn số thập phân âm, ta làm tròn số đối của nó rồi đặt dấu $-$ trước kết quả.\n$5{,}637$ làm tròn đến hàng phần trăm là $5{,}64$ (vì chữ số $7 > 5$).\nVậy kết quả là $-5{,}64$.",
+    "source": "ai",
+    "verify": {
+      "expr": "-round(Rational('5.637')*100)/100"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B30-0007",
+    "lesson_id": "t6-b30",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Trong bốn số sau có một số là kết quả của phép tính $256{,}3 + 892{,}37 + 45$. Bằng cách ước lượng, số đó là:",
+    "options": [
+      "$1\\,190{,}65$",
+      "$2\\,356{,}67$",
+      "$1\\,193{,}67$",
+      "$128{,}67$"
+    ],
+    "answer": 2,
+    "solution": "Ước lượng: $256{,}3 + 892{,}37 + 45 \\approx 256 + 892 + 45 = 1\\,193$, nên loại $2\\,356{,}67$ và $128{,}67$.\nPhần thập phân: $0{,}3 + 0{,}37 = 0{,}67$, nên kết quả có phần thập phân là $0{,}67$; loại $1\\,190{,}65$.\nVậy kết quả là $1\\,193{,}67$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('256.3')+Rational('892.37')+45",
+      "options": [
+        "Rational('1190.65')",
+        "Rational('2356.67')",
+        "Rational('1193.67')",
+        "Rational('128.67')"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B30-0008",
+    "lesson_id": "t6-b30",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Chia đều một thanh gỗ dài $6{,}32$ m thành bốn đoạn bằng nhau. Tính độ dài mỗi đoạn gỗ, làm tròn kết quả đến hàng phần mười (đơn vị: m).",
+    "options": null,
+    "answer": "1,6",
+    "solution": "Độ dài mỗi đoạn: $6{,}32 : 4 = 1{,}58$ (m).\nLàm tròn đến hàng phần mười: $1{,}58 \\approx 1{,}6$ (m).",
+    "source": "ai",
+    "verify": {
+      "expr": "round(Rational('6.32')/4*10)/10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B30-0009",
+    "lesson_id": "t6-b30",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Mẹ đưa cho Nam $200\\,000$ đồng để mua táo. Giá mỗi ki-lô-gam táo là $65\\,000$ đồng. Nam ước lượng giỏ táo $2{,}8$ kg là khoảng $3$ kg. Khẳng định nào sau đây đúng?",
+    "options": [
+      "Tiền mua $3$ kg táo là $195\\,000$ đồng $< 200\\,000$ đồng nên Nam đủ tiền mua giỏ táo $2{,}8$ kg",
+      "Nam không đủ tiền mua giỏ táo",
+      "Tiền mua giỏ táo đúng bằng $200\\,000$ đồng",
+      "Không thể biết Nam có đủ tiền hay không"
+    ],
+    "answer": 0,
+    "solution": "$2{,}8 < 3$ nên tiền mua giỏ táo $2{,}8$ kg ít hơn tiền mua $3$ kg táo.\nTiền mua $3$ kg táo: $65\\,000 \\cdot 3 = 195\\,000$ (đồng) $< 200\\,000$ đồng.\nVậy Nam đủ tiền mua giỏ táo.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B30-0010",
+    "lesson_id": "t6-b30",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Một xe hàng có khối lượng khi không chở hàng là $12$ tấn. Trên xe chở $9$ thùng hàng, mỗi thùng nặng $1{,}3$ tấn. Cây cầu chỉ cho xe có khối lượng không quá $25$ tấn đi qua. Khẳng định nào đúng?",
+    "options": [
+      "Xe nặng $23{,}7$ tấn, được qua cầu",
+      "Xe nặng $25{,}7$ tấn, không được qua cầu",
+      "Xe nặng $24{,}7$ tấn, được qua cầu",
+      "Xe nặng $26{,}7$ tấn, không được qua cầu"
+    ],
+    "answer": 0,
+    "solution": "Khối lượng hàng: $9 \\cdot 1{,}3 = 11{,}7$ (tấn).\nKhối lượng cả xe: $12 + 11{,}7 = 23{,}7$ (tấn) $< 25$ tấn.\nVậy xe được qua cầu.",
+    "source": "ai",
+    "verify": {
+      "expr": "12 + 9*Rational('1.3')",
+      "options": [
+        "Rational('23.7')",
+        "Rational('25.7')",
+        "Rational('24.7')",
+        "Rational('26.7')"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B30-0011",
+    "lesson_id": "t6-b30",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Dân số của một thành phố là $8\\,246\\,592$ người. Làm tròn số này đến hàng trăm nghìn, ta được:",
+    "options": [
+      "$8\\,200\\,000$",
+      "$8\\,300\\,000$",
+      "$8\\,250\\,000$",
+      "$8\\,000\\,000$"
+    ],
+    "answer": 0,
+    "solution": "Chữ số hàng trăm nghìn là $2$, chữ số ngay bên phải (hàng chục nghìn) là $4 < 5$ nên giữ nguyên chữ số $2$.\nThay các chữ số sau hàng trăm nghìn bằng chữ số $0$: $8\\,200\\,000$.",
+    "source": "ai",
+    "verify": {
+      "expr": "round(Rational(8246592,100000))*100000",
+      "options": [
+        "8200000",
+        "8300000",
+        "8250000",
+        "8000000"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B30-0012",
+    "lesson_id": "t6-b30",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Mẹ cho An $150\\,000$ đồng để mua $15$ quyển vở, $5$ chiếc bút bi và $10$ chiếc bút chì. Giá một quyển vở, một chiếc bút bi, một chiếc bút chì lần lượt là $5\\,400$ đồng, $2\\,800$ đồng, $3\\,000$ đồng. Sau khi mua, An còn thừa bao nhiêu đồng?",
+    "options": null,
+    "answer": "25000",
+    "solution": "Ước lượng: $15 \\cdot 5\\,400 < 15 \\cdot 6\\,000 = 90\\,000$; $5 \\cdot 2\\,800 < 5 \\cdot 3\\,000 = 15\\,000$; $10 \\cdot 3\\,000 = 30\\,000$. Tổng nhỏ hơn $135\\,000 < 150\\,000$ nên An đủ tiền.\nTính chính xác: $15 \\cdot 5\\,400 + 5 \\cdot 2\\,800 + 10 \\cdot 3\\,000 = 81\\,000 + 14\\,000 + 30\\,000 = 125\\,000$ (đồng).\nSố tiền còn thừa: $150\\,000 - 125\\,000 = 25\\,000$ (đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "150000 - (15*5400 + 5*2800 + 10*3000)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B31-0001",
+    "lesson_id": "t6-b31",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Tỉ số phần trăm của $57$ và $200$ là:",
+    "options": [
+      "$28{,}5\\%$",
+      "$57\\%$",
+      "$2{,}85\\%$",
+      "$35\\%$"
+    ],
+    "answer": 0,
+    "solution": "Tỉ số phần trăm của $a$ và $b$ là $\\dfrac{a}{b} \\cdot 100\\%$.\n$\\dfrac{57}{200} \\cdot 100\\% = \\dfrac{57 \\cdot 100}{200}\\% = 28{,}5\\%$.",
+    "source": "ai",
+    "verify": {
+      "expr": "57*100/200",
+      "options": [
+        "Rational('28.5')",
+        "57",
+        "Rational('2.85')",
+        "35"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B31-0002",
+    "lesson_id": "t6-b31",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính $25\\%$ của $8$.",
+    "options": null,
+    "answer": "2",
+    "solution": "Muốn tìm $m\\%$ của số $a$, ta tính $a \\cdot \\dfrac{m}{100}$.\n$8 \\cdot \\dfrac{25}{100} = 2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "8*25/100"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B31-0003",
+    "lesson_id": "t6-b31",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính $7{,}5\\%$ của $180$.",
+    "options": null,
+    "answer": "13,5",
+    "solution": "$180 \\cdot \\dfrac{7{,}5}{100} = 13{,}5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180*Rational('7.5')/100"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B31-0004",
+    "lesson_id": "t6-b31",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Khi xay $3$ tấn thóc thì được $1\\,995$ kg gạo. Tính tỉ số phần trăm của số gạo thu được và số thóc đem xay (nhập số trước dấu %).",
+    "options": null,
+    "answer": "66,5",
+    "solution": "Đổi $3$ tấn $= 3\\,000$ kg (phải quy về cùng một đơn vị đo).\nTỉ số phần trăm: $\\dfrac{1\\,995}{3\\,000} \\cdot 100\\% = 66{,}5\\%$.",
+    "source": "ai",
+    "verify": {
+      "expr": "1995*100/3000"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B31-0005",
+    "lesson_id": "t6-b31",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Bạn Dũng được $36$ đội viên (trong tổng số $45$ đội viên chi đội) bầu làm Chi đội trưởng. Bạn Dũng trúng cử với tỉ số phần trăm phiếu bầu là bao nhiêu (nhập số trước dấu %)?",
+    "options": null,
+    "answer": "80",
+    "solution": "$\\dfrac{36}{45} \\cdot 100\\% = 80\\%$.",
+    "source": "ai",
+    "verify": {
+      "expr": "36*100/45"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B31-0006",
+    "lesson_id": "t6-b31",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một người gửi $500$ triệu đồng vào ngân hàng với lãi suất $7{,}8\\%$ một năm. Tính số tiền lãi người đó nhận được sau một năm (đơn vị: triệu đồng).",
+    "options": null,
+    "answer": "39",
+    "solution": "Số tiền lãi: $500 \\cdot \\dfrac{7{,}8}{100} = 39$ (triệu đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "500*Rational('7.8')/100"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B31-0007",
+    "lesson_id": "t6-b31",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một chủ cửa hàng bán một chiếc ti vi thu được lợi nhuận $3$ triệu đồng, bằng $25\\%$ giá vốn. Tính giá vốn của chiếc ti vi (đơn vị: triệu đồng).",
+    "options": null,
+    "answer": "12",
+    "solution": "Muốn tìm một số biết $m\\%$ của số đó là $b$, ta tính $b : \\dfrac{m}{100}$.\nGiá vốn: $3 : \\dfrac{25}{100} = 12$ (triệu đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "3/Rational(25,100)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B31-0008",
+    "lesson_id": "t6-b31",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Không khí chứa khoảng $21\\%$ khí oxygen theo thể tích. Có khoảng bao nhiêu mét khối oxygen trong một căn phòng có thể tích $70{,}2\\ \\mathrm{m}^3$?",
+    "options": null,
+    "answer": "14,742",
+    "solution": "Thể tích oxygen khoảng: $70{,}2 \\cdot \\dfrac{21}{100} = 14{,}742\\ (\\mathrm{m}^3)$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('70.2')*21/100"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B31-0009",
+    "lesson_id": "t6-b31",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Trong một cuộc bình chọn, Tân nhận được $120$ phiếu bầu, chiếm $60\\%$ tổng số phiếu bình chọn. Có bao nhiêu người đã tham gia bình chọn?",
+    "options": null,
+    "answer": "200",
+    "solution": "Số người tham gia: $120 : \\dfrac{60}{100} = 200$ (người).",
+    "source": "ai",
+    "verify": {
+      "expr": "120/Rational(60,100)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B31-0010",
+    "lesson_id": "t6-b31",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Lãi suất tiền gửi kì hạn một năm của một ngân hàng là $7{,}4\\%$. Bác Đức gửi $150$ triệu đồng. Sau một năm, bác Đức rút cả vốn lẫn lãi thì nhận được bao nhiêu triệu đồng?",
+    "options": null,
+    "answer": "161,1",
+    "solution": "Tiền lãi: $150 \\cdot \\dfrac{7{,}4}{100} = 11{,}1$ (triệu đồng).\nCả vốn lẫn lãi: $150 + 11{,}1 = 161{,}1$ (triệu đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "150 + 150*Rational('7.4')/100"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B31-0011",
+    "lesson_id": "t6-b31",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Giá niêm yết của một chiếc điện thoại là $625$ nghìn đồng. Trong chương trình khuyến mại, mặt hàng này được giảm giá $10\\%$. Người mua được giảm bao nhiêu nghìn đồng?",
+    "options": null,
+    "answer": "62,5",
+    "solution": "Số tiền được giảm: $625 \\cdot \\dfrac{10}{100} = 62{,}5$ (nghìn đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "625*10/100"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B31-0012",
+    "lesson_id": "t6-b31",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Năm 1989 cả nước có $914\\,396$ người dân tộc Mường. Sau $30$ năm, số người Mường tăng lên thành $1\\,452\\,095$ người. Số người Mường đã tăng bao nhiêu phần trăm (làm tròn đến hàng phần mười, nhập số trước dấu %)?",
+    "options": null,
+    "answer": "58,8",
+    "solution": "Số người tăng thêm: $1\\,452\\,095 - 914\\,396 = 537\\,699$ (người).\nTỉ số phần trăm: $\\dfrac{537\\,699}{914\\,396} \\cdot 100\\% \\approx 58{,}80\\ldots\\%$.\nLàm tròn đến hàng phần mười: $58{,}8\\%$.",
+    "source": "ai",
+    "verify": {
+      "expr": "round((1452095-914396)*1000/914396)/10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]

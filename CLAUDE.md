@@ -19,11 +19,11 @@ Supabase (Auth, Postgres, RLS) · KaTeX · sau này: PayOS, Resend · deploy Ver
 - `bash supabase/tests/run.sh` chạy mọi migration + test RLS/chấm điểm trên Postgres 16 tạm. Thêm test vào supabase/tests/10_checks.sql khi đổi SQL.
 
 ## Cấu trúc
-- `content/curriculum/toan-{7,8}.json` mục lục SGK (chương, bài, trang). Nguồn duy nhất về khung bài.
+- `content/curriculum/toan-{6,7,8,9}.json` mục lục SGK (chương, bài, trang). Nguồn duy nhất về khung bài.
 - `src/lib/curriculum.ts` đọc khung chương trình · `src/lib/supabase/` client server/browser
 - `src/app/hoc/[lop]` danh mục bài · `src/app/dang-nhap` đăng nhập/đăng ký · `src/app/tai-khoan`
 - `src/components/MathText.tsx` hiển thị $...$ bằng KaTeX
-- `content/questions/*.json` câu hỏi gốc, định dạng ở docs/question-format.md
+- `content/questions/*.json` câu hỏi gốc, định dạng ở docs/question-format.md. File `t{lop}-c{so}.json` = 1 chương (vd t6-c1)
 - `src/lib/questions.ts` luật kiểm tra câu hỏi · `src/app/admin` ngân hàng câu, nhập, duyệt
 - Làm bài: `/hoc/[lop]/bai/[so]` luyện tập (components/quiz/Practice), `/hoc/[lop]/chuong/[ma]` kiểm tra 15 phút (TimedTest)
 - Chấm điểm chỉ trong SQL: get_questions (không đáp án), check_answer, submit_attempt, score_answer (0003)

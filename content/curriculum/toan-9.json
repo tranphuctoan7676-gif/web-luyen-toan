@@ -1,0 +1,291 @@
+{
+  "subject": "toan",
+  "grade": 9,
+  "book": "ket-noi-tri-thuc",
+  "bookName": "Kết nối tri thức với cuộc sống (NXB Giáo dục Việt Nam)",
+  "source": "Mục lục SGK Toán 9 tập một và tập hai",
+  "chapters": [
+    {
+      "id": "t9-ci",
+      "code": "I",
+      "title": "Phương trình và hệ hai phương trình bậc nhất hai ẩn",
+      "strand": "so-dai-so",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t9-b01",
+          "number": 1,
+          "title": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+          "page": 5
+        },
+        {
+          "id": "t9-b02",
+          "number": 2,
+          "title": "Giải hệ hai phương trình bậc nhất hai ẩn",
+          "page": 11
+        },
+        {
+          "id": "t9-b03",
+          "number": 3,
+          "title": "Giải bài toán bằng cách lập hệ phương trình",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "id": "t9-cii",
+      "code": "II",
+      "title": "Phương trình và bất phương trình bậc nhất một ẩn",
+      "strand": "so-dai-so",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t9-b04",
+          "number": 4,
+          "title": "Phương trình quy về phương trình bậc nhất một ẩn",
+          "page": 26
+        },
+        {
+          "id": "t9-b05",
+          "number": 5,
+          "title": "Bất đẳng thức và tính chất",
+          "page": 31
+        },
+        {
+          "id": "t9-b06",
+          "number": 6,
+          "title": "Bất phương trình bậc nhất một ẩn",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "id": "t9-ciii",
+      "code": "III",
+      "title": "Căn bậc hai và căn bậc ba",
+      "strand": "so-dai-so",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t9-b07",
+          "number": 7,
+          "title": "Căn bậc hai và căn thức bậc hai",
+          "page": 44
+        },
+        {
+          "id": "t9-b08",
+          "number": 8,
+          "title": "Khai căn bậc hai với phép nhân và phép chia",
+          "page": 49
+        },
+        {
+          "id": "t9-b09",
+          "number": 9,
+          "title": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+          "page": 54
+        },
+        {
+          "id": "t9-b10",
+          "number": 10,
+          "title": "Căn bậc ba và căn thức bậc ba",
+          "page": 60
+        }
+      ]
+    },
+    {
+      "id": "t9-civ",
+      "code": "IV",
+      "title": "Hệ thức lượng trong tam giác vuông",
+      "strand": "hinh-hoc-do-luong",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t9-b11",
+          "number": 11,
+          "title": "Tỉ số lượng giác của góc nhọn",
+          "page": 66
+        },
+        {
+          "id": "t9-b12",
+          "number": 12,
+          "title": "Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng",
+          "page": 74
+        }
+      ]
+    },
+    {
+      "id": "t9-cv",
+      "code": "V",
+      "title": "Đường tròn",
+      "strand": "hinh-hoc-do-luong",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t9-b13",
+          "number": 13,
+          "title": "Mở đầu về đường tròn",
+          "page": 83
+        },
+        {
+          "id": "t9-b14",
+          "number": 14,
+          "title": "Cung và dây của một đường tròn",
+          "page": 87
+        },
+        {
+          "id": "t9-b15",
+          "number": 15,
+          "title": "Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên",
+          "page": 91
+        },
+        {
+          "id": "t9-b16",
+          "number": 16,
+          "title": "Vị trí tương đối của đường thẳng và đường tròn",
+          "page": 99
+        },
+        {
+          "id": "t9-b17",
+          "number": 17,
+          "title": "Vị trí tương đối của hai đường tròn",
+          "page": 104
+        }
+      ]
+    },
+    {
+      "id": "t9-cvi",
+      "code": "VI",
+      "title": "Hàm số y = ax² (a ≠ 0). Phương trình bậc hai một ẩn",
+      "strand": "so-dai-so",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t9-b18",
+          "number": 18,
+          "title": "Hàm số y = ax² (a ≠ 0)",
+          "page": 4
+        },
+        {
+          "id": "t9-b19",
+          "number": 19,
+          "title": "Phương trình bậc hai một ẩn",
+          "page": 10
+        },
+        {
+          "id": "t9-b20",
+          "number": 20,
+          "title": "Định lí Viète và ứng dụng",
+          "page": 21
+        },
+        {
+          "id": "t9-b21",
+          "number": 21,
+          "title": "Giải bài toán bằng cách lập phương trình",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "t9-cvii",
+      "code": "VII",
+      "title": "Tần số và tần số tương đối",
+      "strand": "thong-ke-xac-suat",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t9-b22",
+          "number": 22,
+          "title": "Bảng tần số và biểu đồ tần số",
+          "page": 32
+        },
+        {
+          "id": "t9-b23",
+          "number": 23,
+          "title": "Bảng tần số tương đối và biểu đồ tần số tương đối",
+          "page": 38
+        },
+        {
+          "id": "t9-b24",
+          "number": 24,
+          "title": "Bảng tần số, tần số tương đối ghép nhóm và biểu đồ",
+          "page": 46
+        }
+      ]
+    },
+    {
+      "id": "t9-cviii",
+      "code": "VIII",
+      "title": "Xác suất của biến cố trong một số mô hình xác suất đơn giản",
+      "strand": "thong-ke-xac-suat",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t9-b25",
+          "number": 25,
+          "title": "Phép thử ngẫu nhiên và không gian mẫu",
+          "page": 56
+        },
+        {
+          "id": "t9-b26",
+          "number": 26,
+          "title": "Xác suất của biến cố liên quan tới phép thử",
+          "page": 60
+        }
+      ]
+    },
+    {
+      "id": "t9-cix",
+      "code": "IX",
+      "title": "Đường tròn ngoại tiếp và đường tròn nội tiếp",
+      "strand": "hinh-hoc-do-luong",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t9-b27",
+          "number": 27,
+          "title": "Góc nội tiếp",
+          "page": 67
+        },
+        {
+          "id": "t9-b28",
+          "number": 28,
+          "title": "Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác",
+          "page": 72
+        },
+        {
+          "id": "t9-b29",
+          "number": 29,
+          "title": "Tứ giác nội tiếp",
+          "page": 80
+        },
+        {
+          "id": "t9-b30",
+          "number": 30,
+          "title": "Đa giác đều",
+          "page": 84
+        }
+      ]
+    },
+    {
+      "id": "t9-cx",
+      "code": "X",
+      "title": "Một số hình khối trong thực tiễn",
+      "strand": "hinh-hoc-do-luong",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t9-b31",
+          "number": 31,
+          "title": "Hình trụ và hình nón",
+          "page": 93
+        },
+        {
+          "id": "t9-b32",
+          "number": 32,
+          "title": "Hình cầu",
+          "page": 101
+        }
+      ]
+    }
+  ]
+}

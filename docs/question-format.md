@@ -6,7 +6,7 @@ Mỗi file trong `content/questions/` là một mảng JSON. Một câu hỏi:
 | --- | --- | --- |
 | `id` | có | Mã duy nhất, dạng `T8-B06-0001` (lớp, bài, số thứ tự) |
 | `lesson_id` | có | Mã bài trong `content/curriculum`, ví dụ `t8-b06` |
-| `grade` | có | 7 hoặc 8, phải khớp `lesson_id` |
+| `grade` | có | 6, 7, 8 hoặc 9, phải khớp `lesson_id` |
 | `type` | có | `mcq` (4 lựa chọn), `true_false` (4 ý Đúng/Sai), `short` (trả lời ngắn bằng số) |
 | `level` | có | `nhan_biet`, `thong_hieu`, `van_dung`, `van_dung_cao` |
 | `content` | có | Đề bài, công thức trong `$...$` |

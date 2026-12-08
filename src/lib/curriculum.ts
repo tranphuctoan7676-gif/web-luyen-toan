@@ -1,5 +1,7 @@
+import toan6 from "../../content/curriculum/toan-6.json";
 import toan7 from "../../content/curriculum/toan-7.json";
 import toan8 from "../../content/curriculum/toan-8.json";
+import toan9 from "../../content/curriculum/toan-9.json";
 
 export type Strand = "so-dai-so" | "hinh-hoc-do-luong" | "thong-ke-xac-suat";
 
@@ -28,8 +30,10 @@ export const STRAND_LABELS: Record<Strand, string> = {
 };
 
 const CURRICULA: Record<number, Curriculum> = {
+  6: toan6 as Curriculum,
   7: toan7 as Curriculum,
   8: toan8 as Curriculum,
+  9: toan9 as Curriculum,
 };
 
 export const SUPPORTED_GRADES = Object.keys(CURRICULA).map(Number);
