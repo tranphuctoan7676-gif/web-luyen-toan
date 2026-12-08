@@ -2,13 +2,24 @@
 
 Web luyện bài Toán 7, 8 theo SGK Kết nối tri thức với cuộc sống.
 
-## Chạy thử trên máy
+## Cài database Supabase (làm 1 lần)
+
+1. Vào Supabase > SQL Editor > New query.
+2. Dán toàn bộ `supabase/migrations/0001_profiles.sql`, bấm **Run**.
+3. New query, dán `supabase/migrations/0002_questions.sql`, bấm **Run**.
+4. Đăng ký tài khoản trên web, rồi chạy câu sau để thành admin (thay email):
+   `update public.profiles set role = 'admin' where id = (select id from auth.users where email = 'email-cua-ban@gmail.com');`
+
+## Chạy trên máy
 
 1. Cài Node.js 20 trở lên.
-2. Tạo project miễn phí ở https://supabase.com (region Singapore).
-3. Mở SQL Editor trong Supabase, dán nội dung `supabase/migrations/0001_profiles.sql`, bấm Run.
-4. Copy `.env.example` thành `.env.local`, điền URL và anon key (Project Settings > API).
-5. `npm install` rồi `npm run dev`, mở http://localhost:3000
+2. Copy `.env.example` thành `.env.local` (đã có URL và publishable key).
+3. `npm install` rồi `npm run dev`, mở http://localhost:3000
 
-Đăng nhập Google: bật Google trong Supabase > Authentication > Providers.
-Tài khoản admin: sau khi đăng ký, vào bảng `profiles` trong Supabase đổi `role` thành `admin`.
+Đăng nhập Google: bật Google trong Supabase > Authentication > Sign In / Providers.
+Supabase > Authentication > URL Configuration: thêm địa chỉ web (localhost và tên miền thật) vào Redirect URLs.
+
+## Câu hỏi
+
+Định dạng và quy trình duyệt: `docs/question-format.md`. Kiểm tra đáp án bằng SymPy:
+`pip install -r scripts/requirements.txt` rồi `python scripts/verify_questions.py content/questions/<file>.json`.

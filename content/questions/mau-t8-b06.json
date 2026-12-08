@@ -1,0 +1,82 @@
+[
+  {
+    "id": "T8-B06-0001",
+    "lesson_id": "t8-b06",
+    "grade": 8,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Khai triển $(x + 2)^2$ ta được:",
+    "options": [
+      "$x^2 + 4x + 4$",
+      "$x^2 + 2x + 4$",
+      "$x^2 + 4$",
+      "$x^2 + 4x + 2$"
+    ],
+    "answer": 0,
+    "solution": "Áp dụng bình phương của một tổng $(A + B)^2 = A^2 + 2AB + B^2$ với $A = x$, $B = 2$:\n$(x + 2)^2 = x^2 + 2 \\cdot x \\cdot 2 + 2^2 = x^2 + 4x + 4$.",
+    "verify": {
+      "expr": "expand((x+2)**2)",
+      "options": [
+        "x**2+4*x+4",
+        "x**2+2*x+4",
+        "x**2+4",
+        "x**2+4*x+2"
+      ]
+    },
+    "source": "mau",
+    "checks": {
+      "sympy": "pass"
+    }
+  },
+  {
+    "id": "T8-B06-0002",
+    "lesson_id": "t8-b06",
+    "grade": 8,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính nhanh: $101^2 - 99^2$.",
+    "options": null,
+    "answer": "400",
+    "solution": "Áp dụng hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$101^2 - 99^2 = (101 - 99)(101 + 99) = 2 \\cdot 200 = 400$.",
+    "verify": {
+      "expr": "101**2 - 99**2"
+    },
+    "source": "mau",
+    "checks": {
+      "sympy": "pass"
+    }
+  },
+  {
+    "id": "T8-B06-0003",
+    "lesson_id": "t8-b06",
+    "grade": 8,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$(x - 3)^2 = x^2 - 6x + 9$",
+      "$x^2 - 9 = (x - 3)(x + 3)$",
+      "$(2x + 1)^2 = 4x^2 + 2x + 1$",
+      "$(x + y)^2 - (x - y)^2 = 2xy$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "solution": "a) Đúng: $(x - 3)^2 = x^2 - 2 \\cdot x \\cdot 3 + 3^2 = x^2 - 6x + 9$.\nb) Đúng: hiệu hai bình phương $x^2 - 3^2 = (x - 3)(x + 3)$.\nc) Sai: $(2x + 1)^2 = 4x^2 + 4x + 1$.\nd) Sai: $(x + y)^2 - (x - y)^2 = (x^2 + 2xy + y^2) - (x^2 - 2xy + y^2) = 4xy$.",
+    "verify": {
+      "statements": [
+        "Eq(expand((x-3)**2), x**2-6*x+9)",
+        "Eq(expand((x-3)*(x+3)), x**2-9)",
+        "Eq(expand((2*x+1)**2), 4*x**2+2*x+1)",
+        "Eq(expand((x+y)**2-(x-y)**2), 2*x*y)"
+      ]
+    },
+    "source": "mau",
+    "checks": {
+      "sympy": "pass"
+    }
+  }
+]
