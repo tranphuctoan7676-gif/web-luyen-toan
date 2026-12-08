@@ -1,0 +1,1450 @@
+[
+  {
+    "id": "T6-B23-0001",
+    "lesson_id": "t6-b23",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cách viết nào sau đây cho ta một phân số?",
+    "options": [
+      "$\\dfrac{2{,}5}{-4}$",
+      "$\\dfrac{4}{0}$",
+      "$\\dfrac{3}{-8}$",
+      "$\\dfrac{1{,}5}{7}$"
+    ],
+    "answer": 2,
+    "solution": "Với $a, b \\in \\mathbb{Z}$, $b \\ne 0$, ta gọi $\\dfrac{a}{b}$ là một phân số.\n$\\dfrac{3}{-8}$ có tử $3$ và mẫu $-8$ là số nguyên khác $0$ nên là phân số.\n$\\dfrac{2{,}5}{-4}$ và $\\dfrac{1{,}5}{7}$ có tử không phải số nguyên; $\\dfrac{4}{0}$ có mẫu bằng $0$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B23-0002",
+    "lesson_id": "t6-b23",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Kết quả của phép chia $(-2) : 7$ viết dưới dạng phân số là:",
+    "options": [
+      "$\\dfrac{7}{-2}$",
+      "$\\dfrac{-2}{7}$",
+      "$\\dfrac{2}{7}$",
+      "$\\dfrac{-7}{2}$"
+    ],
+    "answer": 1,
+    "solution": "Thương của phép chia số nguyên $a$ cho số nguyên $b$ ($b \\ne 0$) được viết là $\\dfrac{a}{b}$.\nVậy $(-2) : 7 = \\dfrac{-2}{7}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-2,7)",
+      "options": [
+        "Rational(7,-2)",
+        "Rational(-2,7)",
+        "Rational(2,7)",
+        "Rational(-7,2)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B23-0003",
+    "lesson_id": "t6-b23",
+    "grade": 6,
+    "type": "true_false",
+    "level": "nhan_biet",
+    "content": "Cho phân số $\\dfrac{5}{-8}$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Tử số là $5$",
+      "Mẫu số là $8$",
+      "Phân số được đọc là “năm phần âm tám”",
+      "$\\dfrac{5}{-8} = \\dfrac{-5}{8}$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: tử số là $5$.\nb) Sai: mẫu số là $-8$.\nc) Đúng.\nd) Đúng: vì $5 \\cdot 8 = (-8) \\cdot (-5)$ (cùng bằng $40$).",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "True",
+        "False",
+        null,
+        "Eq(Rational(5,-8), Rational(-5,8))"
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B23-0004",
+    "lesson_id": "t6-b23",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cặp phân số nào sau đây bằng nhau?",
+    "options": [
+      "$\\dfrac{-3}{5}$ và $\\dfrac{9}{-15}$",
+      "$\\dfrac{-1}{-4}$ và $\\dfrac{-1}{4}$",
+      "$\\dfrac{2}{5}$ và $\\dfrac{1}{3}$",
+      "$\\dfrac{3}{9}$ và $\\dfrac{4}{10}$"
+    ],
+    "answer": 0,
+    "solution": "Quy tắc bằng nhau: $\\dfrac{a}{b} = \\dfrac{c}{d}$ nếu $a \\cdot d = b \\cdot c$.\n$\\dfrac{-3}{5} = \\dfrac{9}{-15}$ vì $(-3) \\cdot (-15) = 5 \\cdot 9$ (cùng bằng $45$).\n$\\dfrac{-1}{-4}$ và $\\dfrac{-1}{4}$: $(-1) \\cdot 4 = -4$, $(-4) \\cdot (-1) = 4$, không bằng nhau. Hai cặp còn lại cũng không bằng nhau.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "Eq(Rational(-3,5),Rational(9,-15))",
+        "Eq(Rational(-1,-4),Rational(-1,4))",
+        "Eq(Rational(2,5),Rational(1,3))",
+        "Eq(Rational(3,9),Rational(4,10))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B23-0005",
+    "lesson_id": "t6-b23",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm số nguyên $x$, biết $\\dfrac{x}{5} = \\dfrac{-6}{10}$.",
+    "options": null,
+    "answer": "-3",
+    "solution": "Theo quy tắc bằng nhau của hai phân số: $x \\cdot 10 = 5 \\cdot (-6) = -30$.\nSuy ra $x = -30 : 10 = -3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "5*(-6)/10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B23-0006",
+    "lesson_id": "t6-b23",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Rút gọn phân số $\\dfrac{-28}{21}$ về phân số tối giản, ta được:",
+    "options": [
+      "$\\dfrac{-4}{3}$",
+      "$\\dfrac{4}{3}$",
+      "$\\dfrac{-14}{7}$",
+      "$\\dfrac{-7}{3}$"
+    ],
+    "answer": 0,
+    "solution": "ƯCLN(28, 21) = $7$.\nChia cả tử và mẫu cho $7$: $\\dfrac{-28}{21} = \\dfrac{-28 : 7}{21 : 7} = \\dfrac{-4}{3}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-28,21)",
+      "options": [
+        "Rational(-4,3)",
+        "Rational(4,3)",
+        "Rational(-14,7)+100",
+        "Rational(-7,3)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B23-0007",
+    "lesson_id": "t6-b23",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Viết phân số $\\dfrac{3}{-4}$ thành phân số bằng nó và có mẫu dương:",
+    "options": [
+      "$\\dfrac{3}{4}$",
+      "$\\dfrac{-3}{4}$",
+      "$\\dfrac{-3}{-4}$",
+      "$\\dfrac{4}{-3}$"
+    ],
+    "answer": 1,
+    "solution": "Nhân cả tử và mẫu với $-1$ (tính chất cơ bản của phân số):\n$\\dfrac{3}{-4} = \\dfrac{3 \\cdot (-1)}{(-4) \\cdot (-1)} = \\dfrac{-3}{4}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(3,-4)",
+      "options": [
+        "Rational(3,4)",
+        "Rational(-3,4)",
+        "Rational(3,4)+100",
+        "Rational(4,-3)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B23-0008",
+    "lesson_id": "t6-b23",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$\\dfrac{-9}{12} = \\dfrac{-3}{4}$",
+      "$\\dfrac{1}{2} = \\dfrac{8}{16}$",
+      "$\\dfrac{-1}{-4} = \\dfrac{1}{4}$",
+      "$\\dfrac{2}{3} = \\dfrac{4}{9}$"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $(-9) \\cdot 4 = 12 \\cdot (-3)$ (cùng bằng $-36$).\nb) Đúng: $1 \\cdot 16 = 2 \\cdot 8$.\nc) Đúng: $(-1) \\cdot 4 = (-4) \\cdot 1$.\nd) Sai: $2 \\cdot 9 = 18$, $3 \\cdot 4 = 12$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Rational(-9,12),Rational(-3,4))",
+        "Eq(Rational(1,2),Rational(8,16))",
+        "Eq(Rational(-1,-4),Rational(1,4))",
+        "Eq(Rational(2,3),Rational(4,9))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B23-0009",
+    "lesson_id": "t6-b23",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tìm số nguyên $x$, biết $\\dfrac{-2}{x} = \\dfrac{8}{-12}$.",
+    "options": null,
+    "answer": "3",
+    "solution": "Theo quy tắc bằng nhau: $(-2) \\cdot (-12) = x \\cdot 8$, tức là $24 = 8x$.\nSuy ra $x = 24 : 8 = 3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-2)*(-12)/8"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B23-0010",
+    "lesson_id": "t6-b23",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Phân số $\\dfrac{-3}{2}$ bằng phân số có mẫu là $-10$. Tử số của phân số đó là bao nhiêu?",
+    "options": null,
+    "answer": "15",
+    "solution": "Ta có $-10 = 2 \\cdot (-5)$.\nNhân cả tử và mẫu của $\\dfrac{-3}{2}$ với $-5$: $\\dfrac{-3}{2} = \\dfrac{(-3) \\cdot (-5)}{2 \\cdot (-5)} = \\dfrac{15}{-10}$.\nTử số là $15$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-3)*(-10)/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B23-0011",
+    "lesson_id": "t6-b23",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Có $15$ phút. Viết khoảng thời gian đó dưới dạng phân số tối giản với đơn vị là giờ:",
+    "options": [
+      "$\\dfrac{15}{60}$ giờ",
+      "$\\dfrac{1}{4}$ giờ",
+      "$\\dfrac{1}{15}$ giờ",
+      "$\\dfrac{3}{4}$ giờ"
+    ],
+    "answer": 1,
+    "solution": "$1$ giờ $= 60$ phút nên $15$ phút $= \\dfrac{15}{60}$ giờ.\nRút gọn: $\\dfrac{15}{60} = \\dfrac{15 : 15}{60 : 15} = \\dfrac{1}{4}$ (giờ). $\\dfrac{15}{60}$ chưa là phân số tối giản.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B23-0012",
+    "lesson_id": "t6-b23",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Có bao nhiêu số nguyên $n$ để phân số $\\dfrac{6}{n}$ có giá trị là một số nguyên?",
+    "options": null,
+    "answer": "8",
+    "solution": "$\\dfrac{6}{n}$ là số nguyên khi $n$ là ước của $6$ (và $n \\ne 0$).\nCác ước của $6$ là $1; -1; 2; -2; 3; -3; 6; -6$.\nVậy có $8$ số nguyên $n$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*divisor_count(6)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B24-0001",
+    "lesson_id": "t6-b24",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Quy đồng mẫu hai phân số $\\dfrac{5}{6}$ và $\\dfrac{7}{4}$ với mẫu chung là BCNN của các mẫu, ta được:",
+    "options": [
+      "$\\dfrac{10}{12}$ và $\\dfrac{21}{12}$",
+      "$\\dfrac{20}{24}$ và $\\dfrac{42}{24}$",
+      "$\\dfrac{5}{12}$ và $\\dfrac{7}{12}$",
+      "$\\dfrac{10}{12}$ và $\\dfrac{14}{12}$"
+    ],
+    "answer": 0,
+    "solution": "BCNN(6, 4) = $12$. Thừa số phụ: $12 : 6 = 2$; $12 : 4 = 3$.\n$\\dfrac{5}{6} = \\dfrac{5 \\cdot 2}{6 \\cdot 2} = \\dfrac{10}{12}$; $\\dfrac{7}{4} = \\dfrac{7 \\cdot 3}{4 \\cdot 3} = \\dfrac{21}{12}$.\nPhương án $\\dfrac{20}{24}$ và $\\dfrac{42}{24}$ đúng giá trị nhưng mẫu chung $24$ không phải là BCNN của các mẫu.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B24-0002",
+    "lesson_id": "t6-b24",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hỗn số $3\\dfrac{4}{5}$ viết dưới dạng phân số là:",
+    "options": [
+      "$\\dfrac{12}{5}$",
+      "$\\dfrac{19}{5}$",
+      "$\\dfrac{17}{5}$",
+      "$\\dfrac{7}{5}$"
+    ],
+    "answer": 1,
+    "solution": "$3\\dfrac{4}{5} = \\dfrac{3 \\cdot 5 + 4}{5} = \\dfrac{19}{5}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "3 + Rational(4,5)",
+      "options": [
+        "Rational(12,5)",
+        "Rational(19,5)",
+        "Rational(17,5)",
+        "Rational(7,5)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B24-0003",
+    "lesson_id": "t6-b24",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Khẳng định nào sau đây đúng?",
+    "options": [
+      "$\\dfrac{-15}{81} > \\dfrac{7}{90}$",
+      "$\\dfrac{-15}{81} < \\dfrac{7}{90}$",
+      "$\\dfrac{-15}{81} = \\dfrac{7}{90}$",
+      "$\\dfrac{-15}{81} > 0$"
+    ],
+    "answer": 1,
+    "solution": "$\\dfrac{-15}{81} < 0$ (phân số âm) và $0 < \\dfrac{7}{90}$ (phân số dương).\nDo đó $\\dfrac{-15}{81} < \\dfrac{7}{90}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "Rational(-15,81) > Rational(7,90)",
+        "Rational(-15,81) < Rational(7,90)",
+        "Eq(Rational(-15,81),Rational(7,90))",
+        "Rational(-15,81) > 0"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B24-0004",
+    "lesson_id": "t6-b24",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "So sánh hai phân số $\\dfrac{-7}{12}$ và $\\dfrac{-11}{18}$:",
+    "options": [
+      "$\\dfrac{-7}{12} < \\dfrac{-11}{18}$",
+      "$\\dfrac{-7}{12} = \\dfrac{-11}{18}$",
+      "$\\dfrac{-7}{12} > \\dfrac{-11}{18}$",
+      "Không so sánh được"
+    ],
+    "answer": 2,
+    "solution": "BCNN(12, 18) = $36$.\n$\\dfrac{-7}{12} = \\dfrac{-21}{36}$; $\\dfrac{-11}{18} = \\dfrac{-22}{36}$.\nVì $-21 > -22$ nên $\\dfrac{-21}{36} > \\dfrac{-22}{36}$, do đó $\\dfrac{-7}{12} > \\dfrac{-11}{18}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "Rational(-7,12) < Rational(-11,18)",
+        "Eq(Rational(-7,12),Rational(-11,18))",
+        "Rational(-7,12) > Rational(-11,18)",
+        "False"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B24-0005",
+    "lesson_id": "t6-b24",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Viết phân số $\\dfrac{24}{7}$ dưới dạng hỗn số:",
+    "options": [
+      "$3\\dfrac{3}{7}$",
+      "$3\\dfrac{4}{7}$",
+      "$2\\dfrac{10}{7}$",
+      "$4\\dfrac{3}{7}$"
+    ],
+    "answer": 0,
+    "solution": "$24 : 7 = 3$ (dư $3$).\nVậy $\\dfrac{24}{7} = 3\\dfrac{3}{7}$. Cách viết $2\\dfrac{10}{7}$ không phải hỗn số vì phần phân số $\\dfrac{10}{7}$ không nhỏ hơn $1$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(24,7)",
+      "options": [
+        "3+Rational(3,7)",
+        "3+Rational(4,7)",
+        "2+Rational(10,7)+100",
+        "4+Rational(3,7)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B24-0006",
+    "lesson_id": "t6-b24",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "So sánh $\\dfrac{7}{10}$ và $\\dfrac{11}{15}$:",
+    "options": [
+      "$\\dfrac{7}{10} > \\dfrac{11}{15}$",
+      "$\\dfrac{7}{10} < \\dfrac{11}{15}$",
+      "$\\dfrac{7}{10} = \\dfrac{11}{15}$",
+      "Không so sánh được"
+    ],
+    "answer": 1,
+    "solution": "BCNN(10, 15) = $30$.\n$\\dfrac{7}{10} = \\dfrac{21}{30}$; $\\dfrac{11}{15} = \\dfrac{22}{30}$.\nVì $21 < 22$ nên $\\dfrac{7}{10} < \\dfrac{11}{15}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "Rational(7,10) > Rational(11,15)",
+        "Rational(7,10) < Rational(11,15)",
+        "Eq(Rational(7,10),Rational(11,15))",
+        "False"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B24-0007",
+    "lesson_id": "t6-b24",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$\\dfrac{-1}{8} < \\dfrac{-5}{24}$",
+      "$\\dfrac{3}{20} > \\dfrac{6}{15}$",
+      "$\\dfrac{5}{3}$ kg $> \\dfrac{15}{11}$ kg",
+      "$\\dfrac{5}{6}$ km/h $< \\dfrac{4}{5}$ km/h"
+    ],
+    "answer": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "solution": "a) Sai: $\\dfrac{-1}{8} = \\dfrac{-3}{24}$ và $-3 > -5$ nên $\\dfrac{-1}{8} > \\dfrac{-5}{24}$.\nb) Sai: $\\dfrac{3}{20} = \\dfrac{9}{60}$, $\\dfrac{6}{15} = \\dfrac{24}{60}$, nên $\\dfrac{3}{20} < \\dfrac{6}{15}$.\nc) Đúng: $\\dfrac{5}{3} = \\dfrac{55}{33}$, $\\dfrac{15}{11} = \\dfrac{45}{33}$, nên $\\dfrac{5}{3} > \\dfrac{15}{11}$.\nd) Sai: $\\dfrac{5}{6} = \\dfrac{25}{30}$, $\\dfrac{4}{5} = \\dfrac{24}{30}$, nên $\\dfrac{5}{6} > \\dfrac{4}{5}$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Rational(-1,8) < Rational(-5,24)",
+        "Rational(3,20) > Rational(6,15)",
+        "Rational(5,3) > Rational(15,11)",
+        "Rational(5,6) < Rational(4,5)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B24-0008",
+    "lesson_id": "t6-b24",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Lớp 6A có $\\dfrac{4}{5}$ số học sinh thích bóng bàn, $\\dfrac{7}{10}$ số học sinh thích bóng đá và $\\dfrac{1}{2}$ số học sinh thích bóng chuyền. Môn thể thao nào được các bạn lớp 6A yêu thích nhất?",
+    "options": [
+      "Bóng bàn",
+      "Bóng đá",
+      "Bóng chuyền",
+      "Ba môn được thích như nhau"
+    ],
+    "answer": 0,
+    "solution": "Quy đồng mẫu với mẫu chung $10$: $\\dfrac{4}{5} = \\dfrac{8}{10}$; $\\dfrac{7}{10}$; $\\dfrac{1}{2} = \\dfrac{5}{10}$.\nVì $8 > 7 > 5$ nên $\\dfrac{4}{5}$ lớn nhất. Bóng bàn được yêu thích nhất.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B24-0009",
+    "lesson_id": "t6-b24",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Chiều dài (đơn vị: feet) của bốn loài động vật có vú nhỏ nhất thế giới: chuột chù châu Âu $\\dfrac{5}{12}$; dơi Kitti $\\dfrac{83}{100}$; chuột túi có gai $\\dfrac{1}{4}$; sóc chuột phương Đông $\\dfrac{1}{3}$. Loài nào có chiều dài lớn nhất?",
+    "options": [
+      "Chuột chù châu Âu",
+      "Dơi Kitti",
+      "Chuột túi có gai",
+      "Sóc chuột phương Đông"
+    ],
+    "answer": 1,
+    "solution": "Ta có $\\dfrac{5}{12} < \\dfrac{6}{12} = \\dfrac{1}{2}$; $\\dfrac{1}{4} < \\dfrac{1}{2}$; $\\dfrac{1}{3} < \\dfrac{1}{2}$; còn $\\dfrac{83}{100} > \\dfrac{50}{100} = \\dfrac{1}{2}$.\nVậy $\\dfrac{83}{100}$ lớn nhất, dơi Kitti dài nhất.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B24-0010",
+    "lesson_id": "t6-b24",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Mẹ có $15$ quả táo, mẹ muốn chia đều cho bốn anh em. Viết số táo mỗi người nhận được dưới dạng hỗn số $a\\dfrac{b}{c}$ (quả). Phần nguyên $a$ bằng bao nhiêu?",
+    "options": null,
+    "answer": "3",
+    "solution": "Mỗi người được $\\dfrac{15}{4}$ quả táo.\n$15 : 4 = 3$ (dư $3$) nên $\\dfrac{15}{4} = 3\\dfrac{3}{4}$.\nMỗi người được $3$ quả táo và $\\dfrac{3}{4}$ quả táo. Phần nguyên là $3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "floor(Rational(15,4))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B24-0011",
+    "lesson_id": "t6-b24",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Sắp xếp các phân số $\\dfrac{2}{3}; \\dfrac{-1}{2}; \\dfrac{3}{4}; \\dfrac{-2}{3}$ theo thứ tự tăng dần:",
+    "options": [
+      "$\\dfrac{-1}{2}; \\dfrac{-2}{3}; \\dfrac{2}{3}; \\dfrac{3}{4}$",
+      "$\\dfrac{-2}{3}; \\dfrac{-1}{2}; \\dfrac{2}{3}; \\dfrac{3}{4}$",
+      "$\\dfrac{-2}{3}; \\dfrac{-1}{2}; \\dfrac{3}{4}; \\dfrac{2}{3}$",
+      "$\\dfrac{3}{4}; \\dfrac{2}{3}; \\dfrac{-1}{2}; \\dfrac{-2}{3}$"
+    ],
+    "answer": 1,
+    "solution": "Quy đồng mẫu với mẫu chung $12$: $\\dfrac{2}{3} = \\dfrac{8}{12}$; $\\dfrac{-1}{2} = \\dfrac{-6}{12}$; $\\dfrac{3}{4} = \\dfrac{9}{12}$; $\\dfrac{-2}{3} = \\dfrac{-8}{12}$.\nVì $-8 < -6 < 8 < 9$ nên thứ tự tăng dần là $\\dfrac{-2}{3}; \\dfrac{-1}{2}; \\dfrac{2}{3}; \\dfrac{3}{4}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B24-0012",
+    "lesson_id": "t6-b24",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Có bao nhiêu số nguyên $x$ thoả mãn $\\dfrac{-5}{3} < \\dfrac{x}{3} < \\dfrac{4}{3}$?",
+    "options": null,
+    "answer": "8",
+    "solution": "Hai phân số cùng mẫu dương, phân số nào có tử lớn hơn thì lớn hơn. Do đó $-5 < x < 4$.\nCác số nguyên $x$ là $-4; -3; -2; -1; 0; 1; 2; 3$.\nVậy có $8$ số.",
+    "source": "ai",
+    "verify": {
+      "expr": "3 - (-4) + 1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B25-0001",
+    "lesson_id": "t6-b25",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Kết quả của phép tính $\\dfrac{-4}{7} + \\dfrac{3}{7}$ là:",
+    "options": [
+      "$\\dfrac{-1}{7}$",
+      "$\\dfrac{1}{7}$",
+      "$\\dfrac{-7}{7}$",
+      "$\\dfrac{-1}{14}$"
+    ],
+    "answer": 0,
+    "solution": "Muốn cộng hai phân số cùng mẫu, ta cộng các tử và giữ nguyên mẫu.\n$\\dfrac{-4}{7} + \\dfrac{3}{7} = \\dfrac{(-4) + 3}{7} = \\dfrac{-1}{7}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-4,7)+Rational(3,7)",
+      "options": [
+        "Rational(-1,7)",
+        "Rational(1,7)",
+        "-1+100",
+        "Rational(-1,14)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B25-0002",
+    "lesson_id": "t6-b25",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số đối của phân số $\\dfrac{-4}{5}$ là:",
+    "options": [
+      "$\\dfrac{-4}{5}$",
+      "$\\dfrac{4}{5}$",
+      "$\\dfrac{5}{4}$",
+      "$\\dfrac{-5}{4}$"
+    ],
+    "answer": 1,
+    "solution": "Hai số đối nhau nếu tổng của chúng bằng $0$.\n$\\dfrac{-4}{5} + \\dfrac{4}{5} = 0$ nên số đối của $\\dfrac{-4}{5}$ là $\\dfrac{4}{5}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "-Rational(-4,5)",
+      "options": [
+        "Rational(-4,5)",
+        "Rational(4,5)",
+        "Rational(5,4)",
+        "Rational(-5,4)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B25-0003",
+    "lesson_id": "t6-b25",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép tính $\\dfrac{-5}{6} + \\dfrac{7}{9}$ là:",
+    "options": [
+      "$\\dfrac{2}{15}$",
+      "$\\dfrac{-1}{18}$",
+      "$\\dfrac{1}{18}$",
+      "$\\dfrac{-12}{18}$"
+    ],
+    "answer": 1,
+    "solution": "BCNN(6, 9) = $18$.\n$\\dfrac{-5}{6} + \\dfrac{7}{9} = \\dfrac{-15}{18} + \\dfrac{14}{18} = \\dfrac{-1}{18}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-5,6)+Rational(7,9)",
+      "options": [
+        "Rational(2,15)",
+        "Rational(-1,18)",
+        "Rational(1,18)",
+        "Rational(-12,18)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B25-0004",
+    "lesson_id": "t6-b25",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép tính $\\dfrac{-5}{8} + \\dfrac{-7}{20}$ là:",
+    "options": [
+      "$\\dfrac{-12}{28}$",
+      "$\\dfrac{-39}{40}$",
+      "$\\dfrac{39}{40}$",
+      "$\\dfrac{-11}{40}$"
+    ],
+    "answer": 1,
+    "solution": "BCNN(8, 20) = $40$.\n$\\dfrac{-5}{8} + \\dfrac{-7}{20} = \\dfrac{-25}{40} + \\dfrac{-14}{40} = \\dfrac{-39}{40}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-5,8)+Rational(-7,20)",
+      "options": [
+        "Rational(-12,28)",
+        "Rational(-39,40)",
+        "Rational(39,40)",
+        "Rational(-11,40)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B25-0005",
+    "lesson_id": "t6-b25",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép tính $\\dfrac{3}{4} - \\dfrac{5}{6}$ là:",
+    "options": [
+      "$\\dfrac{1}{12}$",
+      "$\\dfrac{-2}{10}$",
+      "$\\dfrac{-1}{12}$",
+      "$\\dfrac{-1}{2}$"
+    ],
+    "answer": 2,
+    "solution": "Muốn trừ phân số cho một phân số, ta cộng số bị trừ với số đối của số trừ.\n$\\dfrac{3}{4} - \\dfrac{5}{6} = \\dfrac{9}{12} + \\dfrac{-10}{12} = \\dfrac{-1}{12}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(3,4)-Rational(5,6)",
+      "options": [
+        "Rational(1,12)",
+        "Rational(-2,10)",
+        "Rational(-1,12)",
+        "Rational(-1,2)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B25-0006",
+    "lesson_id": "t6-b25",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$-\\dfrac{1}{2} = \\dfrac{-1}{2} = \\dfrac{1}{-2}$",
+      "$\\dfrac{-7}{12} + \\dfrac{5}{12} = \\dfrac{-1}{6}$",
+      "$\\dfrac{-8}{11} + \\dfrac{-19}{11} = \\dfrac{27}{11}$",
+      "Số đối của $0$ là $0$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng (SGK).\nb) Đúng: $\\dfrac{-7}{12} + \\dfrac{5}{12} = \\dfrac{-2}{12} = \\dfrac{-1}{6}$.\nc) Sai: $\\dfrac{-8}{11} + \\dfrac{-19}{11} = \\dfrac{-27}{11}$.\nd) Đúng: $0 + 0 = 0$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "And(Eq(-Rational(1,2),Rational(-1,2)), Eq(Rational(-1,2),Rational(1,-2)))",
+        "Eq(Rational(-7,12)+Rational(5,12),Rational(-1,6))",
+        "Eq(Rational(-8,11)+Rational(-19,11),Rational(27,11))",
+        "Eq(-0, 0)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B25-0007",
+    "lesson_id": "t6-b25",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính một cách hợp lí: $\\dfrac{-3}{5} + \\dfrac{2}{7} + \\dfrac{-2}{5} + \\dfrac{5}{7}$.",
+    "options": null,
+    "answer": "0",
+    "solution": "$\\dfrac{-3}{5} + \\dfrac{2}{7} + \\dfrac{-2}{5} + \\dfrac{5}{7} = \\left(\\dfrac{-3}{5} + \\dfrac{-2}{5}\\right) + \\left(\\dfrac{2}{7} + \\dfrac{5}{7}\\right)$\n$= \\dfrac{-5}{5} + \\dfrac{7}{7} = (-1) + 1 = 0$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-3,5)+Rational(2,7)+Rational(-2,5)+Rational(5,7)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B25-0008",
+    "lesson_id": "t6-b25",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tuấn ước tính cần $3$ giờ để hoàn thành bức tranh. Buổi sáng bạn dành ra $\\dfrac{2}{3}$ giờ, buổi chiều dành tiếp $\\dfrac{5}{3}$ giờ để vẽ. Hỏi buổi tối Tuấn cần vẽ thêm bao nhiêu giờ để hoàn thành bức tranh? (Kết quả viết dưới dạng phân số $\\dfrac{a}{3}$, nhập tử số $a$.)",
+    "options": null,
+    "answer": "2",
+    "solution": "Thời gian đã vẽ: $\\dfrac{2}{3} + \\dfrac{5}{3} = \\dfrac{7}{3}$ (giờ).\nThời gian còn lại: $3 - \\dfrac{7}{3} = \\dfrac{9}{3} - \\dfrac{7}{3} = \\dfrac{2}{3}$ (giờ).\nTử số $a = 2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(3-Rational(2,3)-Rational(5,3))*3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B25-0009",
+    "lesson_id": "t6-b25",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Kết quả của phép tính $\\dfrac{1}{3} - \\left(\\dfrac{1}{3} - \\dfrac{3}{4}\\right)$ là:",
+    "options": [
+      "$\\dfrac{-3}{4}$",
+      "$\\dfrac{3}{4}$",
+      "$\\dfrac{2}{3} - \\dfrac{3}{4}$",
+      "$0$"
+    ],
+    "answer": 1,
+    "solution": "Áp dụng quy tắc dấu ngoặc: $\\dfrac{1}{3} - \\left(\\dfrac{1}{3} - \\dfrac{3}{4}\\right) = \\dfrac{1}{3} - \\dfrac{1}{3} + \\dfrac{3}{4} = \\dfrac{3}{4}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(1,3)-(Rational(1,3)-Rational(3,4))",
+      "options": [
+        "Rational(-3,4)",
+        "Rational(3,4)",
+        "Rational(2,3)-Rational(3,4)",
+        "0"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B25-0010",
+    "lesson_id": "t6-b25",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Một bể nước đang chứa $\\dfrac{1}{2}$ bể. Người ta bơm thêm $\\dfrac{1}{3}$ bể rồi dùng hết $\\dfrac{1}{4}$ bể. Lượng nước còn lại trong bể là:",
+    "options": [
+      "$\\dfrac{7}{12}$ bể",
+      "$\\dfrac{5}{12}$ bể",
+      "$\\dfrac{1}{12}$ bể",
+      "$\\dfrac{11}{12}$ bể"
+    ],
+    "answer": 0,
+    "solution": "Lượng nước còn lại: $\\dfrac{1}{2} + \\dfrac{1}{3} - \\dfrac{1}{4} = \\dfrac{6}{12} + \\dfrac{4}{12} - \\dfrac{3}{12} = \\dfrac{7}{12}$ (bể).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(1,2)+Rational(1,3)-Rational(1,4)",
+      "options": [
+        "Rational(7,12)",
+        "Rational(5,12)",
+        "Rational(1,12)",
+        "Rational(11,12)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B25-0011",
+    "lesson_id": "t6-b25",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tính tổng $\\dfrac{1}{1 \\cdot 2} + \\dfrac{1}{2 \\cdot 3} + \\dfrac{1}{3 \\cdot 4} + \\ldots + \\dfrac{1}{9 \\cdot 10}$, biết rằng $\\dfrac{1}{n(n+1)} = \\dfrac{1}{n} - \\dfrac{1}{n+1}$. Kết quả là phân số tối giản $\\dfrac{a}{10}$. Tìm $a$.",
+    "options": null,
+    "answer": "9",
+    "solution": "Tổng $= \\left(1 - \\dfrac{1}{2}\\right) + \\left(\\dfrac{1}{2} - \\dfrac{1}{3}\\right) + \\ldots + \\left(\\dfrac{1}{9} - \\dfrac{1}{10}\\right)$.\nCác số hạng ở giữa triệt tiêu nhau (mỗi phân số cộng với số đối của nó bằng $0$), còn lại $1 - \\dfrac{1}{10} = \\dfrac{9}{10}$.\nVậy $a = 9$.",
+    "source": "ai",
+    "verify": {
+      "expr": "10*summation(1/(k*(k+1)), (k, 1, 9))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B26-0001",
+    "lesson_id": "t6-b26",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Kết quả của phép tính $\\dfrac{-4}{7} \\cdot \\dfrac{3}{5}$ là:",
+    "options": [
+      "$\\dfrac{-12}{35}$",
+      "$\\dfrac{12}{35}$",
+      "$\\dfrac{-1}{12}$",
+      "$\\dfrac{-20}{21}$"
+    ],
+    "answer": 0,
+    "solution": "Muốn nhân hai phân số, ta nhân các tử với nhau và nhân các mẫu với nhau.\n$\\dfrac{-4}{7} \\cdot \\dfrac{3}{5} = \\dfrac{(-4) \\cdot 3}{7 \\cdot 5} = \\dfrac{-12}{35}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-4,7)*Rational(3,5)",
+      "options": [
+        "Rational(-12,35)",
+        "Rational(12,35)",
+        "Rational(-1,12)",
+        "Rational(-20,21)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B26-0002",
+    "lesson_id": "t6-b26",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Phân số nghịch đảo của $\\dfrac{7}{-5}$ là:",
+    "options": [
+      "$\\dfrac{-7}{5}$",
+      "$\\dfrac{-5}{7}$",
+      "$\\dfrac{5}{7}$",
+      "$\\dfrac{7}{5}$"
+    ],
+    "answer": 1,
+    "solution": "Hai phân số là nghịch đảo của nhau nếu tích của chúng bằng $1$.\n$\\dfrac{7}{-5} \\cdot \\dfrac{-5}{7} = \\dfrac{-35}{-35} = 1$ nên phân số nghịch đảo của $\\dfrac{7}{-5}$ là $\\dfrac{-5}{7}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "1/Rational(7,-5)",
+      "options": [
+        "Rational(-7,5)",
+        "Rational(-5,7)",
+        "Rational(5,7)",
+        "Rational(7,5)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B26-0003",
+    "lesson_id": "t6-b26",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Phân số nghịch đảo của $-2$ là:",
+    "options": [
+      "$2$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{-1}{2}$",
+      "$-2$"
+    ],
+    "answer": 2,
+    "solution": "$(-2) \\cdot \\dfrac{-1}{2} = 1$ nên phân số nghịch đảo của $-2$ là $\\dfrac{1}{-2}$ hay $\\dfrac{-1}{2}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "1/(-2)",
+      "options": [
+        "2",
+        "Rational(1,2)",
+        "Rational(-1,2)",
+        "-2"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B26-0004",
+    "lesson_id": "t6-b26",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép tính $\\dfrac{-7}{10} \\cdot \\dfrac{-9}{11}$ là:",
+    "options": [
+      "$\\dfrac{-63}{110}$",
+      "$\\dfrac{63}{110}$",
+      "$\\dfrac{16}{21}$",
+      "$\\dfrac{-16}{110}$"
+    ],
+    "answer": 1,
+    "solution": "$\\dfrac{-7}{10} \\cdot \\dfrac{-9}{11} = \\dfrac{(-7) \\cdot (-9)}{10 \\cdot 11} = \\dfrac{63}{110}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-7,10)*Rational(-9,11)",
+      "options": [
+        "Rational(-63,110)",
+        "Rational(63,110)",
+        "Rational(16,21)",
+        "Rational(-16,110)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B26-0005",
+    "lesson_id": "t6-b26",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép tính $\\dfrac{-2}{5} : \\dfrac{4}{3}$ là:",
+    "options": [
+      "$\\dfrac{-8}{15}$",
+      "$\\dfrac{-3}{10}$",
+      "$\\dfrac{3}{10}$",
+      "$\\dfrac{-10}{3}$"
+    ],
+    "answer": 1,
+    "solution": "Muốn chia một phân số cho một phân số khác $0$, ta nhân số bị chia với phân số nghịch đảo của số chia.\n$\\dfrac{-2}{5} : \\dfrac{4}{3} = \\dfrac{-2}{5} \\cdot \\dfrac{3}{4} = \\dfrac{-6}{20} = \\dfrac{-3}{10}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-2,5)/Rational(4,3)",
+      "options": [
+        "Rational(-8,15)",
+        "Rational(-3,10)",
+        "Rational(3,10)",
+        "Rational(-10,3)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B26-0006",
+    "lesson_id": "t6-b26",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $(-5) \\cdot \\dfrac{6}{-15}$.",
+    "options": null,
+    "answer": "2",
+    "solution": "$(-5) \\cdot \\dfrac{6}{-15} = \\dfrac{(-5) \\cdot 6}{-15} = \\dfrac{-30}{-15} = 2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-5)*Rational(6,-15)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B26-0007",
+    "lesson_id": "t6-b26",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính: $\\dfrac{6}{13} \\cdot \\dfrac{8}{7} \\cdot \\dfrac{-26}{3} \\cdot \\dfrac{-7}{8}$.",
+    "options": null,
+    "answer": "4",
+    "solution": "Áp dụng tính chất giao hoán và kết hợp: $\\left(\\dfrac{6}{13} \\cdot \\dfrac{-26}{3}\\right) \\cdot \\left(\\dfrac{8}{7} \\cdot \\dfrac{-7}{8}\\right) = (-4) \\cdot (-1) = 4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(6,13)*Rational(8,7)*Rational(-26,3)*Rational(-7,8)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B26-0008",
+    "lesson_id": "t6-b26",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Tính diện tích hình tam giác có một cạnh dài $\\dfrac{9}{5}$ cm, chiều cao ứng với cạnh đó bằng $\\dfrac{7}{3}$ cm.",
+    "options": [
+      "$\\dfrac{21}{5}\\ \\mathrm{cm}^2$",
+      "$\\dfrac{21}{10}\\ \\mathrm{cm}^2$",
+      "$\\dfrac{27}{35}\\ \\mathrm{cm}^2$",
+      "$\\dfrac{41}{15}\\ \\mathrm{cm}^2$"
+    ],
+    "answer": 1,
+    "solution": "Diện tích tam giác bằng nửa tích một cạnh với chiều cao ứng với cạnh đó.\n$S = \\dfrac{1}{2} \\cdot \\dfrac{9}{5} \\cdot \\dfrac{7}{3} = \\dfrac{63}{30} = \\dfrac{21}{10}\\ (\\mathrm{cm}^2)$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(1,2)*Rational(9,5)*Rational(7,3)",
+      "options": [
+        "Rational(21,5)",
+        "Rational(21,10)",
+        "Rational(27,35)",
+        "Rational(41,15)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B26-0009",
+    "lesson_id": "t6-b26",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính một cách hợp lí: $\\dfrac{7}{23} \\cdot \\dfrac{24}{11} + \\dfrac{7}{23} \\cdot \\dfrac{-2}{11}$. Kết quả là $\\dfrac{a}{23}$, tìm $a$.",
+    "options": null,
+    "answer": "14",
+    "solution": "Áp dụng tính chất phân phối: $\\dfrac{7}{23} \\cdot \\left(\\dfrac{24}{11} + \\dfrac{-2}{11}\\right) = \\dfrac{7}{23} \\cdot \\dfrac{22}{11} = \\dfrac{7}{23} \\cdot 2 = \\dfrac{14}{23}$.\nVậy $a = 14$.",
+    "source": "ai",
+    "verify": {
+      "expr": "23*(Rational(7,23)*Rational(24,11)+Rational(7,23)*Rational(-2,11))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B26-0010",
+    "lesson_id": "t6-b26",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Mẹ Minh dành $\\dfrac{2}{3}$ tiền lương hằng tháng để chi tiêu trong gia đình. $\\dfrac{1}{5}$ số tiền chi tiêu đó là tiền ăn bán trú cho Minh. Tiền ăn bán trú cho Minh bằng bao nhiêu phần tiền lương hằng tháng của mẹ?",
+    "options": [
+      "$\\dfrac{2}{15}$",
+      "$\\dfrac{3}{8}$",
+      "$\\dfrac{10}{3}$",
+      "$\\dfrac{13}{15}$"
+    ],
+    "answer": 0,
+    "solution": "Tiền ăn bán trú bằng $\\dfrac{2}{3} \\cdot \\dfrac{1}{5} = \\dfrac{2}{15}$ tiền lương hằng tháng của mẹ.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(2,3)*Rational(1,5)",
+      "options": [
+        "Rational(2,15)",
+        "Rational(3,8)",
+        "Rational(10,3)",
+        "Rational(13,15)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B26-0011",
+    "lesson_id": "t6-b26",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một hình chữ nhật có diện tích $\\dfrac{3}{4}\\ \\mathrm{m}^2$ và chiều rộng $\\dfrac{1}{2}$ m. Chiều dài của hình chữ nhật bằng $\\dfrac{a}{2}$ m. Tìm $a$.",
+    "options": null,
+    "answer": "3",
+    "solution": "Chiều dài $= \\dfrac{3}{4} : \\dfrac{1}{2} = \\dfrac{3}{4} \\cdot 2 = \\dfrac{3}{2}$ (m).\nVậy $a = 3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*Rational(3,4)/Rational(1,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B26-0012",
+    "lesson_id": "t6-b26",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tìm số nguyên $x$, biết $\\dfrac{2}{3} \\cdot x - \\dfrac{1}{3} = \\dfrac{5}{3}$.",
+    "options": null,
+    "answer": "3",
+    "solution": "$\\dfrac{2}{3} \\cdot x = \\dfrac{5}{3} + \\dfrac{1}{3} = 2$.\n$x = 2 : \\dfrac{2}{3} = 2 \\cdot \\dfrac{3}{2} = 3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(Rational(5,3)+Rational(1,3))/Rational(2,3)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B27-0001",
+    "lesson_id": "t6-b27",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính $\\dfrac{2}{5}$ của $20$.",
+    "options": null,
+    "answer": "8",
+    "solution": "Muốn tìm $\\dfrac{m}{n}$ của số $a$, ta tính $a \\cdot \\dfrac{m}{n}$.\n$\\dfrac{2}{5}$ của $20$ là $20 \\cdot \\dfrac{2}{5} = 8$.",
+    "source": "ai",
+    "verify": {
+      "expr": "20*Rational(2,5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B27-0002",
+    "lesson_id": "t6-b27",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính $\\dfrac{3}{100}$ của $200$.",
+    "options": null,
+    "answer": "6",
+    "solution": "$200 \\cdot \\dfrac{3}{100} = 6$.",
+    "source": "ai",
+    "verify": {
+      "expr": "200*Rational(3,100)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B27-0003",
+    "lesson_id": "t6-b27",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "$\\dfrac{3}{4}$ giờ là bao nhiêu phút?",
+    "options": null,
+    "answer": "45",
+    "solution": "$1$ giờ $= 60$ phút.\n$\\dfrac{3}{4}$ giờ $= 60 \\cdot \\dfrac{3}{4} = 45$ (phút).",
+    "source": "ai",
+    "verify": {
+      "expr": "60*Rational(3,4)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B27-0004",
+    "lesson_id": "t6-b27",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tốc độ chạy tối đa của báo Cheetah là $120$ km/h. Tốc độ chạy tối đa của sư tử bằng khoảng $\\dfrac{2}{3}$ tốc độ chạy tối đa của báo Cheetah. Tính tốc độ chạy tối đa của sư tử (đơn vị: km/h).",
+    "options": null,
+    "answer": "80",
+    "solution": "Tốc độ tối đa của sư tử: $120 \\cdot \\dfrac{2}{3} = 80$ (km/h).",
+    "source": "ai",
+    "verify": {
+      "expr": "120*Rational(2,3)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B27-0005",
+    "lesson_id": "t6-b27",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Nga mua quà hết $400$ nghìn đồng, số tiền này bằng $\\dfrac{4}{5}$ số tiền Nga đã tiết kiệm được. Tính số tiền Nga đã tiết kiệm được (đơn vị: nghìn đồng).",
+    "options": null,
+    "answer": "500",
+    "solution": "Muốn tìm một số biết $\\dfrac{m}{n}$ của số đó bằng $b$, ta tính $b : \\dfrac{m}{n}$.\nSố tiền tiết kiệm: $400 : \\dfrac{4}{5} = 400 \\cdot \\dfrac{5}{4} = 500$ (nghìn đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "400/Rational(4,5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B27-0006",
+    "lesson_id": "t6-b27",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm một số, biết $\\dfrac{2}{3}$ của số đó bằng $-18$.",
+    "options": null,
+    "answer": "-27",
+    "solution": "Số cần tìm là $(-18) : \\dfrac{2}{3} = (-18) \\cdot \\dfrac{3}{2} = -27$.",
+    "source": "ai",
+    "verify": {
+      "expr": "-18/Rational(2,3)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B27-0007",
+    "lesson_id": "t6-b27",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Muốn tìm một số biết $\\dfrac{m}{n}$ của số đó bằng $b$ ($m, n \\in \\mathbb{N}^*$), ta tính:",
+    "options": [
+      "$b \\cdot \\dfrac{m}{n}$",
+      "$b : \\dfrac{m}{n}$",
+      "$b + \\dfrac{m}{n}$",
+      "$\\dfrac{m}{n} : b$"
+    ],
+    "answer": 1,
+    "solution": "Quy tắc tìm một số biết giá trị phân số của số đó: muốn tìm một số biết $\\dfrac{m}{n}$ của số đó bằng $b$, ta tính $b : \\dfrac{m}{n}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B27-0008",
+    "lesson_id": "t6-b27",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Chiều dài đường chạy marathon là $42\\,195$ m. Khi còn cách đích $\\dfrac{2}{87}$ đường chạy, một vận động viên gặp sự cố và được bạn dìu về đích. Tính chiều dài quãng đường hai bạn cùng nhau về đích (đơn vị: m).",
+    "options": null,
+    "answer": "970",
+    "solution": "Quãng đường cần tìm: $42\\,195 \\cdot \\dfrac{2}{87} = 970$ (m).",
+    "source": "ai",
+    "verify": {
+      "expr": "42195*Rational(2,87)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B27-0009",
+    "lesson_id": "t6-b27",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Lớp 6A có $40$ học sinh, trong đó số học sinh nữ bằng $\\dfrac{3}{5}$ số học sinh cả lớp. Lớp 6A có bao nhiêu học sinh nam?",
+    "options": null,
+    "answer": "16",
+    "solution": "Số học sinh nữ: $40 \\cdot \\dfrac{3}{5} = 24$ (học sinh).\nSố học sinh nam: $40 - 24 = 16$ (học sinh).",
+    "source": "ai",
+    "verify": {
+      "expr": "40 - 40*Rational(3,5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B27-0010",
+    "lesson_id": "t6-b27",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một người đọc một cuốn sách. Ngày thứ nhất đọc được $\\dfrac{1}{3}$ cuốn sách, ngày thứ hai đọc được $\\dfrac{2}{5}$ cuốn sách, ngày thứ ba đọc nốt $40$ trang còn lại. Cuốn sách có bao nhiêu trang?",
+    "options": null,
+    "answer": "150",
+    "solution": "Hai ngày đầu đọc được $\\dfrac{1}{3} + \\dfrac{2}{5} = \\dfrac{11}{15}$ cuốn sách.\n$40$ trang còn lại ứng với $1 - \\dfrac{11}{15} = \\dfrac{4}{15}$ cuốn sách.\nSố trang của cuốn sách: $40 : \\dfrac{4}{15} = 40 \\cdot \\dfrac{15}{4} = 150$ (trang).",
+    "source": "ai",
+    "verify": {
+      "expr": "40/(1-Rational(1,3)-Rational(2,5))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B27-0011",
+    "lesson_id": "t6-b27",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một chiếc áo có giá $250$ nghìn đồng. Cửa hàng giảm giá $\\dfrac{1}{5}$ giá bán. Hỏi sau khi giảm, chiếc áo có giá bao nhiêu nghìn đồng?",
+    "options": null,
+    "answer": "200",
+    "solution": "Số tiền được giảm: $250 \\cdot \\dfrac{1}{5} = 50$ (nghìn đồng).\nGiá sau khi giảm: $250 - 50 = 200$ (nghìn đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "250 - 250*Rational(1,5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B27-0012",
+    "lesson_id": "t6-b27",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Một thùng chứa dầu. Lần thứ nhất người ta lấy ra $\\dfrac{1}{4}$ số dầu trong thùng, lần thứ hai lấy ra $\\dfrac{1}{3}$ số dầu còn lại; sau hai lần thùng còn $30$ lít. Lúc đầu thùng chứa bao nhiêu lít dầu?",
+    "options": null,
+    "answer": "60",
+    "solution": "Sau lần thứ nhất, thùng còn $1 - \\dfrac{1}{4} = \\dfrac{3}{4}$ số dầu ban đầu.\nLần thứ hai lấy $\\dfrac{1}{3}$ số còn lại nên còn $\\dfrac{2}{3} \\cdot \\dfrac{3}{4} = \\dfrac{1}{2}$ số dầu ban đầu.\n$\\dfrac{1}{2}$ số dầu ban đầu là $30$ lít, nên lúc đầu thùng chứa $30 : \\dfrac{1}{2} = 60$ (lít).",
+    "source": "ai",
+    "verify": {
+      "expr": "30/((1-Rational(1,4))*(1-Rational(1,3)))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]
