@@ -1,0 +1,39 @@
+import toan7 from "../../content/curriculum/toan-7.json";
+import toan8 from "../../content/curriculum/toan-8.json";
+
+export type Strand = "so-dai-so" | "hinh-hoc-do-luong" | "thong-ke-xac-suat";
+
+export type Lesson = { id: string; number: number; title: string; page: number };
+export type Chapter = {
+  id: string;
+  code: string;
+  title: string;
+  strand: Strand;
+  volume: number;
+  lessons: Lesson[];
+};
+export type Curriculum = {
+  subject: string;
+  grade: number;
+  book: string;
+  bookName: string;
+  source: string;
+  chapters: Chapter[];
+};
+
+export const STRAND_LABELS: Record<Strand, string> = {
+  "so-dai-so": "Số và Đại số",
+  "hinh-hoc-do-luong": "Hình học và Đo lường",
+  "thong-ke-xac-suat": "Thống kê và Xác suất",
+};
+
+const CURRICULA: Record<number, Curriculum> = {
+  7: toan7 as Curriculum,
+  8: toan8 as Curriculum,
+};
+
+export const SUPPORTED_GRADES = Object.keys(CURRICULA).map(Number);
+
+export function getCurriculum(grade: number): Curriculum | undefined {
+  return CURRICULA[grade];
+}

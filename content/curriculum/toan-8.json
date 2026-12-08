@@ -1,0 +1,333 @@
+{
+  "subject": "toan",
+  "grade": 8,
+  "book": "ket-noi-tri-thuc",
+  "bookName": "Kết nối tri thức với cuộc sống (NXB Giáo dục Việt Nam)",
+  "source": "Mục lục SGK Toán 8 tập một và tập hai",
+  "chapters": [
+    {
+      "id": "t8-ci",
+      "code": "I",
+      "title": "Đa thức",
+      "strand": "so-dai-so",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t8-b01",
+          "number": 1,
+          "title": "Đơn thức",
+          "page": 5
+        },
+        {
+          "id": "t8-b02",
+          "number": 2,
+          "title": "Đa thức",
+          "page": 11
+        },
+        {
+          "id": "t8-b03",
+          "number": 3,
+          "title": "Phép cộng và phép trừ đa thức",
+          "page": 15
+        },
+        {
+          "id": "t8-b04",
+          "number": 4,
+          "title": "Phép nhân đa thức",
+          "page": 19
+        },
+        {
+          "id": "t8-b05",
+          "number": 5,
+          "title": "Phép chia đa thức cho đơn thức",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "id": "t8-cii",
+      "code": "II",
+      "title": "Hằng đẳng thức đáng nhớ và ứng dụng",
+      "strand": "so-dai-so",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t8-b06",
+          "number": 6,
+          "title": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+          "page": 29
+        },
+        {
+          "id": "t8-b07",
+          "number": 7,
+          "title": "Lập phương của một tổng. Lập phương của một hiệu",
+          "page": 34
+        },
+        {
+          "id": "t8-b08",
+          "number": 8,
+          "title": "Tổng và hiệu hai lập phương",
+          "page": 37
+        },
+        {
+          "id": "t8-b09",
+          "number": 9,
+          "title": "Phân tích đa thức thành nhân tử",
+          "page": 42
+        }
+      ]
+    },
+    {
+      "id": "t8-ciii",
+      "code": "III",
+      "title": "Tứ giác",
+      "strand": "hinh-hoc-do-luong",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t8-b10",
+          "number": 10,
+          "title": "Tứ giác",
+          "page": 48
+        },
+        {
+          "id": "t8-b11",
+          "number": 11,
+          "title": "Hình thang cân",
+          "page": 52
+        },
+        {
+          "id": "t8-b12",
+          "number": 12,
+          "title": "Hình bình hành",
+          "page": 57
+        },
+        {
+          "id": "t8-b13",
+          "number": 13,
+          "title": "Hình chữ nhật",
+          "page": 64
+        },
+        {
+          "id": "t8-b14",
+          "number": 14,
+          "title": "Hình thoi và hình vuông",
+          "page": 67
+        }
+      ]
+    },
+    {
+      "id": "t8-civ",
+      "code": "IV",
+      "title": "Định lí Thalès",
+      "strand": "hinh-hoc-do-luong",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t8-b15",
+          "number": 15,
+          "title": "Định lí Thalès trong tam giác",
+          "page": 76
+        },
+        {
+          "id": "t8-b16",
+          "number": 16,
+          "title": "Đường trung bình của tam giác",
+          "page": 81
+        },
+        {
+          "id": "t8-b17",
+          "number": 17,
+          "title": "Tính chất đường phân giác của tam giác",
+          "page": 84
+        }
+      ]
+    },
+    {
+      "id": "t8-cv",
+      "code": "V",
+      "title": "Dữ liệu và biểu đồ",
+      "strand": "thong-ke-xac-suat",
+      "volume": 1,
+      "lessons": [
+        {
+          "id": "t8-b18",
+          "number": 18,
+          "title": "Thu thập và phân loại dữ liệu",
+          "page": 90
+        },
+        {
+          "id": "t8-b19",
+          "number": 19,
+          "title": "Biểu diễn dữ liệu bằng bảng, biểu đồ",
+          "page": 93
+        },
+        {
+          "id": "t8-b20",
+          "number": 20,
+          "title": "Phân tích số liệu thống kê dựa vào biểu đồ",
+          "page": 99
+        }
+      ]
+    },
+    {
+      "id": "t8-cvi",
+      "code": "VI",
+      "title": "Phân thức đại số",
+      "strand": "so-dai-so",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t8-b21",
+          "number": 21,
+          "title": "Phân thức đại số",
+          "page": 4
+        },
+        {
+          "id": "t8-b22",
+          "number": 22,
+          "title": "Tính chất cơ bản của phân thức đại số",
+          "page": 8
+        },
+        {
+          "id": "t8-b23",
+          "number": 23,
+          "title": "Phép cộng và phép trừ phân thức đại số",
+          "page": 15
+        },
+        {
+          "id": "t8-b24",
+          "number": 24,
+          "title": "Phép nhân và phép chia phân thức đại số",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "id": "t8-cvii",
+      "code": "VII",
+      "title": "Phương trình bậc nhất và hàm số bậc nhất",
+      "strand": "so-dai-so",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t8-b25",
+          "number": 25,
+          "title": "Phương trình bậc nhất một ẩn",
+          "page": 27
+        },
+        {
+          "id": "t8-b26",
+          "number": 26,
+          "title": "Giải bài toán bằng cách lập phương trình",
+          "page": 33
+        },
+        {
+          "id": "t8-b27",
+          "number": 27,
+          "title": "Khái niệm hàm số và đồ thị của hàm số",
+          "page": 40
+        },
+        {
+          "id": "t8-b28",
+          "number": 28,
+          "title": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+          "page": 47
+        },
+        {
+          "id": "t8-b29",
+          "number": 29,
+          "title": "Hệ số góc của đường thẳng",
+          "page": 51
+        }
+      ]
+    },
+    {
+      "id": "t8-cviii",
+      "code": "VIII",
+      "title": "Mở đầu về tính xác suất của biến cố",
+      "strand": "thong-ke-xac-suat",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t8-b30",
+          "number": 30,
+          "title": "Kết quả có thể và kết quả thuận lợi",
+          "page": 59
+        },
+        {
+          "id": "t8-b31",
+          "number": 31,
+          "title": "Cách tính xác suất của biến cố bằng tỉ số",
+          "page": 63
+        },
+        {
+          "id": "t8-b32",
+          "number": 32,
+          "title": "Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng",
+          "page": 67
+        }
+      ]
+    },
+    {
+      "id": "t8-cix",
+      "code": "IX",
+      "title": "Tam giác đồng dạng",
+      "strand": "hinh-hoc-do-luong",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t8-b33",
+          "number": 33,
+          "title": "Hai tam giác đồng dạng",
+          "page": 78
+        },
+        {
+          "id": "t8-b34",
+          "number": 34,
+          "title": "Ba trường hợp đồng dạng của hai tam giác",
+          "page": 83
+        },
+        {
+          "id": "t8-b35",
+          "number": 35,
+          "title": "Định lí Pythagore và ứng dụng",
+          "page": 93
+        },
+        {
+          "id": "t8-b36",
+          "number": 36,
+          "title": "Các trường hợp đồng dạng của hai tam giác vuông",
+          "page": 98
+        },
+        {
+          "id": "t8-b37",
+          "number": 37,
+          "title": "Hình đồng dạng",
+          "page": 104
+        }
+      ]
+    },
+    {
+      "id": "t8-cx",
+      "code": "X",
+      "title": "Một số hình khối trong thực tiễn",
+      "strand": "hinh-hoc-do-luong",
+      "volume": 2,
+      "lessons": [
+        {
+          "id": "t8-b38",
+          "number": 38,
+          "title": "Hình chóp tam giác đều",
+          "page": 112
+        },
+        {
+          "id": "t8-b39",
+          "number": 39,
+          "title": "Hình chóp tứ giác đều",
+          "page": 117
+        }
+      ]
+    }
+  ]
+}
