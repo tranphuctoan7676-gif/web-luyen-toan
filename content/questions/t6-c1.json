@@ -1,0 +1,2125 @@
+[
+  {
+    "id": "T6-B01-0001",
+    "lesson_id": "t6-b01",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cho tập hợp $A = \\{2; 4; 6; 8\\}$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$5 \\in A$",
+      "$6 \\notin A$",
+      "$4 \\in A$",
+      "$8 \\notin A$"
+    ],
+    "answer": 2,
+    "solution": "Các phần tử của $A$ là $2; 4; 6; 8$.\nSố $4$ là một phần tử của $A$ nên $4 \\in A$ là khẳng định đúng.\nSố $5$ không thuộc $A$; số $6$ và số $8$ thuộc $A$ nên ba khẳng định còn lại sai.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "Contains(5, FiniteSet(2,4,6,8))",
+        "Not(Contains(6, FiniteSet(2,4,6,8)))",
+        "Contains(4, FiniteSet(2,4,6,8))",
+        "Not(Contains(8, FiniteSet(2,4,6,8)))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B01-0002",
+    "lesson_id": "t6-b01",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cách viết nào sau đây là đúng khi viết tập hợp các chữ số của số $2\\,025$?",
+    "options": [
+      "$\\{2; 0; 2; 5\\}$",
+      "$\\{0; 2; 5\\}$",
+      "$\\{2; 5\\}$",
+      "$\\{2\\,025\\}$"
+    ],
+    "answer": 1,
+    "solution": "Số $2\\,025$ được viết bởi các chữ số $2; 0; 2; 5$, trong đó chữ số $2$ xuất hiện hai lần.\nKhi liệt kê, mỗi phần tử của tập hợp chỉ được viết một lần, nên tập hợp các chữ số là $\\{0; 2; 5\\}$.\n$\\{2; 0; 2; 5\\}$ sai vì viết phần tử $2$ hai lần; $\\{2; 5\\}$ thiếu chữ số $0$; $\\{2\\,025\\}$ là tập hợp có một phần tử là số $2\\,025$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B01-0003",
+    "lesson_id": "t6-b01",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Cho tập hợp $M = \\{x \\in \\mathbb{N} \\mid x < 6\\}$. Tập hợp $M$ có bao nhiêu phần tử?",
+    "options": null,
+    "answer": "6",
+    "solution": "$M$ gồm các số tự nhiên nhỏ hơn $6$: $M = \\{0; 1; 2; 3; 4; 5\\}$.\nVậy $M$ có $6$ phần tử (chú ý số $0$ là số tự nhiên).",
+    "source": "ai",
+    "verify": {
+      "expr": "5 - 0 + 1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B01-0004",
+    "lesson_id": "t6-b01",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Tập hợp $B = \\{x \\in \\mathbb{N}^* \\mid x < 5\\}$ được viết bằng cách liệt kê các phần tử là:",
+    "options": [
+      "$B = \\{0; 1; 2; 3; 4\\}$",
+      "$B = \\{1; 2; 3; 4; 5\\}$",
+      "$B = \\{0; 1; 2; 3; 4; 5\\}$",
+      "$B = \\{1; 2; 3; 4\\}$"
+    ],
+    "answer": 3,
+    "solution": "$\\mathbb{N}^*$ là tập hợp các số tự nhiên khác $0$.\nCác số tự nhiên khác $0$ và nhỏ hơn $5$ là $1; 2; 3; 4$.\nVậy $B = \\{1; 2; 3; 4\\}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "FiniteSet(1,2,3,4)",
+      "options": [
+        "FiniteSet(0,1,2,3,4)",
+        "FiniteSet(1,2,3,4,5)",
+        "FiniteSet(0,1,2,3,4,5)",
+        "FiniteSet(1,2,3,4)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B01-0005",
+    "lesson_id": "t6-b01",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Tập hợp $P = \\{0; 1; 2; 3; 4\\}$ được mô tả bằng cách nêu dấu hiệu đặc trưng của các phần tử là:",
+    "options": [
+      "$P = \\{x \\in \\mathbb{N} \\mid x < 5\\}$",
+      "$P = \\{x \\in \\mathbb{N}^* \\mid x < 5\\}$",
+      "$P = \\{x \\in \\mathbb{N} \\mid x < 4\\}$",
+      "$P = \\{x \\in \\mathbb{N}^* \\mid x < 4\\}$"
+    ],
+    "answer": 0,
+    "solution": "Các phần tử của $P$ là các số tự nhiên từ $0$ đến $4$, tức là các số tự nhiên nhỏ hơn $5$.\nVậy $P = \\{x \\in \\mathbb{N} \\mid x < 5\\}$.\nNếu dùng $\\mathbb{N}^*$ thì tập hợp không chứa số $0$; nếu dùng điều kiện $x < 4$ thì tập hợp không chứa số $4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "FiniteSet(0,1,2,3,4)",
+      "options": [
+        "FiniteSet(0,1,2,3,4)",
+        "FiniteSet(1,2,3,4)",
+        "FiniteSet(0,1,2,3)",
+        "FiniteSet(1,2,3)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B01-0006",
+    "lesson_id": "t6-b01",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Gọi $M$ là tập hợp các số tự nhiên lớn hơn $6$ và nhỏ hơn $10$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$7 \\in M$",
+      "$6 \\in M$",
+      "$10 \\notin M$",
+      "Tập hợp $M$ có $4$ phần tử"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "solution": "Các số tự nhiên lớn hơn $6$ và nhỏ hơn $10$ là $7; 8; 9$, nên $M = \\{7; 8; 9\\}$.\na) Đúng: $7$ là phần tử của $M$.\nb) Sai: $6$ không lớn hơn $6$ nên $6 \\notin M$.\nc) Đúng: $10$ không nhỏ hơn $10$ nên $10 \\notin M$.\nd) Sai: $M$ có $3$ phần tử.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Contains(7, FiniteSet(7,8,9))",
+        "Contains(6, FiniteSet(7,8,9))",
+        "Not(Contains(10, FiniteSet(7,8,9)))",
+        "Eq(3, 4)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B01-0007",
+    "lesson_id": "t6-b01",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho hai tập hợp $A = \\{a; b; c; x; y\\}$ và $B = \\{b; d; y; t; u; v\\}$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$x \\in B$",
+      "$u \\in A$",
+      "$d \\in A$",
+      "$y \\in A$"
+    ],
+    "answer": 3,
+    "solution": "Các phần tử của $A$ là $a; b; c; x; y$; các phần tử của $B$ là $b; d; y; t; u; v$.\n$x$ không có trong $B$ nên $x \\notin B$; $u$ và $d$ không có trong $A$ nên $u \\notin A$, $d \\notin A$.\n$y$ có trong $A$ nên $y \\in A$ là khẳng định đúng.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B01-0008",
+    "lesson_id": "t6-b01",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho tập hợp $U = \\{x \\in \\mathbb{N} \\mid x \\text{ chia hết cho } 3\\}$. Trong các số $3; 5; 6; 0; 7; 12; 20$, có bao nhiêu số thuộc tập hợp $U$?",
+    "options": null,
+    "answer": "4",
+    "solution": "Xét từng số: $3$ chia hết cho $3$; $5$ không chia hết cho $3$; $6$ chia hết cho $3$; $0$ chia hết cho $3$ (vì $0 = 3 \\cdot 0$); $7$ không chia hết cho $3$; $12$ chia hết cho $3$; $20$ không chia hết cho $3$.\nCác số thuộc $U$ là $3; 6; 0; 12$.\nVậy có $4$ số thuộc $U$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(1-sign(Mod(3,3)))+(1-sign(Mod(5,3)))+(1-sign(Mod(6,3)))+(1-sign(Mod(0,3)))+(1-sign(Mod(7,3)))+(1-sign(Mod(12,3)))+(1-sign(Mod(20,3)))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B01-0009",
+    "lesson_id": "t6-b01",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Gọi $D$ là tập hợp các tháng (dương lịch) có $30$ ngày. Tập hợp $D$ có bao nhiêu phần tử?",
+    "options": null,
+    "answer": "4",
+    "solution": "Trong một năm dương lịch, các tháng có $30$ ngày là tháng Tư, tháng Sáu, tháng Chín, tháng Mười Một.\n(Tháng Hai có $28$ hoặc $29$ ngày; các tháng còn lại có $31$ ngày.)\nVậy $D$ = {tháng Tư; tháng Sáu; tháng Chín; tháng Mười Một} có $4$ phần tử.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B01-0010",
+    "lesson_id": "t6-b01",
+    "grade": 6,
+    "type": "true_false",
+    "level": "van_dung",
+    "content": "Gọi $L$ là tập hợp các chữ cái trong cụm từ NHA TRANG. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$L = \\{N; H; A; T; R; G\\}$",
+      "Viết $L = \\{N; H; A; T; R; A; N; G\\}$ là đúng",
+      "$G \\in L$",
+      "$O \\in L$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "solution": "Các chữ cái trong cụm từ NHA TRANG là N, H, A, T, R, A, N, G; trong đó A và N xuất hiện hai lần.\na) Đúng: mỗi phần tử chỉ viết một lần nên $L = \\{N; H; A; T; R; G\\}$.\nb) Sai: cách viết này lặp lại các phần tử A và N.\nc) Đúng: chữ G có trong cụm từ.\nd) Sai: chữ O không có trong cụm từ nên $O \\notin L$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B01-0011",
+    "lesson_id": "t6-b01",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho tập hợp $E$ gồm các số tự nhiên lớn hơn $7$, nhỏ hơn $100$ và chia hết cho $5$. Tập hợp $E$ có bao nhiêu phần tử?",
+    "options": null,
+    "answer": "18",
+    "solution": "Các số tự nhiên chia hết cho $5$, lớn hơn $7$ và nhỏ hơn $100$ là $10; 15; 20; \\ldots; 95$.\nCác số này lần lượt bằng $5 \\cdot 2; 5 \\cdot 3; \\ldots; 5 \\cdot 19$.\nSố phần tử là $19 - 2 + 1 = 18$.",
+    "source": "ai",
+    "verify": {
+      "expr": "19 - 2 + 1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B01-0012",
+    "lesson_id": "t6-b01",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung_cao",
+    "content": "Cho tập hợp $A = \\{x \\in \\mathbb{N} \\mid x < 4\\}$ và $B = \\{x \\in \\mathbb{N}^* \\mid x < 6\\}$. Gọi $C$ là tập hợp gồm các số vừa thuộc $A$ vừa thuộc $B$. Khi đó:",
+    "options": [
+      "$C = \\{0; 1; 2; 3\\}$",
+      "$C = \\{1; 2; 3\\}$",
+      "$C = \\{1; 2; 3; 4; 5\\}$",
+      "$C = \\{0; 1; 2; 3; 4; 5\\}$"
+    ],
+    "answer": 1,
+    "solution": "$A = \\{0; 1; 2; 3\\}$ và $B = \\{1; 2; 3; 4; 5\\}$.\nCác số vừa thuộc $A$ vừa thuộc $B$ là $1; 2; 3$ (số $0$ không thuộc $B$; các số $4$, $5$ không thuộc $A$).\nVậy $C = \\{1; 2; 3\\}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "FiniteSet(1,2,3)",
+      "options": [
+        "FiniteSet(0,1,2,3)",
+        "FiniteSet(1,2,3)",
+        "FiniteSet(1,2,3,4,5)",
+        "FiniteSet(0,1,2,3,4,5)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B02-0001",
+    "lesson_id": "t6-b02",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong số $32\\,019$, chữ số $2$ có giá trị bằng:",
+    "options": [
+      "$2$",
+      "$20$",
+      "$200$",
+      "$2\\,000$"
+    ],
+    "answer": 3,
+    "solution": "Trong số $32\\,019$, chữ số $2$ nằm ở hàng nghìn.\nVậy chữ số $2$ có giá trị bằng $2 \\cdot 1\\,000 = 2\\,000$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*1000",
+      "options": [
+        "2",
+        "20",
+        "200",
+        "2000"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B02-0002",
+    "lesson_id": "t6-b02",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số La Mã $\\mathrm{XIV}$ biểu diễn số nào?",
+    "options": [
+      "$16$",
+      "$14$",
+      "$15$",
+      "$12$"
+    ],
+    "answer": 1,
+    "solution": "Số $\\mathrm{XIV}$ gồm hai thành phần là $\\mathrm{X}$ và $\\mathrm{IV}$, tương ứng với các giá trị $10$ và $4$.\nVậy $\\mathrm{XIV}$ biểu diễn số $10 + 4 = 14$.",
+    "source": "ai",
+    "verify": {
+      "expr": "10 + 4",
+      "options": [
+        "16",
+        "14",
+        "15",
+        "12"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B02-0003",
+    "lesson_id": "t6-b02",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số $27$ được viết bằng số La Mã là:",
+    "options": [
+      "$\\mathrm{XVII}$",
+      "$\\mathrm{XXVIII}$",
+      "$\\mathrm{XXVII}$",
+      "$\\mathrm{XXIIV}$"
+    ],
+    "answer": 2,
+    "solution": "Ta có $27 = 10 + 10 + 7$.\nSố $10$ viết là $\\mathrm{X}$, số $7$ viết là $\\mathrm{VII}$.\nVậy $27$ viết là $\\mathrm{XXVII}$ (thêm $\\mathrm{XX}$ vào bên trái $\\mathrm{VII}$).",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B02-0004",
+    "lesson_id": "t6-b02",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Chữ số hàng trăm của số $2\\,915\\,404\\,267$ là bao nhiêu?",
+    "options": null,
+    "answer": "2",
+    "solution": "Lớp đơn vị của số $2\\,915\\,404\\,267$ là $267$, gồm hàng trăm, hàng chục, hàng đơn vị.\nVậy chữ số hàng trăm là $2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Mod(floor(2915404267/100), 10)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B02-0005",
+    "lesson_id": "t6-b02",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Chữ số $4$ trong một số tự nhiên có giá trị bằng $40$. Chữ số $4$ đứng ở hàng nào?",
+    "options": [
+      "Hàng đơn vị",
+      "Hàng chục",
+      "Hàng trăm",
+      "Hàng nghìn"
+    ],
+    "answer": 1,
+    "solution": "Ta có $40 = 4 \\cdot 10$.\nVậy chữ số $4$ đứng ở hàng chục.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B02-0006",
+    "lesson_id": "t6-b02",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho số $7\\,110\\,385$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Chữ số $7$ có giá trị bằng $7\\,000\\,000$",
+      "Số đã cho có $7$ chữ số",
+      "Chữ số hàng nghìn là $1$",
+      "Chữ số $8$ có giá trị bằng $80$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "Số $7\\,110\\,385$ có lớp triệu là $7$, lớp nghìn là $110$, lớp đơn vị là $385$.\na) Đúng: chữ số $7$ ở hàng triệu nên có giá trị $7\\,000\\,000$.\nb) Đúng: số có $1 + 3 + 3 = 7$ chữ số.\nc) Sai: lớp nghìn là $110$ gồm hàng trăm nghìn là $1$, hàng chục nghìn là $1$, hàng nghìn là $0$. Chữ số hàng nghìn là $0$.\nd) Đúng: chữ số $8$ ở hàng chục nên có giá trị $80$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Mod(floor(7110385/10**6),10)*10**6, 7000000)",
+        "Eq(floor(log(7110385,10))+1, 7)",
+        "Eq(Mod(floor(7110385/1000),10), 1)",
+        "Eq(Mod(floor(7110385/10),10)*10, 80)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B02-0007",
+    "lesson_id": "t6-b02",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Với $a \\ne 0$, số $\\overline{abc}$ (có ba chữ số, hàng trăm là $a$, hàng chục là $b$, hàng đơn vị là $c$) bằng:",
+    "options": [
+      "$a + b + c$",
+      "$(a \\cdot 100) + (b \\cdot 10) + c$",
+      "$(a \\cdot 10) + (b \\cdot 100) + c$",
+      "$a \\cdot b \\cdot c$"
+    ],
+    "answer": 1,
+    "solution": "Chữ số $a$ ở hàng trăm có giá trị $a \\cdot 100$; chữ số $b$ ở hàng chục có giá trị $b \\cdot 10$; chữ số $c$ ở hàng đơn vị có giá trị $c$.\nVậy $\\overline{abc} = (a \\cdot 100) + (b \\cdot 10) + c$.",
+    "source": "ai",
+    "verify": {
+      "expr": "100*a + 10*b + c",
+      "options": [
+        "a+b+c",
+        "100*a+10*b+c",
+        "10*a+100*b+c",
+        "a*b*c"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B02-0008",
+    "lesson_id": "t6-b02",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Dùng các chữ số $0$; $3$ và $5$, viết một số tự nhiên có ba chữ số khác nhau mà chữ số $5$ có giá trị là $50$. Số đó là số nào?",
+    "options": null,
+    "answer": "350",
+    "solution": "Chữ số $5$ có giá trị $50$ nên $5$ đứng ở hàng chục.\nHai chữ số còn lại là $0$ và $3$ đứng ở hàng trăm và hàng đơn vị. Chữ số hàng trăm phải khác $0$ nên hàng trăm là $3$, hàng đơn vị là $0$.\nVậy số cần tìm là $350$.",
+    "source": "ai",
+    "verify": {
+      "expr": "3*100 + 5*10 + 0"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B02-0009",
+    "lesson_id": "t6-b02",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một cửa hàng đóng gói kẹo như sau: mỗi gói có $10$ cái kẹo, mỗi hộp có $10$ gói, mỗi thùng có $10$ hộp. Một người mua $7$ thùng, $3$ hộp và $5$ gói kẹo. Hỏi người đó đã mua tất cả bao nhiêu cái kẹo?",
+    "options": null,
+    "answer": "7350",
+    "solution": "Mỗi gói có $10$ cái kẹo; mỗi hộp có $10 \\cdot 10 = 100$ cái kẹo; mỗi thùng có $10 \\cdot 100 = 1\\,000$ cái kẹo.\nSố kẹo đã mua là $7 \\cdot 1\\,000 + 3 \\cdot 100 + 5 \\cdot 10 = 7\\,000 + 300 + 50 = 7\\,350$ (cái kẹo).",
+    "source": "ai",
+    "verify": {
+      "expr": "7*1000 + 3*100 + 5*10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B02-0010",
+    "lesson_id": "t6-b02",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Số La Mã $\\mathrm{XXIX}$ biểu diễn số nào?",
+    "options": [
+      "$31$",
+      "$19$",
+      "$28$",
+      "$29$"
+    ],
+    "answer": 3,
+    "solution": "Số $\\mathrm{XXIX}$ gồm các thành phần $\\mathrm{X}$, $\\mathrm{X}$ và $\\mathrm{IX}$ với các giá trị $10$, $10$ và $9$.\nVậy $\\mathrm{XXIX}$ biểu diễn số $10 + 10 + 9 = 29$.",
+    "source": "ai",
+    "verify": {
+      "expr": "10 + 10 + 9",
+      "options": [
+        "31",
+        "19",
+        "28",
+        "29"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B02-0011",
+    "lesson_id": "t6-b02",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Chỉ dùng ba chữ số $0$; $1$ và $2$, mỗi chữ số viết đúng một lần, có thể viết được bao nhiêu số tự nhiên có ba chữ số?",
+    "options": null,
+    "answer": "4",
+    "solution": "Chữ số hàng trăm phải khác $0$ nên là $1$ hoặc $2$.\nHàng trăm là $1$: ta có các số $102$; $120$.\nHàng trăm là $2$: ta có các số $201$; $210$.\nVậy viết được $4$ số.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*2*1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B02-0012",
+    "lesson_id": "t6-b02",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung_cao",
+    "content": "Số tự nhiên nhỏ nhất có năm chữ số khác nhau là:",
+    "options": [
+      "$10\\,000$",
+      "$12\\,345$",
+      "$10\\,234$",
+      "$01\\,234$"
+    ],
+    "answer": 2,
+    "solution": "Chữ số đầu tiên (hàng chục nghìn) phải khác $0$ và nhỏ nhất có thể nên là $1$.\nBốn chữ số còn lại phải khác nhau, khác $1$ và nhỏ nhất có thể, xếp tăng dần từ trái sang phải: $0; 2; 3; 4$.\nVậy số cần tìm là $10\\,234$. Số $10\\,000$ có các chữ số lặp lại; cách viết $01\\,234$ không đúng quy ước vì chữ số đầu tiên bằng $0$.",
+    "source": "ai",
+    "verify": {
+      "expr": "10234",
+      "options": [
+        "10000",
+        "12345",
+        "10234",
+        "1234"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B03-0001",
+    "lesson_id": "t6-b03",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số liền sau của số $3\\,529$ là:",
+    "options": [
+      "$3\\,528$",
+      "$3\\,530$",
+      "$3\\,539$",
+      "$3\\,520$"
+    ],
+    "answer": 1,
+    "solution": "Số liền sau của một số tự nhiên lớn hơn số đó $1$ đơn vị.\nSố liền sau của $3\\,529$ là $3\\,529 + 1 = 3\\,530$.",
+    "source": "ai",
+    "verify": {
+      "expr": "3529 + 1",
+      "options": [
+        "3528",
+        "3530",
+        "3539",
+        "3520"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B03-0002",
+    "lesson_id": "t6-b03",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số liền trước của số $1\\,000$ là:",
+    "options": [
+      "$999$",
+      "$1\\,001$",
+      "$990$",
+      "$900$"
+    ],
+    "answer": 0,
+    "solution": "Số liền trước của một số tự nhiên khác $0$ nhỏ hơn số đó $1$ đơn vị.\nSố liền trước của $1\\,000$ là $1\\,000 - 1 = 999$.",
+    "source": "ai",
+    "verify": {
+      "expr": "1000 - 1",
+      "options": [
+        "999",
+        "1001",
+        "990",
+        "900"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B03-0003",
+    "lesson_id": "t6-b03",
+    "grade": 6,
+    "type": "true_false",
+    "level": "nhan_biet",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Số $0$ là số tự nhiên nhỏ nhất",
+      "Mọi số tự nhiên đều có số liền trước",
+      "Có số tự nhiên lớn nhất",
+      "Hai số tự nhiên liên tiếp hơn kém nhau $1$ đơn vị"
+    ],
+    "answer": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: số $0$ là số tự nhiên nhỏ nhất.\nb) Sai: số $0$ không có số tự nhiên liền trước.\nc) Sai: mỗi số tự nhiên đều có số liền sau lớn hơn nó, nên không có số tự nhiên lớn nhất.\nd) Đúng: chẳng hạn $8$ và $9$ là hai số tự nhiên liên tiếp, $9 - 8 = 1$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B03-0004",
+    "lesson_id": "t6-b03",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho $m = 12\\,036\\,001$ và $n = 12\\,035\\,987$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$m < n$",
+      "$m = n$",
+      "Trên tia số, điểm $m$ nằm bên trái điểm $n$",
+      "$m > n$"
+    ],
+    "answer": 3,
+    "solution": "Hai số có cùng số chữ số. So sánh từng cặp chữ số ở cùng một hàng kể từ trái sang phải: các chữ số hàng chục triệu, triệu, trăm nghìn, chục nghìn bằng nhau ($1; 2; 0; 3$).\nỞ hàng nghìn: $m$ có chữ số $6$, $n$ có chữ số $5$, mà $6 > 5$ nên $m > n$.\nDo đó trên tia số, điểm $m$ nằm bên phải điểm $n$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "12036001 < 12035987",
+        "Eq(12036001, 12035987)",
+        "12036001 < 12035987",
+        "12036001 > 12035987"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B03-0005",
+    "lesson_id": "t6-b03",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Tập hợp $\\{x \\in \\mathbb{N} \\mid x \\le 4\\}$ được viết bằng cách liệt kê các phần tử là:",
+    "options": [
+      "$\\{1; 2; 3; 4\\}$",
+      "$\\{0; 1; 2; 3\\}$",
+      "$\\{0; 1; 2; 3; 4\\}$",
+      "$\\{1; 2; 3\\}$"
+    ],
+    "answer": 2,
+    "solution": "$x \\le 4$ nghĩa là $x < 4$ hoặc $x = 4$.\nCác số tự nhiên nhỏ hơn hoặc bằng $4$ là $0; 1; 2; 3; 4$.\nVậy tập hợp đó là $\\{0; 1; 2; 3; 4\\}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "FiniteSet(0,1,2,3,4)",
+      "options": [
+        "FiniteSet(1,2,3,4)",
+        "FiniteSet(0,1,2,3)",
+        "FiniteSet(0,1,2,3,4)",
+        "FiniteSet(1,2,3)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B03-0006",
+    "lesson_id": "t6-b03",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Trong các số $3; 5; 8; 9$, những số thuộc tập hợp $A = \\{x \\in \\mathbb{N} \\mid x \\ge 5\\}$ là:",
+    "options": [
+      "$5; 8; 9$",
+      "$8; 9$",
+      "$3$",
+      "$3; 5$"
+    ],
+    "answer": 0,
+    "solution": "$x \\ge 5$ nghĩa là $x > 5$ hoặc $x = 5$.\nTrong các số đã cho, các số lớn hơn hoặc bằng $5$ là $5; 8; 9$.",
+    "source": "ai",
+    "verify": {
+      "expr": "FiniteSet(5,8,9)",
+      "options": [
+        "FiniteSet(5,8,9)",
+        "FiniteSet(8,9)",
+        "FiniteSet(3)",
+        "FiniteSet(3,5)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B03-0007",
+    "lesson_id": "t6-b03",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tập hợp $M = \\{x \\in \\mathbb{N} \\mid 10 < x < 15\\}$ có bao nhiêu phần tử?",
+    "options": null,
+    "answer": "4",
+    "solution": "Các số tự nhiên lớn hơn $10$ và nhỏ hơn $15$ là $11; 12; 13; 14$.\nVậy $M = \\{11; 12; 13; 14\\}$ có $4$ phần tử.",
+    "source": "ai",
+    "verify": {
+      "expr": "14 - 11 + 1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B03-0008",
+    "lesson_id": "t6-b03",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Cho ba số tự nhiên $a, b, c$, trong đó $a$ là số nhỏ nhất. Biết rằng trên tia số, điểm $b$ nằm giữa hai điểm $a$ và $c$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$c < b < a$",
+      "$b < a < c$",
+      "$a < c < b$",
+      "$a < b < c$"
+    ],
+    "answer": 3,
+    "solution": "$a$ là số nhỏ nhất nên trên tia số, điểm $a$ nằm bên trái hai điểm $b$ và $c$.\nĐiểm $b$ nằm giữa $a$ và $c$ nên thứ tự các điểm từ trái sang phải là $a, b, c$.\nVậy $a < b$ và $b < c$, viết gọn là $a < b < c$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B03-0009",
+    "lesson_id": "t6-b03",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Có bao nhiêu số tự nhiên $x$ thoả mãn $2\\,025 < x < 2\\,040$?",
+    "options": null,
+    "answer": "14",
+    "solution": "Các số tự nhiên lớn hơn $2\\,025$ và nhỏ hơn $2\\,040$ là $2\\,026; 2\\,027; \\ldots; 2\\,039$.\nSố các số đó là $2\\,039 - 2\\,026 + 1 = 14$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2039 - 2026 + 1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B03-0010",
+    "lesson_id": "t6-b03",
+    "grade": 6,
+    "type": "true_false",
+    "level": "van_dung",
+    "content": "Viết thêm số liền trước và số liền sau của hai số $3\\,532$ và $3\\,529$ để được sáu số tự nhiên, rồi sắp xếp sáu số đó theo thứ tự từ bé đến lớn. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Số bé nhất là $3\\,528$",
+      "Số $3\\,530$ đứng ngay sau số $3\\,529$",
+      "Số lớn nhất là $3\\,533$",
+      "Số $3\\,531$ đứng ở vị trí thứ ba"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "Số liền trước và liền sau của $3\\,532$ là $3\\,531$ và $3\\,533$; của $3\\,529$ là $3\\,528$ và $3\\,530$.\nSắp xếp từ bé đến lớn: $3\\,528; 3\\,529; 3\\,530; 3\\,531; 3\\,532; 3\\,533$.\na) Đúng. b) Đúng. c) Đúng.\nd) Sai: $3\\,531$ đứng ở vị trí thứ tư.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Min(3531,3532,3533,3528,3529,3530), 3528)",
+        null,
+        "Eq(Max(3531,3532,3533,3528,3529,3530), 3533)",
+        null
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B03-0011",
+    "lesson_id": "t6-b03",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Ba bạn An, Bắc, Cường đánh dấu chiều cao của mình lên một cây sào thẳng đứng. Biết An cao $150$ cm, Bắc cao $153$ cm, Cường cao $148$ cm. Theo thứ tự từ dưới lên trên, các vạch đánh dấu lần lượt là chiều cao của:",
+    "options": [
+      "An, Bắc, Cường",
+      "Cường, An, Bắc",
+      "Bắc, An, Cường",
+      "Cường, Bắc, An"
+    ],
+    "answer": 1,
+    "solution": "Ta có $148 < 150 < 153$.\nVạch thấp nhất ứng với chiều cao nhỏ nhất. Do đó từ dưới lên trên là chiều cao của Cường ($148$ cm), An ($150$ cm), Bắc ($153$ cm).",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B03-0012",
+    "lesson_id": "t6-b03",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tổng của ba số tự nhiên liên tiếp bằng $66$. Số lớn nhất trong ba số đó là bao nhiêu?",
+    "options": null,
+    "answer": "23",
+    "solution": "Ba số tự nhiên liên tiếp hơn kém nhau $1$ đơn vị. Nếu lấy số ở giữa ba lần thì được đúng tổng của ba số (số bé kém số giữa $1$, số lớn hơn số giữa $1$).\nSố ở giữa là $66 : 3 = 22$.\nBa số là $21; 22; 23$. Số lớn nhất là $23$.",
+    "source": "ai",
+    "verify": {
+      "expr": "66/3 + 1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0001",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong phép trừ $a - b = c$, số $a$ được gọi là:",
+    "options": [
+      "Số trừ",
+      "Hiệu",
+      "Số bị trừ",
+      "Số hạng"
+    ],
+    "answer": 2,
+    "solution": "Trong phép trừ $a - b = c$: $a$ là số bị trừ, $b$ là số trừ, $c$ là hiệu.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0002",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $63\\,548 + 19\\,256$.",
+    "options": null,
+    "answer": "82804",
+    "solution": "$63\\,548 + 19\\,256 = 82\\,804$.",
+    "source": "ai",
+    "verify": {
+      "expr": "63548 + 19256"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0003",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $865\\,279 - 45\\,027$.",
+    "options": null,
+    "answer": "820252",
+    "solution": "$865\\,279 - 45\\,027 = 820\\,252$.",
+    "source": "ai",
+    "verify": {
+      "expr": "865279 - 45027"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0004",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính một cách hợp lí: $285 + 470 + 115 + 230$.",
+    "options": null,
+    "answer": "1100",
+    "solution": "Áp dụng tính chất giao hoán và kết hợp:\n$285 + 470 + 115 + 230 = (285 + 115) + (470 + 230) = 400 + 700 = 1\\,100$.",
+    "source": "ai",
+    "verify": {
+      "expr": "285 + 470 + 115 + 230"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0005",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính một cách hợp lí: $571 + 216 + 129 + 124$.",
+    "options": null,
+    "answer": "1040",
+    "solution": "$571 + 216 + 129 + 124 = (571 + 129) + (216 + 124) = 700 + 340 = 1\\,040$.",
+    "source": "ai",
+    "verify": {
+      "expr": "571 + 216 + 129 + 124"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0006",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Số tự nhiên $x$ thoả mãn $25 - x = 15$ là:",
+    "options": [
+      "$40$",
+      "$10$",
+      "$5$",
+      "$20$"
+    ],
+    "answer": 1,
+    "solution": "$x$ là số trừ, bằng số bị trừ trừ đi hiệu.\n$x = 25 - 15 = 10$.",
+    "source": "ai",
+    "verify": {
+      "expr": "25 - 15",
+      "options": [
+        "40",
+        "10",
+        "5",
+        "20"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0007",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm số tự nhiên $x$, biết $x - 56 = 4$.",
+    "options": null,
+    "answer": "60",
+    "solution": "$x$ là số bị trừ, bằng hiệu cộng với số trừ.\n$x = 4 + 56 = 60$.",
+    "source": "ai",
+    "verify": {
+      "expr": "4 + 56"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0008",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Với $a, b, c$ là các số tự nhiên, xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$a + b = b + a$",
+      "$(a + b) + c = a + (b + c)$",
+      "$a - b = b - a$ với mọi $a, b$",
+      "$a + 0 = a$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: tính chất giao hoán của phép cộng.\nb) Đúng: tính chất kết hợp của phép cộng.\nc) Sai: chẳng hạn $7 - 4 = 3$ nhưng $4 - 7$ không thực hiện được trong tập hợp số tự nhiên.\nd) Đúng: $a + 0 = 0 + a = a$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(a+b, b+a)",
+        "Eq((a+b)+c, a+(b+c))",
+        "Eq(a-b, b-a)",
+        "Eq(a+0, a)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0009",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Phép trừ nào sau đây **không** thực hiện được trong tập hợp số tự nhiên?",
+    "options": [
+      "$8 - 7$",
+      "$7 - 7$",
+      "$0 - 0$",
+      "$7 - 8$"
+    ],
+    "answer": 3,
+    "solution": "Trong tập hợp $\\mathbb{N}$, phép trừ $a - b$ chỉ thực hiện được nếu $a \\ge b$.\nVì $7 < 8$ nên phép trừ $7 - 8$ không thực hiện được trong $\\mathbb{N}$. Các phép trừ còn lại có số bị trừ lớn hơn hoặc bằng số trừ.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "8 < 7",
+        "7 < 7",
+        "0 < 0",
+        "7 < 8"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0010",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Dân số Việt Nam năm 2019 là $96\\,462\\,106$ người. Năm 2020, dân số Việt Nam tăng $876\\,473$ người so với năm 2019. Tính dân số Việt Nam năm 2020 (đơn vị: người).",
+    "options": null,
+    "answer": "97338579",
+    "solution": "Dân số Việt Nam năm 2020 là: $96\\,462\\,106 + 876\\,473 = 97\\,338\\,579$ (người).",
+    "source": "ai",
+    "verify": {
+      "expr": "96462106 + 876473"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0011",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Nhà ga số 1 và nhà ga số 2 của một sân bay có thể tiếp nhận tương ứng khoảng $6\\,526\\,300$ và $3\\,514\\,500$ lượt hành khách mỗi năm. Nhờ đưa vào sử dụng nhà ga số 3 mà mỗi năm sân bay này có thể tiếp nhận được khoảng $22\\,851\\,200$ lượt hành khách. Hỏi nhà ga số 3 có thể tiếp nhận khoảng bao nhiêu lượt hành khách mỗi năm?",
+    "options": null,
+    "answer": "12810400",
+    "solution": "Hai nhà ga số 1 và số 2 tiếp nhận được: $6\\,526\\,300 + 3\\,514\\,500 = 10\\,040\\,800$ (lượt).\nNhà ga số 3 tiếp nhận được: $22\\,851\\,200 - 10\\,040\\,800 = 12\\,810\\,400$ (lượt).",
+    "source": "ai",
+    "verify": {
+      "expr": "22851200 - 6526300 - 3514500"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0012",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Mai đi chợ mua cà tím hết $18$ nghìn đồng, cà chua hết $21$ nghìn đồng và rau cải hết $30$ nghìn đồng. Mai đưa cho cô bán hàng tờ $100$ nghìn đồng. Hỏi Mai được trả lại bao nhiêu nghìn đồng?",
+    "options": null,
+    "answer": "31",
+    "solution": "Số tiền Mai phải trả là $18 + 21 + 30 = 69$ (nghìn đồng).\nSố tiền Mai được trả lại là $100 - 69 = 31$ (nghìn đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "100 - (18 + 21 + 30)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B04-0013",
+    "lesson_id": "t6-b04",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tính tổng của số tự nhiên nhỏ nhất có bốn chữ số khác nhau và số tự nhiên lớn nhất có ba chữ số khác nhau.",
+    "options": null,
+    "answer": "2010",
+    "solution": "Số tự nhiên nhỏ nhất có bốn chữ số khác nhau là $1\\,023$ (chữ số đầu tiên khác $0$ nhỏ nhất là $1$, các chữ số sau nhỏ nhất và khác nhau là $0; 2; 3$).\nSố tự nhiên lớn nhất có ba chữ số khác nhau là $987$.\nTổng là $1\\,023 + 987 = 2\\,010$.",
+    "source": "ai",
+    "verify": {
+      "expr": "1023 + 987"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0001",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Với hai số tự nhiên $a$ và $b$ ($b \\ne 0$), ta luôn tìm được đúng hai số tự nhiên $q$ và $r$ sao cho $a = bq + r$. Điều kiện của số dư $r$ là:",
+    "options": [
+      "$0 < r < b$",
+      "$0 \\le r < b$",
+      "$0 \\le r \\le b$",
+      "$r < a$"
+    ],
+    "answer": 1,
+    "solution": "Trong phép chia số tự nhiên $a$ cho $b$ ($b \\ne 0$): $a = bq + r$ với $0 \\le r < b$.\nSố dư có thể bằng $0$ (phép chia hết) và luôn nhỏ hơn số chia.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0002",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính: $834 \\cdot 57$.",
+    "options": null,
+    "answer": "47538",
+    "solution": "$834 \\cdot 57 = 47\\,538$.",
+    "source": "ai",
+    "verify": {
+      "expr": "834*57"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0003",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính nhẩm: $125 \\cdot 8\\,001 \\cdot 8$.",
+    "options": null,
+    "answer": "8001000",
+    "solution": "Áp dụng tính chất giao hoán và kết hợp của phép nhân:\n$125 \\cdot 8\\,001 \\cdot 8 = (125 \\cdot 8) \\cdot 8\\,001 = 1\\,000 \\cdot 8\\,001 = 8\\,001\\,000$.",
+    "source": "ai",
+    "verify": {
+      "expr": "125*8001*8"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0004",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Thương của phép chia $1\\,092 : 91$ là:",
+    "options": [
+      "$11$",
+      "$13$",
+      "$12$",
+      "$21$"
+    ],
+    "answer": 2,
+    "solution": "Ta có $91 \\cdot 12 = 1\\,092$.\nVậy $1\\,092 : 91 = 12$.",
+    "source": "ai",
+    "verify": {
+      "expr": "1092/91",
+      "options": [
+        "11",
+        "13",
+        "12",
+        "21"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0005",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Thực hiện phép chia $2\\,059 : 17$. Kết quả nào sau đây đúng?",
+    "options": [
+      "Thương là $120$, số dư là $19$",
+      "Thương là $121$, số dư là $2$",
+      "Thương là $121$, số dư là $0$",
+      "Thương là $122$, số dư là $1$"
+    ],
+    "answer": 1,
+    "solution": "Đặt tính: $2\\,059 : 17$ được thương là $121$; $17 \\cdot 121 = 2\\,057$; số dư là $2\\,059 - 2\\,057 = 2$.\nVậy $2\\,059 : 17 = 121$ (dư $2$).\nPhương án thương $120$, số dư $19$ sai vì số dư phải nhỏ hơn số chia $17$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "And(Eq(17*120+19, 2059), 19 < 17)",
+        "And(Eq(17*121+2, 2059), 2 < 17)",
+        "And(Eq(17*121+0, 2059), 0 < 17)",
+        "And(Eq(17*122+1, 2059), 1 < 17)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0006",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính nhẩm: $21 \\cdot 49$ (gợi ý: viết $49 = 50 - 1$).",
+    "options": null,
+    "answer": "1029",
+    "solution": "$21 \\cdot 49 = 21 \\cdot (50 - 1) = 21 \\cdot 50 - 21 \\cdot 1 = 1\\,050 - 21 = 1\\,029$.",
+    "source": "ai",
+    "verify": {
+      "expr": "21*49"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0007",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Với $a, b, c$ là các số tự nhiên, xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$a \\cdot 0 = 0$",
+      "$a \\cdot 1 = a$",
+      "$a(b + c) = ab + ac$",
+      "$a : a = 1$ với mọi số tự nhiên $a$"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $a \\cdot 0 = 0 \\cdot a = 0$.\nb) Đúng: $a \\cdot 1 = 1 \\cdot a = a$.\nc) Đúng: tính chất phân phối của phép nhân đối với phép cộng.\nd) Sai: với $a = 0$, phép chia $0 : 0$ không thực hiện được vì số chia phải khác $0$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(a*0, 0)",
+        "Eq(a*1, a)",
+        "Eq(a*(b+c), a*b+a*c)",
+        null
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0008",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Phải dùng ít nhất bao nhiêu xe ô tô $45$ chỗ ngồi để chở hết $487$ cổ động viên của một đội bóng?",
+    "options": null,
+    "answer": "11",
+    "solution": "$487 : 45 = 10$ (dư $37$).\nNếu xếp đủ $10$ xe thì còn thừa $37$ người, phải dùng thêm $1$ xe nữa.\nVậy cần ít nhất $10 + 1 = 11$ (xe).",
+    "source": "ai",
+    "verify": {
+      "expr": "floor(487/45) + 1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0009",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một trường có $997$ học sinh tham dự lễ tổng kết. Ban tổ chức chuẩn bị những chiếc ghế băng $5$ chỗ ngồi. Phải có ít nhất bao nhiêu ghế băng như vậy để tất cả học sinh đều có chỗ ngồi?",
+    "options": null,
+    "answer": "200",
+    "solution": "$997 : 5 = 199$ (dư $2$).\n$199$ ghế thì còn $2$ học sinh chưa có chỗ, cần thêm $1$ ghế.\nVậy cần ít nhất $199 + 1 = 200$ (ghế).",
+    "source": "ai",
+    "verify": {
+      "expr": "ceiling(997/5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0010",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một trường có $50$ phòng học, mỗi phòng có $11$ bộ bàn ghế, mỗi bộ bàn ghế xếp được cho $4$ học sinh ngồi. Trường có thể nhận nhiều nhất bao nhiêu học sinh?",
+    "options": null,
+    "answer": "2200",
+    "solution": "Số bộ bàn ghế là $50 \\cdot 11 = 550$ (bộ).\nSố học sinh nhiều nhất là $550 \\cdot 4 = 2\\,200$ (học sinh).",
+    "source": "ai",
+    "verify": {
+      "expr": "50*11*4"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0011",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một trường thay bóng đèn LED cho $32$ phòng học, mỗi phòng $8$ bóng. Mỗi bóng giá $96\\,000$ đồng. Nhà trường phải trả bao nhiêu đồng?",
+    "options": null,
+    "answer": "24576000",
+    "solution": "Số bóng đèn cần mua là $32 \\cdot 8 = 256$ (bóng).\nSố tiền phải trả là $256 \\cdot 96\\,000 = 24\\,576\\,000$ (đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "32*8*96000"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0012",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Mẹ mua $10$ kg gạo, giá $20$ nghìn đồng một ki-lô-gam. Mẹ cần đưa cho cô bán hàng bao nhiêu tờ $50$ nghìn đồng để trả vừa đủ tiền gạo?",
+    "options": null,
+    "answer": "4",
+    "solution": "Số tiền gạo là $10 \\cdot 20 = 200$ (nghìn đồng).\nSố tờ $50$ nghìn đồng là $200 : 50 = 4$ (tờ).",
+    "source": "ai",
+    "verify": {
+      "expr": "10*20/50"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B05-0013",
+    "lesson_id": "t6-b05",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Trong một phép chia số tự nhiên có số chia là $13$ và thương là $25$. Số bị chia lớn nhất có thể là bao nhiêu?",
+    "options": null,
+    "answer": "337",
+    "solution": "Gọi số dư là $r$. Ta có số bị chia $= 13 \\cdot 25 + r$ với $0 \\le r < 13$.\nSố bị chia lớn nhất khi $r$ lớn nhất, tức $r = 12$.\nSố bị chia lớn nhất là $13 \\cdot 25 + 12 = 325 + 12 = 337$.",
+    "source": "ai",
+    "verify": {
+      "expr": "13*25 + 12"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0001",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Viết tích $3 \\cdot 3 \\cdot 3 \\cdot 3 \\cdot 3$ dưới dạng một luỹ thừa:",
+    "options": [
+      "$5^3$",
+      "$3^5$",
+      "$3 \\cdot 5$",
+      "$3^4$"
+    ],
+    "answer": 1,
+    "solution": "Tích có $5$ thừa số bằng nhau, mỗi thừa số bằng $3$.\nVậy $3 \\cdot 3 \\cdot 3 \\cdot 3 \\cdot 3 = 3^5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "3*3*3*3*3",
+      "options": [
+        "5**3",
+        "3**5",
+        "3*5",
+        "3**4"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0002",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong luỹ thừa $7^4$, cơ số và số mũ lần lượt là:",
+    "options": [
+      "$4$ và $7$",
+      "$7$ và $28$",
+      "$7$ và $4$",
+      "$28$ và $4$"
+    ],
+    "answer": 2,
+    "solution": "Trong luỹ thừa $a^n$, $a$ là cơ số, $n$ là số mũ.\nVậy $7^4$ có cơ số là $7$, số mũ là $4$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0003",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính $2^5$.",
+    "options": null,
+    "answer": "32",
+    "solution": "$2^5 = 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 32$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2**5"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0004",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép tính $5^3 \\cdot 5^7$ viết dưới dạng một luỹ thừa là:",
+    "options": [
+      "$5^{21}$",
+      "$25^{10}$",
+      "$5^4$",
+      "$5^{10}$"
+    ],
+    "answer": 3,
+    "solution": "Khi nhân hai luỹ thừa cùng cơ số, ta giữ nguyên cơ số và cộng các số mũ: $a^m \\cdot a^n = a^{m+n}$.\n$5^3 \\cdot 5^7 = 5^{3+7} = 5^{10}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "5**3*5**7",
+      "options": [
+        "5**21",
+        "25**10",
+        "5**4",
+        "5**10"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0005",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép tính $7^5 : 7^4$ là:",
+    "options": [
+      "$7$",
+      "$1$",
+      "$7^9$",
+      "$7^{20}$"
+    ],
+    "answer": 0,
+    "solution": "Khi chia hai luỹ thừa cùng cơ số (khác $0$), ta giữ nguyên cơ số và lấy số mũ của số bị chia trừ số mũ của số chia.\n$7^5 : 7^4 = 7^{5-4} = 7^1 = 7$.",
+    "source": "ai",
+    "verify": {
+      "expr": "7**5/7**4",
+      "options": [
+        "7",
+        "1",
+        "7**9",
+        "7**20"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0006",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép tính $2^4 \\cdot 2^5 \\cdot 2^9$ viết dưới dạng một luỹ thừa là:",
+    "options": [
+      "$2^{180}$",
+      "$2^{18}$",
+      "$8^{18}$",
+      "$2^{17}$"
+    ],
+    "answer": 1,
+    "solution": "$2^4 \\cdot 2^5 \\cdot 2^9 = 2^{4+5+9} = 2^{18}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2**4*2**5*2**9",
+      "options": [
+        "2**180",
+        "2**18",
+        "8**18",
+        "2**17"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0007",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính $111^2$.",
+    "options": null,
+    "answer": "12321",
+    "solution": "$111^2 = 111 \\cdot 111 = 12\\,321$.",
+    "source": "ai",
+    "verify": {
+      "expr": "111**2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0008",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$a^0 = 1$ với $a \\ne 0$",
+      "$2^3 = 6$",
+      "$10^5 = 100\\,000$",
+      "$3^2 + 4^2 = 5^2$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: theo quy ước $a^0 = 1$ (với $a \\ne 0$).\nb) Sai: $2^3 = 2 \\cdot 2 \\cdot 2 = 8$.\nc) Đúng: $10^5$ là số $1$ theo sau bởi $5$ chữ số $0$.\nd) Đúng: $3^2 + 4^2 = 9 + 16 = 25 = 5^2$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(a**0, 1)",
+        "Eq(2**3, 6)",
+        "Eq(10**5, 100000)",
+        "Eq(3**2+4**2, 5**2)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0009",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Biết $2^{10} = 1\\,024$. Tính $2^{11}$.",
+    "options": null,
+    "answer": "2048",
+    "solution": "$2^{11} = 2^{10} \\cdot 2 = 1\\,024 \\cdot 2 = 2\\,048$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2**11"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0010",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Trên bàn cờ vua, ô thứ nhất đặt $1$ hạt thóc, ô thứ hai đặt $2$ hạt, ô thứ ba đặt $4$ hạt, ô thứ tư đặt $8$ hạt,… Cứ như thế, số hạt ở ô sau gấp đôi số hạt ở ô trước. Hỏi ô thứ $7$ có bao nhiêu hạt thóc?",
+    "options": null,
+    "answer": "64",
+    "solution": "Số hạt thóc ở ô thứ $2; 3; 4; \\ldots$ lần lượt là $2; 2^2; 2^3; \\ldots$\nÔ thứ $7$ có $2^6 = 64$ (hạt thóc).",
+    "source": "ai",
+    "verify": {
+      "expr": "2**6"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0011",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Trung bình mỗi giây cơ thể con người tạo ra khoảng $25 \\cdot 10^5$ tế bào hồng cầu. Hỏi trong một giờ, cơ thể tạo ra khoảng bao nhiêu tế bào hồng cầu?",
+    "options": null,
+    "answer": "9000000000",
+    "solution": "Một giờ có $3\\,600$ giây.\nSố tế bào hồng cầu tạo ra trong một giờ là $25 \\cdot 10^5 \\cdot 3\\,600 = 90\\,000 \\cdot 10^5 = 9 \\cdot 10^9 = 9\\,000\\,000\\,000$ (tế bào).",
+    "source": "ai",
+    "verify": {
+      "expr": "25*10**5*3600"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0012",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tìm số tự nhiên $n$, biết $2^n = 64$.",
+    "options": null,
+    "answer": "6",
+    "solution": "Ta có $64 = 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 2^6$.\nDo đó $2^n = 2^6$, suy ra $n = 6$.",
+    "source": "ai",
+    "verify": {
+      "expr": "log(64, 2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B06-0013",
+    "lesson_id": "t6-b06",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Ta có $1 + 3 = 4 = 2^2$; $1 + 3 + 5 = 9 = 3^2$; $1 + 3 + 5 + 7 = 16 = 4^2$. Tổng $1 + 3 + 5 + \\ldots + 19$ (tổng các số lẻ từ $1$ đến $19$) là bình phương của số tự nhiên nào?",
+    "options": null,
+    "answer": "10",
+    "solution": "Quan sát: tổng của $2$ số lẻ đầu tiên là $2^2$, của $3$ số lẻ đầu tiên là $3^2$, của $4$ số lẻ đầu tiên là $4^2$.\nTừ $1$ đến $19$ có $10$ số lẻ: $1; 3; 5; 7; 9; 11; 13; 15; 17; 19$.\nTính trực tiếp: $(1 + 19) + (3 + 17) + (5 + 15) + (7 + 13) + (9 + 11) = 5 \\cdot 20 = 100 = 10^2$.\nVậy tổng đó là bình phương của $10$.",
+    "source": "ai",
+    "verify": {
+      "expr": "sqrt(1+3+5+7+9+11+13+15+17+19)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0001",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Giá trị của biểu thức $5 + 3 \\cdot 2$ là:",
+    "options": [
+      "$16$",
+      "$11$",
+      "$13$",
+      "$10$"
+    ],
+    "answer": 1,
+    "solution": "Biểu thức không có dấu ngoặc: thực hiện nhân trước, cộng sau.\n$5 + 3 \\cdot 2 = 5 + 6 = 11$.",
+    "source": "ai",
+    "verify": {
+      "expr": "5 + 3*2",
+      "options": [
+        "16",
+        "11",
+        "13",
+        "10"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0002",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Với biểu thức có các dấu ngoặc $(\\ )$, $[\\ ]$, $\\{\\ \\}$, thứ tự thực hiện các phép tính là:",
+    "options": [
+      "$\\{\\ \\} \\to [\\ ] \\to (\\ )$",
+      "$[\\ ] \\to (\\ ) \\to \\{\\ \\}$",
+      "$(\\ ) \\to [\\ ] \\to \\{\\ \\}$",
+      "$(\\ ) \\to \\{\\ \\} \\to [\\ ]$"
+    ],
+    "answer": 2,
+    "solution": "Với biểu thức có dấu ngoặc: thực hiện trong ngoặc tròn $(\\ )$ trước, rồi đến ngoặc vuông $[\\ ]$, cuối cùng là ngoặc nhọn $\\{\\ \\}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0003",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Với biểu thức không có dấu ngoặc, thứ tự thực hiện các phép tính là:",
+    "options": [
+      "Nhân và chia $\\to$ Luỹ thừa $\\to$ Cộng và trừ",
+      "Cộng và trừ $\\to$ Nhân và chia $\\to$ Luỹ thừa",
+      "Luỹ thừa $\\to$ Cộng và trừ $\\to$ Nhân và chia",
+      "Luỹ thừa $\\to$ Nhân và chia $\\to$ Cộng và trừ"
+    ],
+    "answer": 3,
+    "solution": "Với các biểu thức không có dấu ngoặc: Luỹ thừa $\\to$ Nhân và chia $\\to$ Cộng và trừ.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0004",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Giá trị của biểu thức $100 : 5 \\cdot 2$ là:",
+    "options": [
+      "$40$",
+      "$10$",
+      "$20$",
+      "$5$"
+    ],
+    "answer": 0,
+    "solution": "Biểu thức chỉ có phép nhân và phép chia: thực hiện từ trái sang phải.\n$100 : 5 \\cdot 2 = 20 \\cdot 2 = 40$.",
+    "source": "ai",
+    "verify": {
+      "expr": "100/5*2",
+      "options": [
+        "40",
+        "10",
+        "20",
+        "5"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0005",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính giá trị của biểu thức $8 + 36 : 3 \\cdot 2$.",
+    "options": null,
+    "answer": "32",
+    "solution": "Thực hiện chia, nhân từ trái sang phải trước, cộng sau:\n$8 + 36 : 3 \\cdot 2 = 8 + 12 \\cdot 2 = 8 + 24 = 32$.",
+    "source": "ai",
+    "verify": {
+      "expr": "8 + 36/3*2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0006",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính giá trị của biểu thức $25 \\cdot 2^3 - 3^2 + 125$.",
+    "options": null,
+    "answer": "316",
+    "solution": "Luỹ thừa trước: $2^3 = 8$, $3^2 = 9$.\n$25 \\cdot 8 - 9 + 125 = 200 - 9 + 125 = 316$.",
+    "source": "ai",
+    "verify": {
+      "expr": "25*2**3 - 3**2 + 125"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0007",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính giá trị của biểu thức $2 \\cdot 3^2 + 5 \\cdot (2 + 3)$.",
+    "options": null,
+    "answer": "43",
+    "solution": "$2 \\cdot 3^2 + 5 \\cdot (2 + 3) = 2 \\cdot 9 + 5 \\cdot 5 = 18 + 25 = 43$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*3**2 + 5*(2+3)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0008",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$42 - 30 + 8 = 20$",
+      "$1 + 2 \\cdot 3^2 = 27$",
+      "$(10 + 5) : 5 = 3$",
+      "$2 \\cdot 3^2 = 36$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: chỉ có cộng, trừ nên tính từ trái sang phải: $42 - 30 + 8 = 12 + 8 = 20$.\nb) Sai: $1 + 2 \\cdot 3^2 = 1 + 2 \\cdot 9 = 1 + 18 = 19$.\nc) Đúng: $(10 + 5) : 5 = 15 : 5 = 3$.\nd) Sai: $2 \\cdot 3^2 = 2 \\cdot 9 = 18$ (luỹ thừa trước, nhân sau).",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(42-30+8, 20)",
+        "Eq(1+2*3**2, 27)",
+        "Eq((10+5)/5, 3)",
+        "Eq(2*3**2, 36)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0009",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Giá trị của biểu thức $[1 + 2 \\cdot (5 \\cdot 3 - 2^3)] \\cdot 7$ là:",
+    "options": [
+      "$147$",
+      "$63$",
+      "$105$",
+      "$119$"
+    ],
+    "answer": 2,
+    "solution": "$[1 + 2 \\cdot (5 \\cdot 3 - 2^3)] \\cdot 7 = [1 + 2 \\cdot (15 - 8)] \\cdot 7$\n$= [1 + 2 \\cdot 7] \\cdot 7 = [1 + 14] \\cdot 7 = 15 \\cdot 7 = 105$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(1 + 2*(5*3 - 2**3))*7",
+      "options": [
+        "147",
+        "63",
+        "105",
+        "119"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0010",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính giá trị của biểu thức $\\{15 + 2 \\cdot [8 - (5 - 3)]\\} : 9$.",
+    "options": null,
+    "answer": "3",
+    "solution": "$\\{15 + 2 \\cdot [8 - (5 - 3)]\\} : 9 = \\{15 + 2 \\cdot [8 - 2]\\} : 9$\n$= \\{15 + 2 \\cdot 6\\} : 9 = \\{15 + 12\\} : 9 = 27 : 9 = 3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(15 + 2*(8 - (5 - 3)))/9"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0011",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính giá trị của biểu thức $\\{2^3 + [1 + (3 - 1)^2]\\} : 13$.",
+    "options": null,
+    "answer": "1",
+    "solution": "$\\{2^3 + [1 + (3 - 1)^2]\\} : 13 = \\{8 + [1 + 2^2]\\} : 13 = \\{8 + 5\\} : 13 = 13 : 13 = 1$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(2**3 + (1 + (3-1)**2))/13"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0012",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính giá trị của biểu thức $1 + 2(a + b) - 4^3$ khi $a = 25$, $b = 9$.",
+    "options": null,
+    "answer": "5",
+    "solution": "Thay $a = 25$, $b = 9$ vào biểu thức:\n$1 + 2 \\cdot (25 + 9) - 4^3 = 1 + 2 \\cdot 34 - 64 = 1 + 68 - 64 = 5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "1 + 2*(25 + 9) - 4**3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0013",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một người đi xe đạp trong $5$ giờ. Trong $3$ giờ đầu, người đó đi với vận tốc $14$ km/h; $2$ giờ sau, người đó đi với vận tốc $9$ km/h. Tính quãng đường người đó đi được trong $5$ giờ (đơn vị: km).",
+    "options": null,
+    "answer": "60",
+    "solution": "Quãng đường đi trong $3$ giờ đầu: $3 \\cdot 14 = 42$ (km).\nQuãng đường đi trong $2$ giờ sau: $2 \\cdot 9 = 18$ (km).\nQuãng đường đi trong $5$ giờ: $3 \\cdot 14 + 2 \\cdot 9 = 42 + 18 = 60$ (km).",
+    "source": "ai",
+    "verify": {
+      "expr": "3*14 + 2*9"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0014",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Trong $8$ tháng đầu năm, một cửa hàng bán được $1\\,264$ chiếc ti vi. Trong $4$ tháng cuối năm, trung bình mỗi tháng cửa hàng bán được $164$ chiếc ti vi. Hỏi trong cả năm, trung bình mỗi tháng cửa hàng bán được bao nhiêu chiếc ti vi?",
+    "options": null,
+    "answer": "160",
+    "solution": "Số ti vi bán được trong $4$ tháng cuối năm: $4 \\cdot 164 = 656$ (chiếc).\nTrung bình mỗi tháng trong cả năm ($12$ tháng): $(1\\,264 + 4 \\cdot 164) : 12 = (1\\,264 + 656) : 12 = 1\\,920 : 12 = 160$ (chiếc).",
+    "source": "ai",
+    "verify": {
+      "expr": "(1264 + 4*164)/12"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B07-0015",
+    "lesson_id": "t6-b07",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Căn hộ nhà bác Cường có diện tích $105\\ \\mathrm{m}^2$. Ngoại trừ bếp và nhà vệ sinh diện tích $30\\ \\mathrm{m}^2$, toàn bộ diện tích sàn còn lại được lát gỗ như sau: $18\\ \\mathrm{m}^2$ được lát bằng gỗ loại 1 giá $350$ nghìn đồng/$\\mathrm{m}^2$; phần còn lại dùng gỗ loại 2 có giá $170$ nghìn đồng/$\\mathrm{m}^2$. Công lát là $30$ nghìn đồng/$\\mathrm{m}^2$. Tính tổng chi phí bác Cường cần trả để lát sàn (đơn vị: nghìn đồng).",
+    "options": null,
+    "answer": "18240",
+    "solution": "Diện tích sàn cần lát gỗ: $105 - 30 = 75\\ (\\mathrm{m}^2)$.\nDiện tích lát gỗ loại 2: $75 - 18 = 57\\ (\\mathrm{m}^2)$.\nTổng chi phí: $18 \\cdot 350 + 57 \\cdot 170 + 75 \\cdot 30 = 6\\,300 + 9\\,690 + 2\\,250 = 18\\,240$ (nghìn đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "18*350 + (105-30-18)*170 + (105-30)*30"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]
