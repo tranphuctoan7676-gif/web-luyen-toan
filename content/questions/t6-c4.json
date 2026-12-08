@@ -1,0 +1,809 @@
+[
+  {
+    "id": "T6-B18-0001",
+    "lesson_id": "t6-b18",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong tam giác đều, mỗi góc có số đo bằng:",
+    "options": [
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 1,
+    "solution": "Trong tam giác đều: ba cạnh bằng nhau; ba góc bằng nhau và bằng $60^\\circ$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B18-0002",
+    "lesson_id": "t6-b18",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Mỗi góc của hình lục giác đều có số đo bằng:",
+    "options": [
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$108^\\circ$",
+      "$120^\\circ$"
+    ],
+    "answer": 3,
+    "solution": "Hình lục giác đều có sáu cạnh bằng nhau, sáu góc bằng nhau, mỗi góc bằng $120^\\circ$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B18-0003",
+    "lesson_id": "t6-b18",
+    "grade": 6,
+    "type": "true_false",
+    "level": "nhan_biet",
+    "content": "Cho hình vuông $ABCD$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Bốn cạnh $AB, BC, CD, DA$ bằng nhau",
+      "Bốn góc ở các đỉnh $A, B, C, D$ bằng nhau và bằng $90^\\circ$",
+      "Hai đường chéo $AC$ và $BD$ bằng nhau",
+      "Đường chéo $AC$ bằng cạnh $AB$"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "Trong hình vuông: bốn cạnh bằng nhau; bốn góc bằng nhau và bằng $90^\\circ$; hai đường chéo bằng nhau.\na), b), c) Đúng.\nd) Sai: đường chéo của hình vuông dài hơn cạnh (đo trên hình vẽ sẽ thấy rõ).",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B18-0004",
+    "lesson_id": "t6-b18",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Hình lục giác đều $ABCDEF$ có các đường chéo chính là:",
+    "options": [
+      "$AC, BD, CE$",
+      "$AD, BE, CF$",
+      "$AB, CD, EF$",
+      "$AC, CE, EA$"
+    ],
+    "answer": 1,
+    "solution": "Đường chéo chính của hình lục giác đều nối hai đỉnh đối diện: $AD$, $BE$, $CF$.\n$AC, BD, CE, DF, EA, FB$ là các đường chéo phụ; $AB, CD, EF$ là các cạnh.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B18-0005",
+    "lesson_id": "t6-b18",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tam giác đều $ABC$ có cạnh $AB = 3$ cm. Tính chu vi tam giác $ABC$ (đơn vị: cm).",
+    "options": null,
+    "answer": "9",
+    "solution": "Tam giác đều có ba cạnh bằng nhau nên $AB = BC = CA = 3$ cm.\nChu vi là $3 + 3 + 3 = 9$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "3*3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B18-0006",
+    "lesson_id": "t6-b18",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một hình lục giác đều có cạnh dài $5$ cm. Tính tổng độ dài các cạnh của hình lục giác đều đó (đơn vị: cm).",
+    "options": null,
+    "answer": "30",
+    "solution": "Hình lục giác đều có sáu cạnh bằng nhau.\nTổng độ dài các cạnh là $6 \\cdot 5 = 30$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "6*5"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B18-0007",
+    "lesson_id": "t6-b18",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Ghép sáu hình tam giác đều cạnh $2$ cm để được một hình lục giác đều (như trong SGK). Đường chéo chính của hình lục giác đều đó dài bao nhiêu xăng-ti-mét?",
+    "options": null,
+    "answer": "4",
+    "solution": "Khi ghép sáu tam giác đều chung một đỉnh $O$ thành hình lục giác đều, mỗi đường chéo chính đi qua $O$ và gồm hai cạnh của tam giác đều.\nVậy đường chéo chính dài $2 + 2 = 4$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "2*2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B18-0008",
+    "lesson_id": "t6-b18",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Hình lục giác đều có ba đường chéo chính bằng nhau",
+      "Tam giác có ba cạnh bằng nhau là tam giác đều",
+      "Hình có bốn cạnh bằng nhau luôn là hình vuông",
+      "Hình lục giác đều có sáu cạnh bằng nhau"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng. b) Đúng. d) Đúng (theo nhận xét trong SGK).\nc) Sai: hình thoi có bốn cạnh bằng nhau nhưng các góc có thể không bằng $90^\\circ$, nên chưa chắc là hình vuông.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B18-0009",
+    "lesson_id": "t6-b18",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một hình vuông có chu vi $36$ cm. Tính độ dài cạnh của hình vuông đó (đơn vị: cm).",
+    "options": null,
+    "answer": "9",
+    "solution": "Hình vuông có bốn cạnh bằng nhau nên độ dài cạnh là $36 : 4 = 9$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "36/4"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B18-0010",
+    "lesson_id": "t6-b18",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Người ta ghép các tam giác đều cạnh $10$ cm (chung một đỉnh ở tâm, như trong SGK) để tạo thành một hình lục giác đều cạnh $10$ cm. Cần bao nhiêu tam giác đều như vậy?",
+    "options": null,
+    "answer": "6",
+    "solution": "Hình lục giác đều được ghép từ sáu tam giác đều bằng nhau có chung một đỉnh ở tâm.\nCạnh của mỗi tam giác đều bằng cạnh của hình lục giác đều. Vậy cần $6$ tam giác đều cạnh $10$ cm.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B18-0011",
+    "lesson_id": "t6-b18",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một tấm bìa hình vuông cạnh $4$ cm được cắt theo hai đường chéo thành bốn mảnh bằng nhau. Ghép bốn mảnh đó thành hai hình vuông nhỏ bằng nhau. Diện tích mỗi hình vuông nhỏ là bao nhiêu xăng-ti-mét vuông?",
+    "options": null,
+    "answer": "8",
+    "solution": "Diện tích tấm bìa ban đầu là $4 \\cdot 4 = 16\\ (\\mathrm{cm}^2)$.\nHai hình vuông nhỏ bằng nhau ghép từ toàn bộ bốn mảnh nên mỗi hình có diện tích $16 : 2 = 8\\ (\\mathrm{cm}^2)$.",
+    "source": "ai",
+    "verify": {
+      "expr": "4*4/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B18-0012",
+    "lesson_id": "t6-b18",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Một hình lục giác đều được ghép từ sáu tam giác đều bằng nhau. Biết chu vi của mỗi tam giác đều là $12$ cm. Tính chu vi của hình lục giác đều (đơn vị: cm).",
+    "options": null,
+    "answer": "24",
+    "solution": "Cạnh của mỗi tam giác đều là $12 : 3 = 4$ (cm).\nCạnh của hình lục giác đều bằng cạnh của tam giác đều, tức là $4$ cm.\nChu vi hình lục giác đều là $6 \\cdot 4 = 24$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "6*(12/3)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0001",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "true_false",
+    "level": "nhan_biet",
+    "content": "Cho hình chữ nhật $ABCD$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Bốn góc bằng nhau và bằng $90^\\circ$",
+      "Các cạnh đối bằng nhau",
+      "Hai đường chéo bằng nhau",
+      "Bốn cạnh luôn bằng nhau"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "Trong hình chữ nhật: bốn góc bằng nhau và bằng $90^\\circ$; các cạnh đối bằng nhau; hai đường chéo bằng nhau.\nd) Sai: chẳng hạn hình chữ nhật có cạnh $5$ cm và $3$ cm.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0002",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong hình thoi, hai đường chéo:",
+    "options": [
+      "Bằng nhau",
+      "Vuông góc với nhau",
+      "Song song với nhau",
+      "Bằng cạnh của hình thoi"
+    ],
+    "answer": 1,
+    "solution": "Trong một hình thoi: bốn cạnh bằng nhau; hai đường chéo vuông góc với nhau; các cạnh đối song song với nhau; các góc đối bằng nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0003",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong hình bình hành $ABCD$ có hai đường chéo cắt nhau tại $O$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$OA = OB$",
+      "$OA = OC$",
+      "$AC = BD$",
+      "$AB = BC$"
+    ],
+    "answer": 1,
+    "solution": "Trong hình bình hành, hai đường chéo cắt nhau tại trung điểm của mỗi đường, nên $OA = OC$ và $OB = OD$.\nHai đường chéo và hai cạnh kề của hình bình hành không nhất thiết bằng nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0004",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho hình thang cân $ABCD$ có hai đáy $AB$ và $CD$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$AD = BC$",
+      "$AC = BD$",
+      "$AB$ song song với $CD$",
+      "$AB = CD$"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "Trong hình thang cân: hai cạnh bên bằng nhau; hai đường chéo bằng nhau; hai cạnh đáy song song với nhau; hai góc kề một đáy bằng nhau.\na) Đúng: $AD$, $BC$ là hai cạnh bên. b) Đúng. c) Đúng.\nd) Sai: đáy lớn và đáy nhỏ của hình thang cân có độ dài khác nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0005",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Hình nào sau đây có hai đường chéo bằng nhau và vuông góc với nhau?",
+    "options": [
+      "Hình chữ nhật (không là hình vuông)",
+      "Hình thoi (không là hình vuông)",
+      "Hình vuông",
+      "Hình bình hành (không là hình chữ nhật)"
+    ],
+    "answer": 2,
+    "solution": "Hình vuông có hai đường chéo bằng nhau và vuông góc với nhau.\nHình chữ nhật có hai đường chéo bằng nhau nhưng nói chung không vuông góc; hình thoi có hai đường chéo vuông góc nhưng nói chung không bằng nhau; hình bình hành nói chung không có hai tính chất đó.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0006",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Hình nào sau đây có bốn cạnh bằng nhau?",
+    "options": [
+      "Hình chữ nhật",
+      "Hình thang cân",
+      "Hình bình hành",
+      "Hình thoi"
+    ],
+    "answer": 3,
+    "solution": "Hình thoi có bốn cạnh bằng nhau. Hình chữ nhật và hình bình hành chỉ có các cạnh đối bằng nhau; hình thang cân có hai cạnh bên bằng nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0007",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Hình bình hành $ABCD$ có $AB = 5$ cm, $BC = 3$ cm. Tính độ dài cạnh $CD$ (đơn vị: cm).",
+    "options": null,
+    "answer": "5",
+    "solution": "Trong hình bình hành, các cạnh đối bằng nhau. $CD$ là cạnh đối của $AB$ nên $CD = AB = 5$ cm.",
+    "source": "ai",
+    "verify": {
+      "expr": "5"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0008",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Hình bình hành $ABCD$ có hai đường chéo cắt nhau tại $O$, biết $AC = 8$ cm. Tính độ dài $OA$ (đơn vị: cm).",
+    "options": null,
+    "answer": "4",
+    "solution": "Hai đường chéo của hình bình hành cắt nhau tại trung điểm của mỗi đường nên $O$ là trung điểm của $AC$.\n$OA = 8 : 2 = 4$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "8/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0009",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Trong hình thoi, các góc đối bằng nhau",
+      "Trong hình bình hành, các cạnh đối song song với nhau",
+      "Trong hình thang cân, hai góc kề một đáy bằng nhau",
+      "Trong hình bình hành, hai đường chéo luôn bằng nhau"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a), b), c) Đúng theo nhận xét trong SGK.\nd) Sai: hình bình hành có hai đường chéo cắt nhau tại trung điểm của mỗi đường, nhưng nói chung hai đường chéo không bằng nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0010",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một hình chữ nhật có hai cạnh dài $5$ cm và $3$ cm. Tính tổng độ dài bốn cạnh của hình chữ nhật (đơn vị: cm).",
+    "options": null,
+    "answer": "16",
+    "solution": "Hình chữ nhật có các cạnh đối bằng nhau nên bốn cạnh là $5; 3; 5; 3$ (cm).\nTổng độ dài là $5 + 3 + 5 + 3 = 16$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "2*(5+3)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0011",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Hình thoi $ABCD$ có hai đường chéo cắt nhau tại $O$. Góc $AOB$ có số đo bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "90",
+    "solution": "Hai đường chéo của hình thoi vuông góc với nhau nên góc $AOB$ bằng $90^\\circ$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0012",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Hình thang cân $ABCD$ có đáy lớn $DC = 10$ cm, đáy nhỏ $AB = 6$ cm, cạnh bên $AD = 4$ cm. Tính tổng độ dài các cạnh của hình thang cân (đơn vị: cm).",
+    "options": null,
+    "answer": "24",
+    "solution": "Hai cạnh bên của hình thang cân bằng nhau nên $BC = AD = 4$ cm.\nTổng độ dài các cạnh: $10 + 6 + 4 + 4 = 24$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "10 + 6 + 4 + 4"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B19-0013",
+    "lesson_id": "t6-b19",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung_cao",
+    "content": "Một tứ giác có các cạnh đối song song với nhau, bốn cạnh bằng nhau và có một góc bằng $90^\\circ$. Tứ giác đó là:",
+    "options": [
+      "Hình thang cân",
+      "Hình chữ nhật có hai cạnh khác nhau",
+      "Hình vuông",
+      "Hình bình hành không có góc vuông"
+    ],
+    "answer": 2,
+    "solution": "Tứ giác có bốn cạnh bằng nhau là hình thoi; hình thoi có các góc đối bằng nhau.\nCó một góc bằng $90^\\circ$ thì góc đối cũng bằng $90^\\circ$; hai góc còn lại cũng bằng nhau và cùng với hai góc vuông tạo thành hình có bốn góc vuông, bốn cạnh bằng nhau, đó là hình vuông.\nCác phương án còn lại không thoả mãn điều kiện bốn cạnh bằng nhau hoặc có góc vuông.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0001",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính chu vi hình chữ nhật có chiều dài $10$ m, chiều rộng $5$ m (đơn vị: m).",
+    "options": null,
+    "answer": "30",
+    "solution": "$C = 2(a + b) = 2 \\cdot (10 + 5) = 2 \\cdot 15 = 30$ (m).",
+    "source": "ai",
+    "verify": {
+      "expr": "2*(10+5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0002",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính diện tích hình vuông có cạnh $7$ cm (đơn vị: $\\mathrm{cm}^2$).",
+    "options": null,
+    "answer": "49",
+    "solution": "$S = a^2 = 7^2 = 49\\ (\\mathrm{cm}^2)$.",
+    "source": "ai",
+    "verify": {
+      "expr": "7**2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0003",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hình thoi có độ dài hai đường chéo là $a$ và $b$. Diện tích $S$ của hình thoi là:",
+    "options": [
+      "$S = ab$",
+      "$S = 2(a + b)$",
+      "$S = \\dfrac{1}{2}ab$",
+      "$S = 4a$"
+    ],
+    "answer": 2,
+    "solution": "Diện tích hình thoi bằng nửa tích độ dài hai đường chéo: $S = \\dfrac{1}{2}ab$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0004",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính chu vi hình bình hành có độ dài hai cạnh là $3$ cm và $5$ cm (đơn vị: cm).",
+    "options": null,
+    "answer": "16",
+    "solution": "$C = 2(a + b) = 2 \\cdot (3 + 5) = 2 \\cdot 8 = 16$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "2*(3+5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0005",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một mảnh gỗ hình bình hành có một cạnh dài $30$ cm, chiều cao tương ứng với cạnh đó là $20$ cm. Tính diện tích mảnh gỗ (đơn vị: $\\mathrm{cm}^2$).",
+    "options": null,
+    "answer": "600",
+    "solution": "$S = ah = 30 \\cdot 20 = 600\\ (\\mathrm{cm}^2)$.",
+    "source": "ai",
+    "verify": {
+      "expr": "30*20"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0006",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính diện tích hình thoi có độ dài hai đường chéo là $6$ cm và $8$ cm (đơn vị: $\\mathrm{cm}^2$).",
+    "options": null,
+    "answer": "24",
+    "solution": "$S = \\dfrac{1}{2}ab = \\dfrac{1}{2} \\cdot 6 \\cdot 8 = 24\\ (\\mathrm{cm}^2)$.",
+    "source": "ai",
+    "verify": {
+      "expr": "6*8/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0007",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính diện tích hình thang có hai đáy dài $30$ m và $50$ m, chiều cao $10$ m (đơn vị: $\\mathrm{m}^2$).",
+    "options": null,
+    "answer": "400",
+    "solution": "$S = \\dfrac{1}{2}(a + b)h = \\dfrac{1}{2} \\cdot (30 + 50) \\cdot 10 = 400\\ (\\mathrm{m}^2)$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(30+50)*10/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0008",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một hình thoi có cạnh $50$ cm. Tính chu vi hình thoi (đơn vị: cm).",
+    "options": null,
+    "answer": "200",
+    "solution": "$C = 4m = 4 \\cdot 50 = 200$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "4*50"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0009",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một siêu thị cần treo đèn trang trí xung quanh mép một tấm biển quảng cáo hình chữ nhật có chiều rộng $5$ m, chiều dài $10$ m. Chi phí cho mỗi mét dài của đèn là $40\\,000$ đồng. Hỏi siêu thị phải chi bao nhiêu tiền để mua đèn (đơn vị: đồng)?",
+    "options": null,
+    "answer": "1200000",
+    "solution": "Chu vi tấm biển: $2 \\cdot (5 + 10) = 30$ (m).\nSố tiền mua đèn: $40\\,000 \\cdot 30 = 1\\,200\\,000$ (đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "40000*2*(5+10)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0010",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Bác Khôi lát nền một căn phòng hình chữ nhật dài $8$ m, rộng $6$ m bằng gạch hình vuông cạnh $40$ cm (coi mạch vữa không đáng kể). Bác cần bao nhiêu viên gạch?",
+    "options": null,
+    "answer": "300",
+    "solution": "Diện tích nền phòng: $8 \\cdot 6 = 48\\ (\\mathrm{m}^2)$.\nDiện tích một viên gạch: $40^2 = 1\\,600\\ (\\mathrm{cm}^2) = 0{,}16\\ (\\mathrm{m}^2)$.\nSố viên gạch: $48 : 0{,}16 = 300$ (viên).",
+    "source": "ai",
+    "verify": {
+      "expr": "(800*600)/(40*40)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0011",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một người thợ làm các khung thép hình chữ nhật có chiều dài $35$ cm, chiều rộng $30$ cm. Nếu dùng $260$ m dây thép thì làm được nhiều nhất bao nhiêu khung thép như vậy?",
+    "options": null,
+    "answer": "200",
+    "solution": "Chu vi một khung thép: $2 \\cdot (35 + 30) = 130$ (cm) $= 1{,}3$ m.\nSố khung: $260 : 1{,}3 = 200$ (khung).",
+    "source": "ai",
+    "verify": {
+      "expr": "26000/(2*(35+30))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0012",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Trên mảnh đất hình chữ nhật dài $12$ m, rộng $10$ m, người ta trồng hoa trong khu vực hình bình hành $AMCN$ (điểm $M$ thuộc cạnh $BC$, điểm $N$ thuộc cạnh $AD$) có cạnh $AN = 6$ m nằm trên chiều dài $AD$ và chiều cao tương ứng với cạnh đó bằng chiều rộng mảnh đất; phần đất còn lại trồng cỏ. Tính diện tích phần trồng cỏ (đơn vị: $\\mathrm{m}^2$).",
+    "options": null,
+    "answer": "60",
+    "solution": "Diện tích mảnh đất: $12 \\cdot 10 = 120\\ (\\mathrm{m}^2)$.\nDiện tích hình bình hành trồng hoa: $6 \\cdot 10 = 60\\ (\\mathrm{m}^2)$.\nDiện tích trồng cỏ: $120 - 60 = 60\\ (\\mathrm{m}^2)$.",
+    "source": "ai",
+    "verify": {
+      "expr": "12*10 - 6*10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0013",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một thửa ruộng gồm một hình chữ nhật dài $50$ m, rộng $15$ m và một hình thang có đáy lớn $50$ m (chung với chiều dài hình chữ nhật), đáy nhỏ $30$ m, chiều cao $10$ m. Mỗi mét vuông thu hoạch được $0{,}8$ kg thóc. Thửa ruộng thu hoạch được bao nhiêu ki-lô-gam thóc?",
+    "options": null,
+    "answer": "920",
+    "solution": "Diện tích hình chữ nhật: $50 \\cdot 15 = 750\\ (\\mathrm{m}^2)$.\nDiện tích hình thang: $\\dfrac{1}{2} \\cdot (30 + 50) \\cdot 10 = 400\\ (\\mathrm{m}^2)$.\nDiện tích thửa ruộng: $750 + 400 = 1\\,150\\ (\\mathrm{m}^2)$.\nSố thóc thu được: $1\\,150 \\cdot 0{,}8 = 920$ (kg).",
+    "source": "ai",
+    "verify": {
+      "expr": "(50*15 + (30+50)*10/2)*Rational(8,10)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0014",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Một chiếc móc treo quần áo được làm từ đoạn dây nhôm dài $60$ cm. Phần hình thang cân có đáy nhỏ $15$ cm, đáy lớn $25$ cm, cạnh bên $7$ cm. Phần còn lại làm móc treo dài bao nhiêu xăng-ti-mét (bỏ qua mối nối)?",
+    "options": null,
+    "answer": "6",
+    "solution": "Chu vi phần hình thang cân: $15 + 25 + 7 + 7 = 54$ (cm).\nPhần còn lại làm móc: $60 - 54 = 6$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "60 - (15 + 25 + 7 + 7)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B20-0015",
+    "lesson_id": "t6-b20",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Một khung thép ô thoáng gồm một hình chữ nhật dài $160$ cm, rộng $60$ cm và bên trong là hai hình thoi cạnh $50$ cm (hai hình thoi không có cạnh nào chung với nhau hay với hình chữ nhật). Hỏi làm khung thép như vậy cho bốn cửa ra vào thì hết bao nhiêu xăng-ti-mét thép (coi mối hàn không đáng kể)?",
+    "options": null,
+    "answer": "3360",
+    "solution": "Chu vi hình chữ nhật: $2 \\cdot (160 + 60) = 440$ (cm). Chu vi một hình thoi: $4 \\cdot 50 = 200$ (cm).\nMột ô thoáng cần: $440 + 2 \\cdot 200 = 840$ (cm).\nBốn ô thoáng cần: $4 \\cdot 840 = 3\\,360$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "4*(2*(160+60) + 2*4*50)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]
