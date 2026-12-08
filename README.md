@@ -7,6 +7,7 @@ Web luyện bài Toán 7, 8 theo SGK Kết nối tri thức với cuộc sống.
 1. Vào Supabase > SQL Editor > New query.
 2. Dán toàn bộ `supabase/migrations/0001_profiles.sql`, bấm **Run**.
 3. New query, dán `supabase/migrations/0002_questions.sql`, bấm **Run**.
+   Làm tương tự với `0003_attempts.sql` và các file mới hơn, theo thứ tự số.
 4. Đăng ký tài khoản trên web, rồi chạy câu sau để thành admin (thay email):
    `update public.profiles set role = 'admin' where id = (select id from auth.users where email = 'email-cua-ban@gmail.com');`
 

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getCurriculum, STRAND_LABELS, SUPPORTED_GRADES } from "@/lib/curriculum";
 
@@ -28,12 +29,17 @@ export default async function GradePage({ params }: PageProps<"/hoc/[lop]">) {
           </div>
           <ul className="space-y-1 text-sm">
             {chapter.lessons.map((lesson) => (
-              <li key={lesson.id} className="flex justify-between gap-2">
-                <span>Bài {lesson.number}. {lesson.title}</span>
-                <span className="text-slate-400">tr. {lesson.page}</span>
+              <li key={lesson.id}>
+                <Link href={`/hoc/${curriculum.grade}/bai/${lesson.number}`} className="flex justify-between gap-2 rounded px-2 py-1 hover:bg-indigo-50">
+                  <span>Bài {lesson.number}. {lesson.title}</span>
+                  <span className="text-slate-400">tr. {lesson.page}</span>
+                </Link>
               </li>
             ))}
           </ul>
+          <Link href={`/hoc/${curriculum.grade}/chuong/${chapter.code.toLowerCase()}`} className="mt-3 inline-block rounded border border-indigo-600 px-3 py-1 text-sm text-indigo-700">
+            Kiểm tra 15 phút chương {chapter.code}
+          </Link>
         </section>
       ))}
     </div>

@@ -37,3 +37,15 @@ export const SUPPORTED_GRADES = Object.keys(CURRICULA).map(Number);
 export function getCurriculum(grade: number): Curriculum | undefined {
   return CURRICULA[grade];
 }
+
+export function findLesson(grade: number, number: number) {
+  for (const chapter of getCurriculum(grade)?.chapters ?? []) {
+    const lesson = chapter.lessons.find((l) => l.number === number);
+    if (lesson) return { chapter, lesson };
+  }
+  return undefined;
+}
+
+export function findChapter(grade: number, code: string) {
+  return getCurriculum(grade)?.chapters.find((c) => c.code.toLowerCase() === code.toLowerCase());
+}
