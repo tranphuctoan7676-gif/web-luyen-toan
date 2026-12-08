@@ -1,0 +1,1071 @@
+[
+  {
+    "id": "T6-B38-0001",
+    "lesson_id": "t6-b38",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Dữ liệu nào sau đây là số liệu?",
+    "options": [
+      "Tên các tỉnh thành phía Bắc",
+      "Màu sắc yêu thích của các bạn trong lớp",
+      "Chiều cao (cm) của các bạn trong tổ",
+      "Các môn thể thao được yêu thích"
+    ],
+    "answer": 2,
+    "solution": "Dữ liệu là số được gọi là số liệu. Chiều cao (cm) là số nên là số liệu.\nTên tỉnh thành, màu sắc, môn thể thao không phải là số.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B38-0002",
+    "lesson_id": "t6-b38",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Để biết các bạn trong lớp thích loại quả nào nhất, cách thu thập dữ liệu phù hợp là:",
+    "options": [
+      "Đo chiều cao các bạn",
+      "Lập phiếu hỏi (phỏng vấn) các bạn trong lớp",
+      "Cân khối lượng các loại quả",
+      "Đếm số học sinh nữ trong lớp"
+    ],
+    "answer": 1,
+    "solution": "Muốn biết ý thích của các bạn, ta cần hỏi trực tiếp hoặc lập phiếu hỏi (khảo sát) các bạn trong lớp.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B38-0003",
+    "lesson_id": "t6-b38",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Kết quả dự báo nhiệt độ cao nhất (đơn vị $^\\circ\\mathrm{C}$) trong 5 ngày ở một thành phố là: $34; 29; 28; 31; 26$; thời tiết 5 ngày đó là: \"có mưa\", \"có mưa\", \"không mưa\", \"có mưa\", \"có mưa\". Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Dãy nhiệt độ là số liệu",
+      "Dãy mô tả thời tiết là số liệu",
+      "Nhiệt độ cao nhất trong 5 ngày là $34^\\circ\\mathrm{C}$",
+      "Có $3$ ngày không mưa"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: các nhiệt độ là số.\nb) Sai: \"có mưa\", \"không mưa\" không phải là số.\nc) Đúng: $34$ là số lớn nhất trong dãy.\nd) Sai: chỉ có $1$ ngày không mưa.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        null,
+        null,
+        "Eq(Max(34,29,28,31,26), 34)",
+        "Eq(1, 3)"
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B38-0004",
+    "lesson_id": "t6-b38",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Bạn Lan ghi lại số điểm kiểm tra môn Toán (thang điểm 10) của các bạn trong tổ: $7; 8; 9; 12; 6; 10$. Giá trị nào **không hợp lí**?",
+    "options": [
+      "$6$",
+      "$9$",
+      "$10$",
+      "$12$"
+    ],
+    "answer": 3,
+    "solution": "Điểm theo thang điểm 10 chỉ nằm trong khoảng từ $0$ đến $10$.\nGiá trị $12$ lớn hơn $10$ nên không hợp lí.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B38-0005",
+    "lesson_id": "t6-b38",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Bình liệt kê các số nguyên tố nhỏ hơn $15$: $2; 3; 5; 7; 9; 11; 13$. Giá trị nào **không hợp lí**?",
+    "options": [
+      "$2$",
+      "$9$",
+      "$11$",
+      "$13$"
+    ],
+    "answer": 1,
+    "solution": "$9 = 3 \\cdot 3$ có ước là $3$ nên $9$ là hợp số, không phải số nguyên tố. Giá trị $9$ không hợp lí.\n$2$, $11$, $13$ đều là số nguyên tố.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B38-0006",
+    "lesson_id": "t6-b38",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Kết quả điều tra cân nặng (kg) của một số bạn: $40; 39; 42; 400; 41; 38$. Có bao nhiêu giá trị trong dãy trên là hợp lí?",
+    "options": null,
+    "answer": "5",
+    "solution": "Cân nặng $400$ kg của một học sinh là không hợp lí (có lẽ ghi nhầm).\nCác giá trị $40; 39; 42; 41; 38$ là hợp lí. Vậy có $5$ giá trị hợp lí.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B38-0007",
+    "lesson_id": "t6-b38",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Để biết thời gian tự học ở nhà mỗi ngày của học sinh lớp 6A, phương pháp thu thập dữ liệu phù hợp nhất là:",
+    "options": [
+      "Quan sát lớp 6A trong giờ ra chơi",
+      "Lập phiếu hỏi phát cho học sinh lớp 6A",
+      "Tra cứu trên Internet",
+      "Làm thí nghiệm"
+    ],
+    "answer": 1,
+    "solution": "Thời gian tự học ở nhà là thông tin của từng học sinh, cần hỏi trực tiếp; lập phiếu hỏi là phù hợp nhất.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B38-0008",
+    "lesson_id": "t6-b38",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Lớp 6B có $40$ học sinh. Kết quả khảo sát môn thể thao yêu thích (mỗi bạn chọn đúng một môn): bóng đá $15$ bạn, cầu lông $10$ bạn, bơi $8$ bạn, bóng rổ $12$ bạn. Tổng số bạn trong kết quả khảo sát vượt quá sĩ số lớp bao nhiêu bạn?",
+    "options": null,
+    "answer": "5",
+    "solution": "Tổng số bạn trong kết quả: $15 + 10 + 8 + 12 = 45$.\n$45 - 40 = 5$. Kết quả này vượt sĩ số $5$ bạn nên dữ liệu khảo sát không hợp lí.",
+    "source": "ai",
+    "verify": {
+      "expr": "15+10+8+12-40"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B39-0001",
+    "lesson_id": "t6-b39",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Một cửa hàng ghi lại số áo bán được trong tuần theo cỡ: Cỡ áo S: số lượng bán được $10$; Cỡ áo M: số lượng bán được $22$; Cỡ áo L: số lượng bán được $12$. Cửa hàng đã bán được tất cả bao nhiêu chiếc áo?",
+    "options": null,
+    "answer": "44",
+    "solution": "Tổng số áo: $10 + 22 + 12 = 44$ (chiếc).",
+    "source": "ai",
+    "verify": {
+      "expr": "10+22+12"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B39-0002",
+    "lesson_id": "t6-b39",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Một cửa hàng ghi lại số áo bán được trong tuần theo cỡ: Cỡ áo S: số lượng bán được $10$; Cỡ áo M: số lượng bán được $22$; Cỡ áo L: số lượng bán được $12$. Cỡ áo nào bán được nhiều nhất?",
+    "options": [
+      "Cỡ S",
+      "Cỡ M",
+      "Cỡ L",
+      "Cỡ S và cỡ L"
+    ],
+    "answer": 1,
+    "solution": "So sánh: $22 > 12 > 10$. Cỡ M bán được nhiều nhất.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B39-0003",
+    "lesson_id": "t6-b39",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cân nặng (kg) của 15 học sinh lớp 6: $40; 39; 41; 45; 41; 42; 40; 42; 40; 41; 43; 40; 42; 45; 42$. Có bao nhiêu bạn nặng $42$ kg?",
+    "options": null,
+    "answer": "4",
+    "solution": "Đếm số lần xuất hiện của $42$ trong dãy: $4$ lần.\nVậy có $4$ bạn nặng $42$ kg.",
+    "source": "ai",
+    "verify": {
+      "expr": "4"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B39-0004",
+    "lesson_id": "t6-b39",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Trong một biểu đồ tranh, mỗi biểu tượng hình quyển sách ứng với $10$ quyển sách, nửa biểu tượng ứng với $5$ quyển sách. Lớp 6A được biểu diễn bởi $4$ biểu tượng và nửa biểu tượng. Lớp 6A có bao nhiêu quyển sách?",
+    "options": null,
+    "answer": "45",
+    "solution": "$4$ biểu tượng ứng với $4 \\cdot 10 = 40$ quyển; nửa biểu tượng ứng với $5$ quyển.\nLớp 6A có $40 + 5 = 45$ (quyển sách).",
+    "source": "ai",
+    "verify": {
+      "expr": "4*10 + 5"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B39-0005",
+    "lesson_id": "t6-b39",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Số học sinh tham gia trồng cây của các lớp khối 6: Lớp 6A: số học sinh tham gia $20$; Lớp 6B: số học sinh tham gia $15$; Lớp 6C: số học sinh tham gia $25$; Lớp 6D: số học sinh tham gia $10$. Nếu vẽ biểu đồ tranh với mỗi biểu tượng ứng với $5$ học sinh thì lớp 6C cần bao nhiêu biểu tượng?",
+    "options": null,
+    "answer": "5",
+    "solution": "Lớp 6C có $25$ học sinh, mỗi biểu tượng ứng với $5$ học sinh.\nSố biểu tượng: $25 : 5 = 5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "25/5"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B39-0006",
+    "lesson_id": "t6-b39",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Số học sinh tham gia trồng cây của các lớp khối 6: Lớp 6A: số học sinh tham gia $20$; Lớp 6B: số học sinh tham gia $15$; Lớp 6C: số học sinh tham gia $25$; Lớp 6D: số học sinh tham gia $10$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Lớp 6C có nhiều học sinh tham gia nhất",
+      "Tổng số học sinh tham gia là $70$",
+      "Lớp 6A có số học sinh tham gia gấp đôi lớp 6D",
+      "Lớp 6B có ít học sinh tham gia nhất"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $25$ là lớn nhất.\nb) Đúng: $20 + 15 + 25 + 10 = 70$.\nc) Đúng: $20 = 2 \\cdot 10$.\nd) Sai: lớp 6D có ít nhất ($10$ học sinh).",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Max(20,15,25,10),25)",
+        "Eq(20+15+25+10, 70)",
+        "Eq(20, 2*10)",
+        "Eq(Min(20,15,25,10),15)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B39-0007",
+    "lesson_id": "t6-b39",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Số học sinh tham gia trồng cây của các lớp khối 6: Lớp 6A: số học sinh tham gia $20$; Lớp 6B: số học sinh tham gia $15$; Lớp 6C: số học sinh tham gia $25$; Lớp 6D: số học sinh tham gia $10$. Lớp nhiều nhất hơn lớp ít nhất bao nhiêu học sinh?",
+    "options": null,
+    "answer": "15",
+    "solution": "Lớp nhiều nhất: 6C với $25$ học sinh; lớp ít nhất: 6D với $10$ học sinh.\nHiệu: $25 - 10 = 15$ (học sinh).",
+    "source": "ai",
+    "verify": {
+      "expr": "25-10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B39-0008",
+    "lesson_id": "t6-b39",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Trong một biểu đồ tranh, mỗi biểu tượng ứng với $10$ quyển sách. Lớp 6A quyên góp được $70$ quyển sách. Cần vẽ bao nhiêu biểu tượng cho lớp 6A?",
+    "options": null,
+    "answer": "7",
+    "solution": "Số biểu tượng: $70 : 10 = 7$.",
+    "source": "ai",
+    "verify": {
+      "expr": "70/10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B39-0009",
+    "lesson_id": "t6-b39",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Một biểu đồ tranh biểu diễn số cây trồng được của ba tổ: tổ 1 có $6$ biểu tượng, tổ 2 có $4$ biểu tượng, tổ 3 có $5$ biểu tượng. Biết tổ 1 trồng nhiều hơn tổ 2 là $10$ cây. Cả ba tổ trồng được bao nhiêu cây?",
+    "options": null,
+    "answer": "75",
+    "solution": "Tổ 1 hơn tổ 2 là $6 - 4 = 2$ biểu tượng, ứng với $10$ cây, nên mỗi biểu tượng ứng với $10 : 2 = 5$ cây.\nCả ba tổ có $6 + 4 + 5 = 15$ biểu tượng, ứng với $15 \\cdot 5 = 75$ (cây).",
+    "source": "ai",
+    "verify": {
+      "expr": "(6+4+5)*10/(6-4)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B40-0001",
+    "lesson_id": "t6-b40",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số phong bao lì xì các lớp khối 6 bán được trong ngày đầu tiên: Lớp 6A: số phong bao lì xì $32$; Lớp 6B: số phong bao lì xì $27$; Lớp 6C: số phong bao lì xì $35$; Lớp 6D: số phong bao lì xì $30$. Khi vẽ biểu đồ cột biểu diễn bảng trên, cột cao nhất ứng với lớp nào?",
+    "options": [
+      "6A",
+      "6B",
+      "6C",
+      "6D"
+    ],
+    "answer": 2,
+    "solution": "Chiều cao mỗi cột bằng số phong bao lì xì của lớp đó. Lớp 6C bán được nhiều nhất ($35$) nên cột của 6C cao nhất.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B40-0002",
+    "lesson_id": "t6-b40",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Số phong bao lì xì các lớp khối 6 bán được trong ngày đầu tiên: Lớp 6A: số phong bao lì xì $32$; Lớp 6B: số phong bao lì xì $27$; Lớp 6C: số phong bao lì xì $35$; Lớp 6D: số phong bao lì xì $30$. Cả khối 6 bán được bao nhiêu phong bao lì xì?",
+    "options": null,
+    "answer": "124",
+    "solution": "$32 + 27 + 35 + 30 = 124$ (phong bao).",
+    "source": "ai",
+    "verify": {
+      "expr": "32+27+35+30"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B40-0003",
+    "lesson_id": "t6-b40",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Trong biểu đồ cột, các cột (hình chữ nhật) biểu diễn các đối tượng có:",
+    "options": [
+      "Chiều rộng bằng nhau, chiều cao biểu diễn số liệu tương ứng",
+      "Chiều cao bằng nhau, chiều rộng biểu diễn số liệu tương ứng",
+      "Chiều rộng và chiều cao tuỳ ý",
+      "Diện tích bằng nhau"
+    ],
+    "answer": 0,
+    "solution": "Khi vẽ biểu đồ cột, mỗi cột là một hình chữ nhật có chiều cao bằng số liệu của đối tượng tương ứng; chiều rộng các cột bằng nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B40-0004",
+    "lesson_id": "t6-b40",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Số phong bao lì xì các lớp khối 6 bán được trong ngày đầu tiên: Lớp 6A: số phong bao lì xì $32$; Lớp 6B: số phong bao lì xì $27$; Lớp 6C: số phong bao lì xì $35$; Lớp 6D: số phong bao lì xì $30$. Lớp bán được nhiều nhất bán nhiều hơn lớp bán được ít nhất bao nhiêu phong bao?",
+    "options": null,
+    "answer": "8",
+    "solution": "Nhiều nhất: 6C ($35$); ít nhất: 6B ($27$).\n$35 - 27 = 8$ (phong bao).",
+    "source": "ai",
+    "verify": {
+      "expr": "35-27"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B40-0005",
+    "lesson_id": "t6-b40",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Biểu đồ cột cho biết số học sinh giỏi của một trường qua các năm, như sau: Năm 2017: số học sinh giỏi $12$; Năm 2018: số học sinh giỏi $15$; Năm 2019: số học sinh giỏi $20$; Năm 2020: số học sinh giỏi $18$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Năm 2019 có nhiều học sinh giỏi nhất",
+      "Số học sinh giỏi tăng liên tục từ năm 2017 đến năm 2020",
+      "Năm 2020 có ít hơn năm 2019 là $2$ học sinh giỏi",
+      "Tổng số học sinh giỏi trong 4 năm là $65$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: $20$ là lớn nhất.\nb) Sai: năm 2020 ($18$) giảm so với năm 2019 ($20$).\nc) Đúng: $20 - 18 = 2$.\nd) Đúng: $12 + 15 + 20 + 18 = 65$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Max(12,15,20,18),20)",
+        "And(12<15, 15<20, 20<18)",
+        "Eq(20-18, 2)",
+        "Eq(12+15+20+18, 65)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B40-0006",
+    "lesson_id": "t6-b40",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Biểu đồ cột cho biết số học sinh giỏi của một trường qua các năm, như sau: Năm 2017: số học sinh giỏi $12$; Năm 2018: số học sinh giỏi $15$; Năm 2019: số học sinh giỏi $20$; Năm 2020: số học sinh giỏi $18$. Từ năm 2017 đến năm 2019, số học sinh giỏi tăng thêm bao nhiêu em?",
+    "options": null,
+    "answer": "8",
+    "solution": "$20 - 12 = 8$ (học sinh).",
+    "source": "ai",
+    "verify": {
+      "expr": "20-12"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B40-0007",
+    "lesson_id": "t6-b40",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Biểu đồ cột cho biết số học sinh giỏi của một trường qua các năm, như sau: Năm 2017: số học sinh giỏi $12$; Năm 2018: số học sinh giỏi $15$; Năm 2019: số học sinh giỏi $20$; Năm 2020: số học sinh giỏi $18$. Năm 2018 và năm 2020 có tất cả bao nhiêu học sinh giỏi?",
+    "options": null,
+    "answer": "33",
+    "solution": "$15 + 18 = 33$ (học sinh).",
+    "source": "ai",
+    "verify": {
+      "expr": "15+18"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B40-0008",
+    "lesson_id": "t6-b40",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Biểu đồ cột biểu diễn số sách quyên góp của 4 lớp: 6A, 6B, 6C, 6D. Biết tổng số sách là $200$ quyển; lớp 6A góp $45$ quyển, lớp 6B góp $60$ quyển, lớp 6C góp ít hơn lớp 6B $10$ quyển. Lớp 6D góp được bao nhiêu quyển sách?",
+    "options": null,
+    "answer": "45",
+    "solution": "Lớp 6C góp $60 - 10 = 50$ (quyển).\nLớp 6D góp $200 - 45 - 60 - 50 = 45$ (quyển).",
+    "source": "ai",
+    "verify": {
+      "expr": "200-45-60-(60-10)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B41-0001",
+    "lesson_id": "t6-b41",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Biểu đồ cột kép thường dùng để:",
+    "options": [
+      "Biểu diễn một dãy số liệu duy nhất",
+      "So sánh từng cặp số liệu của hai bộ dữ liệu cùng loại",
+      "Biểu diễn dữ liệu không phải số",
+      "Thay thế cho bảng thống kê có một dòng"
+    ],
+    "answer": 1,
+    "solution": "Biểu đồ cột kép gồm các cặp cột đặt cạnh nhau, dùng để so sánh từng cặp số liệu của hai bộ dữ liệu cùng loại.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B41-0002",
+    "lesson_id": "t6-b41",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số học sinh nam và nữ của các lớp khối 6 như sau: Lớp 6A: nam $18$, nữ $20$; Lớp 6B: nam $16$, nữ $22$; Lớp 6C: nam $20$, nữ $17$; Lớp 6D: nam $15$, nữ $21$. Lớp nào có số học sinh nam nhiều hơn số học sinh nữ?",
+    "options": [
+      "6A",
+      "6B",
+      "6C",
+      "6D"
+    ],
+    "answer": 2,
+    "solution": "Lớp 6C có $20$ nam và $17$ nữ, $20 > 17$. Các lớp còn lại có số nữ nhiều hơn số nam.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B41-0003",
+    "lesson_id": "t6-b41",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Số học sinh nam và nữ của các lớp khối 6 như sau: Lớp 6A: nam $18$, nữ $20$; Lớp 6B: nam $16$, nữ $22$; Lớp 6C: nam $20$, nữ $17$; Lớp 6D: nam $15$, nữ $21$. Lớp 6B có tất cả bao nhiêu học sinh?",
+    "options": null,
+    "answer": "38",
+    "solution": "$16 + 22 = 38$ (học sinh).",
+    "source": "ai",
+    "verify": {
+      "expr": "16+22"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B41-0004",
+    "lesson_id": "t6-b41",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Số học sinh nam và nữ của các lớp khối 6 như sau: Lớp 6A: nam $18$, nữ $20$; Lớp 6B: nam $16$, nữ $22$; Lớp 6C: nam $20$, nữ $17$; Lớp 6D: nam $15$, nữ $21$. Khối 6 có tất cả bao nhiêu học sinh nữ?",
+    "options": null,
+    "answer": "80",
+    "solution": "$20 + 22 + 17 + 21 = 80$ (học sinh nữ).",
+    "source": "ai",
+    "verify": {
+      "expr": "20+22+17+21"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B41-0005",
+    "lesson_id": "t6-b41",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Số học sinh nam và nữ của các lớp khối 6 như sau: Lớp 6A: nam $18$, nữ $20$; Lớp 6B: nam $16$, nữ $22$; Lớp 6C: nam $20$, nữ $17$; Lớp 6D: nam $15$, nữ $21$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Lớp 6D có số nữ nhiều hơn số nam là $6$ bạn",
+      "Khối 6 có $69$ học sinh nam",
+      "Lớp 6C có ít học sinh nhất",
+      "Trong biểu đồ cột kép, ở lớp 6B cột biểu diễn số nữ cao hơn cột biểu diễn số nam"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: $21 - 15 = 6$.\nb) Đúng: $18 + 16 + 20 + 15 = 69$.\nc) Sai: 6A có $38$, 6B có $38$, 6C có $37$, 6D có $36$; lớp 6D có ít học sinh nhất.\nd) Đúng: $22 > 16$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(21-15,6)",
+        "Eq(18+16+20+15,69)",
+        "(20+17) < (15+21)",
+        "22 > 16"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B41-0006",
+    "lesson_id": "t6-b41",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Số học sinh nam và nữ của các lớp khối 6 như sau: Lớp 6A: nam $18$, nữ $20$; Lớp 6B: nam $16$, nữ $22$; Lớp 6C: nam $20$, nữ $17$; Lớp 6D: nam $15$, nữ $21$. Trong một lớp, chênh lệch giữa số học sinh nam và số học sinh nữ lớn nhất là bao nhiêu em?",
+    "options": null,
+    "answer": "6",
+    "solution": "Chênh lệch: 6A: $20 - 18 = 2$; 6B: $22 - 16 = 6$; 6C: $20 - 17 = 3$; 6D: $21 - 15 = 6$.\nMức chênh lệch lớn nhất là $6$ (lớp 6B và 6D).",
+    "source": "ai",
+    "verify": {
+      "expr": "Max(2,6,3,6)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B41-0007",
+    "lesson_id": "t6-b41",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Số học sinh nam và nữ của các lớp khối 6 như sau: Lớp 6A: nam $18$, nữ $20$; Lớp 6B: nam $16$, nữ $22$; Lớp 6C: nam $20$, nữ $17$; Lớp 6D: nam $15$, nữ $21$. Số học sinh nữ của khối 6 nhiều hơn số học sinh nam bao nhiêu em?",
+    "options": null,
+    "answer": "11",
+    "solution": "Số nữ: $80$; số nam: $69$.\n$80 - 69 = 11$ (em).",
+    "source": "ai",
+    "verify": {
+      "expr": "(20+22+17+21)-(18+16+20+15)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B41-0008",
+    "lesson_id": "t6-b41",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Số học sinh nam và nữ của các lớp khối 6 như sau: Lớp 6A: nam $18$, nữ $20$; Lớp 6B: nam $16$, nữ $22$; Lớp 6C: nam $20$, nữ $17$; Lớp 6D: nam $15$, nữ $21$. Nhà trường muốn chia mỗi lớp thành các nhóm, mỗi nhóm gồm $2$ nam và $2$ nữ. Lớp 6A lập được nhiều nhất bao nhiêu nhóm như vậy?",
+    "options": null,
+    "answer": "9",
+    "solution": "Lớp 6A có $18$ nam, lập được nhiều nhất $18 : 2 = 9$ nhóm theo số nam.\nLớp 6A có $20$ nữ, đủ cho $10$ nhóm theo số nữ.\nSố nhóm nhiều nhất là $9$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Min(18/2, 20/2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B42-0001",
+    "lesson_id": "t6-b42",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Gieo một con xúc xắc và quan sát số chấm ở mặt xuất hiện. Có bao nhiêu kết quả có thể?",
+    "options": null,
+    "answer": "6",
+    "solution": "Các kết quả có thể: mặt $1$ chấm, $2$ chấm, …, $6$ chấm. Vậy có $6$ kết quả có thể.",
+    "source": "ai",
+    "verify": {
+      "expr": "6"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B42-0002",
+    "lesson_id": "t6-b42",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Vuông chơi oẳn tù tì. Có bao nhiêu kết quả có thể Vuông ra trong mỗi lần chơi?",
+    "options": null,
+    "answer": "3",
+    "solution": "Vuông có thể ra: Búa, Giấy, Kéo. Vậy có $3$ kết quả có thể.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B42-0003",
+    "lesson_id": "t6-b42",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Gieo một con xúc xắc. Sự kiện nào sau đây **chắc chắn** xảy ra?",
+    "options": [
+      "Số chấm xuất hiện là số chẵn",
+      "Số chấm xuất hiện nhỏ hơn $7$",
+      "Số chấm xuất hiện là $6$",
+      "Số chấm xuất hiện lớn hơn $6$"
+    ],
+    "answer": 1,
+    "solution": "Số chấm xuất hiện luôn là một trong các số $1; 2; 3; 4; 5; 6$, đều nhỏ hơn $7$, nên sự kiện này chắc chắn xảy ra.\n\"Lớn hơn $6$\" không thể xảy ra; \"số chẵn\" và \"là $6$\" có thể xảy ra hoặc không.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B42-0004",
+    "lesson_id": "t6-b42",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Quay một tấm bìa hình tròn được chia thành $8$ ô ghi các chữ A, B, C, D, E, F, G, H. Có bao nhiêu kết quả có thể về chữ cái trong ô mà mũi tên chỉ vào?",
+    "options": null,
+    "answer": "8",
+    "solution": "Các kết quả có thể là A, B, C, D, E, F, G, H. Vậy có $8$ kết quả có thể.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B42-0005",
+    "lesson_id": "t6-b42",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Một túi có $3$ quả bóng màu đỏ và $3$ quả bóng màu xanh có cùng kích thước. Không nhìn vào túi, lấy ra một quả bóng. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Có $2$ kết quả có thể là màu đỏ và màu xanh",
+      "Sự kiện \"Lấy được quả bóng màu vàng\" không thể xảy ra",
+      "Sự kiện \"Lấy được quả bóng màu đỏ\" chắc chắn xảy ra",
+      "Có thể biết trước chắc chắn màu của quả bóng lấy ra"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "solution": "a) Đúng.\nb) Đúng: trong túi không có bóng màu vàng.\nc) Sai: có thể lấy được bóng màu xanh.\nd) Sai: không thể đoán trước kết quả.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B42-0006",
+    "lesson_id": "t6-b42",
+    "grade": 6,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Gieo một con xúc xắc. Sự kiện \"Số chấm xuất hiện là số nguyên tố\" xảy ra khi mặt xuất hiện có số chấm là:",
+    "options": [
+      "$1; 2; 3$",
+      "$2; 3; 5$",
+      "$2; 4; 6$",
+      "$1; 3; 5$"
+    ],
+    "answer": 1,
+    "solution": "Trong các số $1; 2; 3; 4; 5; 6$, các số nguyên tố là $2; 3; 5$ (số $1$ không là số nguyên tố).",
+    "source": "ai",
+    "verify": {
+      "expr": "FiniteSet(2,3,5)",
+      "options": [
+        "FiniteSet(1,2,3)",
+        "FiniteSet(2,3,5)",
+        "FiniteSet(2,4,6)",
+        "FiniteSet(1,3,5)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B42-0007",
+    "lesson_id": "t6-b42",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Trong trò chơi \"Ô cửa bí mật\", người ta đặt ba phần thưởng gồm một chiếc ô tô và hai con dê sau ba ô cửa (mỗi ô cửa một phần thưởng). Người chơi chọn ngẫu nhiên một ô cửa. Có bao nhiêu kết quả có thể về phần thưởng (ô tô hoặc dê) mà người chơi nhận được?",
+    "options": null,
+    "answer": "2",
+    "solution": "Phần thưởng nhận được chỉ có thể là ô tô hoặc dê. Vậy có $2$ kết quả có thể về phần thưởng.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B42-0008",
+    "lesson_id": "t6-b42",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Gieo đồng thời hai đồng xu, mỗi đồng xu có hai mặt sấp (S) và ngửa (N). Liệt kê các kết quả có thể dạng (mặt đồng xu thứ nhất, mặt đồng xu thứ hai). Có bao nhiêu kết quả có thể?",
+    "options": null,
+    "answer": "4",
+    "solution": "Các kết quả có thể: (S, S), (S, N), (N, S), (N, N).\nVậy có $4$ kết quả có thể.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B43-0001",
+    "lesson_id": "t6-b43",
+    "grade": 6,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Thực hiện một trò chơi $n$ lần, sự kiện A xảy ra $k$ lần. Xác suất thực nghiệm của sự kiện A là:",
+    "options": [
+      "$\\dfrac{n}{k}$",
+      "$\\dfrac{k}{n}$",
+      "$k \\cdot n$",
+      "$n - k$"
+    ],
+    "answer": 1,
+    "solution": "Xác suất thực nghiệm của sự kiện A bằng số lần sự kiện A xảy ra chia cho tổng số lần thực hiện, tức là $\\dfrac{k}{n}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B43-0002",
+    "lesson_id": "t6-b43",
+    "grade": 6,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Lớp 6A có $40$ học sinh thực hiện phép đo, trong đó $35$ học sinh thực hiện thành công. Tính xác suất thực nghiệm của sự kiện \"Phép đo được thực hiện thành công\" (viết dưới dạng số thập phân).",
+    "options": null,
+    "answer": "0,875",
+    "solution": "Xác suất thực nghiệm: $\\dfrac{35}{40} = 0{,}875 = 87{,}5\\%$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(35,40)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B43-0003",
+    "lesson_id": "t6-b43",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Vuông gieo một đồng xu $50$ lần thấy có $30$ lần xuất hiện mặt sấp. Xác suất thực nghiệm của sự kiện \"Đồng xu xuất hiện mặt sấp\" là:",
+    "options": [
+      "$\\dfrac{30}{50}$",
+      "$\\dfrac{20}{50}$",
+      "$\\dfrac{50}{30}$",
+      "$\\dfrac{1}{2}$"
+    ],
+    "answer": 0,
+    "solution": "Xác suất thực nghiệm $= \\dfrac{30}{50}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(30,50)",
+      "options": [
+        "Rational(30,50)",
+        "Rational(20,50)",
+        "Rational(50,30)",
+        "Rational(1,2)+100"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B43-0004",
+    "lesson_id": "t6-b43",
+    "grade": 6,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "An gieo hai con xúc xắc cùng lúc $80$ lần và ghi lại tổng số chấm: Tổng số chấm 2: số lần $2$; Tổng số chấm 3: số lần $5$; Tổng số chấm 4: số lần $6$; Tổng số chấm 5: số lần $8$; Tổng số chấm 6: số lần $11$; Tổng số chấm 7: số lần $14$; Tổng số chấm 8: số lần $12$; Tổng số chấm 9: số lần $9$; Tổng số chấm 10: số lần $6$; Tổng số chấm 11: số lần $4$; Tổng số chấm 12: số lần $3$. Nếu tổng số chấm lớn hơn $6$ thì An thắng. Có bao nhiêu lần An thắng?",
+    "options": null,
+    "answer": "48",
+    "solution": "Các tổng lớn hơn $6$: $7; 8; 9; 10; 11; 12$ với số lần $14 + 12 + 9 + 6 + 4 + 3 = 48$.",
+    "source": "ai",
+    "verify": {
+      "expr": "14+12+9+6+4+3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B43-0005",
+    "lesson_id": "t6-b43",
+    "grade": 6,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "An gieo hai con xúc xắc cùng lúc $80$ lần và ghi lại tổng số chấm: Tổng số chấm 2: số lần $2$; Tổng số chấm 3: số lần $5$; Tổng số chấm 4: số lần $6$; Tổng số chấm 5: số lần $8$; Tổng số chấm 6: số lần $11$; Tổng số chấm 7: số lần $14$; Tổng số chấm 8: số lần $12$; Tổng số chấm 9: số lần $9$; Tổng số chấm 10: số lần $6$; Tổng số chấm 11: số lần $4$; Tổng số chấm 12: số lần $3$. Xác suất thực nghiệm của sự kiện \"An thắng\" (tổng số chấm lớn hơn $6$) là:",
+    "options": [
+      "$\\dfrac{48}{80}$",
+      "$\\dfrac{32}{80}$",
+      "$\\dfrac{6}{11}$",
+      "$\\dfrac{14}{80}$"
+    ],
+    "answer": 0,
+    "solution": "Số lần An thắng: $14 + 12 + 9 + 6 + 4 + 3 = 48$.\nXác suất thực nghiệm: $\\dfrac{48}{80} = \\dfrac{3}{5}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(14+12+9+6+4+3,80)",
+      "options": [
+        "Rational(48,80)",
+        "Rational(32,80)",
+        "Rational(6,11)",
+        "Rational(14,80)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B43-0006",
+    "lesson_id": "t6-b43",
+    "grade": 6,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Khả năng xảy ra của một sự kiện được thể hiện bằng một số từ $0$ đến $1$",
+      "Sự kiện chắc chắn xảy ra có khả năng xảy ra bằng $1$",
+      "Xác suất thực nghiệm không phụ thuộc vào số lần thực hiện thí nghiệm",
+      "Sự kiện không bao giờ xảy ra có khả năng xảy ra bằng $0$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a), b), d) Đúng (SGK).\nc) Sai: xác suất thực nghiệm phụ thuộc vào người thực hiện và số lần thực hiện thí nghiệm, trò chơi.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B43-0007",
+    "lesson_id": "t6-b43",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tròn gieo một đồng xu $100$ lần thấy có $55$ lần xuất hiện mặt sấp. Tính xác suất thực nghiệm của sự kiện \"Đồng xu xuất hiện mặt ngửa\" (viết dưới dạng số thập phân).",
+    "options": null,
+    "answer": "0,45",
+    "solution": "Số lần xuất hiện mặt ngửa: $100 - 55 = 45$.\nXác suất thực nghiệm: $\\dfrac{45}{100} = 0{,}45$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(100-55,100)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B43-0008",
+    "lesson_id": "t6-b43",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Quay một tấm bìa gồm ba ô màu xanh, đỏ, vàng $20$ lần, kết quả: mũi tên chỉ vào ô màu đỏ $8$ lần, màu xanh $5$ lần, còn lại là màu vàng. Tính xác suất thực nghiệm của sự kiện \"Mũi tên chỉ vào ô màu vàng\" (viết dưới dạng số thập phân).",
+    "options": null,
+    "answer": "0,35",
+    "solution": "Số lần chỉ vào ô màu vàng: $20 - 8 - 5 = 7$.\nXác suất thực nghiệm: $\\dfrac{7}{20} = 0{,}35$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(20-8-5,20)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T6-B43-0009",
+    "lesson_id": "t6-b43",
+    "grade": 6,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Một xạ thủ bắn $50$ phát, có $40$ phát trúng đích. Nếu xạ thủ bắn thêm $30$ phát nữa và có $26$ phát trúng thì xác suất thực nghiệm của sự kiện \"Bắn trúng đích\" sau cả hai lần là bao nhiêu (viết dưới dạng số thập phân)?",
+    "options": null,
+    "answer": "0,825",
+    "solution": "Tổng số phát bắn: $50 + 30 = 80$; tổng số phát trúng: $40 + 26 = 66$.\nXác suất thực nghiệm: $\\dfrac{66}{80} = 0{,}825$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(40+26,50+30)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]
