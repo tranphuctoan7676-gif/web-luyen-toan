@@ -215,7 +215,7 @@
     "grade": 7,
     "type": "mcq",
     "level": "van_dung",
-    "content": "Theo chỉ số WHtR: lớn hơn $0{,}42$ và nhỏ hơn hoặc bằng $0{,}52$ là \"Tốt\"; lớn hơn $0{,}52$ và nhỏ hơn hoặc bằng $0{,}57$ là \"Hơi béo\". Ông Chung cao $160$ cm, vòng bụng $70$ cm. Ông Chung thuộc nhóm nào?",
+    "content": "Theo chỉ số WHtR: nhỏ hơn hoặc bằng $0{,}42$ là “Gầy”; lớn hơn $0{,}42$ và nhỏ hơn hoặc bằng $0{,}52$ là “Tốt”; lớn hơn $0{,}52$ và nhỏ hơn hoặc bằng $0{,}57$ là “Hơi béo”; lớn hơn $0{,}57$ và nhỏ hơn hoặc bằng $0{,}63$ là “Thừa cân”. Ông Chung cao $160$ cm, vòng bụng $70$ cm. Ông Chung thuộc nhóm nào?",
     "options": [
       "Gầy",
       "Tốt",
@@ -861,7 +861,7 @@
     "grade": 7,
     "type": "short",
     "level": "van_dung",
-    "content": "Một bể nước dạng hình lập phương có cạnh $1\\,111{,}34$ km chứa toàn bộ lượng nước trên Trái Đất. Thể tích của bể bằng $a^3$ km³ với $a = 1\\,111{,}34$. Nếu cạnh bể giảm đi một nửa thì thể tích bể giảm đi bao nhiêu lần?",
+    "content": "Thể tích của hình lập phương cạnh $a$ là $a^3$. Nếu cạnh của một hình lập phương giảm đi một nửa thì thể tích của nó giảm đi bao nhiêu lần?",
     "options": null,
     "answer": "8",
     "solution": "Cạnh mới bằng $\\dfrac{a}{2}$, thể tích mới bằng $\\left(\\dfrac{a}{2}\\right)^3 = \\dfrac{a^3}{8}$.\nVậy thể tích giảm đi $8$ lần.",
@@ -1136,10 +1136,10 @@
     "grade": 7,
     "type": "short",
     "level": "van_dung_cao",
-    "content": "Tìm $x$, biết $\\dfrac{5}{9} : \\left(\\dfrac{1}{11} - \\dfrac{5}{22}\\right) + \\dfrac{7}{4} \\cdot \\left(\\dfrac{1}{14} - \\dfrac{2}{7}\\right) = x$. Kết quả là $\\dfrac{a}{216}$, tìm $a$.",
+    "content": "Tính giá trị của biểu thức $\\dfrac{5}{9} : \\left(\\dfrac{1}{11} - \\dfrac{5}{22}\\right) + \\dfrac{7}{4} \\cdot \\left(\\dfrac{1}{14} - \\dfrac{2}{7}\\right)$. Kết quả là $\\dfrac{a}{216}$, tìm $a$.",
     "options": null,
     "answer": "-961",
-    "solution": "$\\dfrac{1}{11} - \\dfrac{5}{22} = -\\dfrac{3}{22}$; $\\dfrac{5}{9} : \\left(-\\dfrac{3}{22}\\right) = -\\dfrac{110}{27}$.\n$\\dfrac{1}{14} - \\dfrac{2}{7} = -\\dfrac{3}{14}$; $\\dfrac{7}{4} \\cdot \\left(-\\dfrac{3}{14}\\right) = -\\dfrac{3}{8}$.\n$x = -\\dfrac{110}{27} - \\dfrac{3}{8} = -\\dfrac{880}{216} - \\dfrac{81}{216} = -\\dfrac{961}{216}$. Vậy $a = -961$.",
+    "solution": "$\\dfrac{1}{11} - \\dfrac{5}{22} = -\\dfrac{3}{22}$; $\\dfrac{5}{9} : \\left(-\\dfrac{3}{22}\\right) = -\\dfrac{110}{27}$.\n$\\dfrac{1}{14} - \\dfrac{2}{7} = -\\dfrac{3}{14}$; $\\dfrac{7}{4} \\cdot \\left(-\\dfrac{3}{14}\\right) = -\\dfrac{3}{8}$.\nGiá trị biểu thức: $-\\dfrac{110}{27} - \\dfrac{3}{8} = -\\dfrac{880}{216} - \\dfrac{81}{216} = -\\dfrac{961}{216}$. Vậy $a = -961$.",
     "source": "ai",
     "verify": {
       "expr": "216*(Rational(5,9)/(Rational(1,11)-Rational(5,22))+Rational(7,4)*(Rational(1,14)-Rational(2,7)))"
