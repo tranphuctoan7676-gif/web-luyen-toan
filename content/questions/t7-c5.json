@@ -1,0 +1,811 @@
+[
+  {
+    "id": "T7-B17-0001",
+    "lesson_id": "t7-b17",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Dữ liệu nào sau đây là số liệu (dữ liệu là số)?",
+    "options": [
+      "Tên các môn học yêu thích của các bạn trong tổ",
+      "Màu áo của các bạn trong tổ",
+      "Chiều cao (đơn vị: cm) của các bạn trong tổ",
+      "Nơi sinh của các bạn trong tổ"
+    ],
+    "answer": 2,
+    "solution": "Chiều cao được ghi bằng số, có đơn vị là cm nên là số liệu. Ba dữ liệu còn lại không phải là số.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B17-0002",
+    "lesson_id": "t7-b17",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Dữ liệu là số còn được gọi là:",
+    "options": [
+      "Dữ liệu định lượng",
+      "Dữ liệu định tính",
+      "Dữ liệu ngẫu nhiên",
+      "Dữ liệu đại diện"
+    ],
+    "answer": 0,
+    "solution": "Dữ liệu là số (số liệu) còn gọi là dữ liệu định lượng. Dữ liệu không là số còn gọi là dữ liệu định tính.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B17-0003",
+    "lesson_id": "t7-b17",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Dữ liệu nào sau đây không là số nhưng có thể sắp thứ tự?",
+    "options": [
+      "Tên các tỉnh: Ninh Bình, Hưng Yên, Bắc Ninh",
+      "Đánh giá chất lượng dịch vụ: Rất tốt, Tốt, Trung bình, Kém",
+      "Cân nặng (kg) của năm bạn: $43; 41; 48; 45; 52$",
+      "Loại nhạc cụ yêu thích: đàn piano, sáo, trống"
+    ],
+    "answer": 1,
+    "solution": "Các mức Rất tốt, Tốt, Trung bình, Kém không phải là số nhưng có thể sắp xếp từ mức cao nhất đến mức thấp nhất.\nTên tỉnh và loại nhạc cụ không thể sắp thứ tự; cân nặng là số liệu.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B17-0004",
+    "lesson_id": "t7-b17",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho các dữ liệu sau: (1) Số anh chị em ruột của mỗi bạn trong lớp; (2) Quốc tịch của các cầu thủ trong một đội bóng; (3) Nhiệt độ (độ C) lúc 12 giờ trưa của các ngày trong tuần; (4) Món ăn yêu thích của các bạn trong lớp. Có bao nhiêu dữ liệu là số liệu?",
+    "options": null,
+    "answer": "2",
+    "solution": "Dữ liệu (1) và (3) là số nên là số liệu.\nDữ liệu (2) và (4) không là số. Vậy có $2$ dữ liệu là số liệu.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B17-0005",
+    "lesson_id": "t7-b17",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Bạn An ghi lại số hiệu các tuyến xe buýt mà bạn đã đi: 01; 02; 12; 15. Nhận xét nào sau đây đúng?",
+    "options": [
+      "Đây là số liệu vì được viết bằng chữ số",
+      "Đây là số liệu vì có thể cộng các số hiệu lại để được tổng số tuyến",
+      "Đây là số liệu vì có thể tính được số hiệu trung bình",
+      "Đây không phải là số liệu vì các chữ số chỉ dùng để đặt tên cho tuyến xe"
+    ],
+    "answer": 3,
+    "solution": "Các số hiệu 01; 02; 12; 15 chỉ là tên gọi (kí hiệu) của các tuyến xe, không biểu thị số lượng hay số đo. Vì vậy đây không phải là dãy số liệu.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B17-0006",
+    "lesson_id": "t7-b17",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Một trường muốn tìm hiểu mức độ thường xuyên lên thư viện của toàn bộ học sinh trong trường. Cách khảo sát nào sau đây đảm bảo tính đại diện nhất?",
+    "options": [
+      "Chọn ngẫu nhiên ở mỗi lớp 10 bạn để phát phiếu",
+      "Phát phiếu cho các bạn đang ngồi ở thư viện",
+      "Phát phiếu cho các bạn trong câu lạc bộ Đọc sách",
+      "Phát phiếu cho tất cả các bạn nữ của lớp 7A"
+    ],
+    "answer": 0,
+    "solution": "Đối tượng quan tâm là toàn bộ học sinh trong trường nên phải lấy ý kiến của các học sinh được chọn một cách ngẫu nhiên từ các lớp.\nBa cách còn lại chỉ khảo sát một nhóm riêng nên không đại diện cho học sinh toàn trường.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B17-0007",
+    "lesson_id": "t7-b17",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Để tìm hiểu về việc chơi thể thao của học sinh trong trường, Minh chọn ngẫu nhiên một số bạn ở mỗi lớp và hỏi: (1) Mỗi tuần bạn chơi thể thao mấy giờ? (2) Môn thể thao bạn thích nhất là gì? (3) Bạn có thích giờ Thể dục không: Rất thích, Thích, Không thích? Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Dữ liệu thu được từ câu hỏi (1) là số liệu",
+      "Dữ liệu thu được từ câu hỏi (2) không là số và có thể sắp thứ tự",
+      "Dữ liệu thu được từ câu hỏi (3) không là số và có thể sắp thứ tự",
+      "Cách chọn người được hỏi của Minh đảm bảo tính đại diện hơn so với chỉ hỏi các bạn trong đội bóng đá"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: số giờ là số liệu.\nb) Sai: tên các môn thể thao không là số và không thể sắp thứ tự.\nc) Đúng: có thể sắp thứ tự Rất thích, Thích, Không thích.\nd) Đúng: các bạn được chọn ngẫu nhiên từ mọi lớp, còn đội bóng đá chỉ gồm những bạn thích và chơi thể thao.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B17-0008",
+    "lesson_id": "t7-b17",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Để kiểm tra nhận định “Đa phần học sinh trong trường thuận tay phải”, câu hỏi phỏng vấn nào sau đây phù hợp nhất?",
+    "options": [
+      "Bạn cao bao nhiêu xentimét?",
+      "Bạn thích học môn nào nhất?",
+      "Bạn có thích viết chữ không?",
+      "Bạn thuận tay phải hay tay trái?"
+    ],
+    "answer": 3,
+    "solution": "Cần thu thập dữ liệu về tay thuận của học sinh nên câu hỏi phù hợp là: “Bạn thuận tay phải hay tay trái?”.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B17-0009",
+    "lesson_id": "t7-b17",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Bình phỏng vấn 50 bạn nam trong trường (có cả nam và nữ) thấy có 30 bạn thích bóng đá, rồi kết luận: “Đa phần học sinh trong trường thích bóng đá”. Nhận xét nào sau đây đúng?",
+    "options": [
+      "Kết luận hợp lí vì $30 > 25$",
+      "Kết luận hợp lí vì đã phỏng vấn tới 50 bạn",
+      "Kết luận không hợp lí vì Bình chỉ phỏng vấn các bạn nam",
+      "Kết luận không hợp lí vì $30$ bạn chưa quá một nửa số bạn được phỏng vấn"
+    ],
+    "answer": 2,
+    "solution": "Đối tượng của kết luận là học sinh toàn trường nhưng dữ liệu chỉ lấy từ các bạn nam nên không đảm bảo tính đại diện. Vì vậy kết luận không hợp lí.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B17-0010",
+    "lesson_id": "t7-b17",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một khu dân cư có $3\\,000$ hộ gia đình được đánh số từ $1$ đến $3\\,000$. Nhóm nghiên cứu ghi lại số ti vi của các hộ có số thứ tự $1; 11; 21; \\ldots; 2\\,991$. Có bao nhiêu hộ được khảo sát?",
+    "options": null,
+    "answer": "300",
+    "solution": "Các số thứ tự cách đều nhau $10$ đơn vị.\nSố hộ được khảo sát: $(2\\,991 - 1) : 10 + 1 = 300$ (hộ).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(2991-1,10)+1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B17-0011",
+    "lesson_id": "t7-b17",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Một công ty thử một loại thuốc trị cảm cúm cho 100 người bệnh từ 20 đến 30 tuổi, có 90 người khỏi bệnh sau ba ngày. Kết luận nào sau đây hợp lí nhất?",
+    "options": [
+      "Tỉ lệ khỏi bệnh sau ba ngày của mọi người dùng thuốc này là 90%",
+      "Trong nhóm người bệnh từ 20 đến 30 tuổi được thử thuốc, tỉ lệ khỏi bệnh sau ba ngày là 90%",
+      "Tỉ lệ khỏi bệnh sau ba ngày của người già dùng thuốc này là 90%",
+      "Tỉ lệ khỏi bệnh sau ba ngày của trẻ em dùng thuốc này là 90%"
+    ],
+    "answer": 1,
+    "solution": "Khảo sát chỉ thực hiện với người từ 20 đến 30 tuổi nên không đại diện cho người dùng ở các độ tuổi khác.\nChỉ có thể nói về nhóm được thử thuốc: $\\dfrac{90}{100} = 90\\%$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B17-0012",
+    "lesson_id": "t7-b17",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung_cao",
+    "content": "Trường có 400 học sinh nam và 600 học sinh nữ. Ban tổ chức muốn chọn 50 bạn để khảo sát ý kiến về đồng phục sao cho tỉ lệ nam, nữ trong nhóm được chọn giống tỉ lệ nam, nữ của trường, các bạn được chọn ngẫu nhiên. Nên chọn:",
+    "options": [
+      "25 nam và 25 nữ",
+      "30 nam và 20 nữ",
+      "20 nam và 30 nữ",
+      "10 nam và 40 nữ"
+    ],
+    "answer": 2,
+    "solution": "Tỉ lệ học sinh nam của trường: $\\dfrac{400}{1\\,000} = 40\\%$. Số nam cần chọn: $50 \\cdot 40\\% = 20$.\nSố nữ cần chọn: $50 - 20 = 30$.",
+    "source": "ai",
+    "verify": {
+      "expr": "50*Rational(400,1000)",
+      "options": [
+        "25",
+        "30",
+        "20",
+        "10"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0001",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong biểu đồ hình quạt tròn, cả hình tròn biểu diễn:",
+    "options": [
+      "50% dữ liệu",
+      "Phần lớn nhất của dữ liệu",
+      "Số liệu của một năm",
+      "Toàn bộ dữ liệu, ứng với 100%"
+    ],
+    "answer": 3,
+    "solution": "Cả hình tròn biểu diễn toàn bộ dữ liệu, tức là ứng với 100%. Mỗi hình quạt biểu diễn tỉ lệ của một phần so với toàn bộ dữ liệu.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0002",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Trong biểu đồ hình quạt tròn, phần hình quạt ứng với $\\dfrac{1}{4}$ hình tròn biểu diễn tỉ lệ bao nhiêu phần trăm?",
+    "options": null,
+    "answer": "25",
+    "solution": "Cả hình tròn ứng với 100% nên $\\dfrac{1}{4}$ hình tròn ứng với $100\\% : 4 = 25\\%$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(100,4)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0003",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Biểu đồ hình quạt tròn thường được dùng để:",
+    "options": [
+      "So sánh các phần trong toàn bộ dữ liệu",
+      "Biểu diễn sự thay đổi của một đại lượng theo thời gian",
+      "Đo độ dài các đoạn thẳng",
+      "Tìm toạ độ của các điểm"
+    ],
+    "answer": 0,
+    "solution": "Biểu đồ hình quạt tròn dùng để so sánh các phần trong toàn bộ dữ liệu.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0004",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Biểu đồ hình quạt tròn về tỉ lệ các loại sách trong một thư viện gồm bốn phần: Sách giáo khoa 40%, Sách tham khảo 20%, Sách truyện 30%, còn lại là Sách khác. Sách khác chiếm bao nhiêu phần trăm?",
+    "options": null,
+    "answer": "10",
+    "solution": "$100\\% - 40\\% - 20\\% - 30\\% = 10\\%$.",
+    "source": "ai",
+    "verify": {
+      "expr": "100-40-20-30"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0005",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Biểu đồ hình quạt tròn về tỉ lệ các loại sách trong một thư viện gồm bốn phần: Sách giáo khoa 40%, Sách tham khảo 20%, Sách truyện 30%, còn lại là Sách khác. Hình tròn được chia sẵn thành $10$ hình quạt bằng nhau. Cần tô màu bao nhiêu hình quạt để biểu diễn Sách truyện?",
+    "options": null,
+    "answer": "3",
+    "solution": "Mỗi hình quạt ứng với $100\\% : 10 = 10\\%$.\nSách truyện chiếm 30% nên cần tô $30 : 10 = 3$ (hình quạt).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(30,10)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0006",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Khảo sát kĩ năng bơi của $500$ học sinh thu được: $260$ em bơi thành thạo, $165$ em biết bơi nhưng chưa thành thạo, $75$ em chưa biết bơi. Khi vẽ biểu đồ hình quạt tròn, phần biểu diễn số học sinh bơi thành thạo ứng với bao nhiêu phần trăm?",
+    "options": null,
+    "answer": "52",
+    "solution": "$\\dfrac{260}{500} = 52\\%$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(260,500)*100"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0007",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Biểu đồ hình quạt tròn cho biết trong thời gian rảnh rỗi, 25% học sinh khối 7 của một trường thích đọc sách. Dự đoán trong $180$ học sinh khối 7 của trường đó có khoảng bao nhiêu bạn thích đọc sách?",
+    "options": null,
+    "answer": "45",
+    "solution": "$180 \\cdot 25\\% = 180 \\cdot \\dfrac{25}{100} = 45$ (bạn).",
+    "source": "ai",
+    "verify": {
+      "expr": "180*Rational(25,100)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0008",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Biểu đồ hình quạt tròn về tỉ lệ thí sinh được trao huy chương trong một cuộc thi: Huy chương vàng 10%, Huy chương bạc 20%, Huy chương đồng 20%, Không có huy chương 50%. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Hai hình quạt biểu diễn huy chương bạc và huy chương đồng bằng nhau",
+      "Phần biểu diễn thí sinh không có huy chương là một nửa hình tròn",
+      "Số thí sinh được huy chương vàng bằng một nửa số thí sinh được huy chương bạc",
+      "Tỉ lệ thí sinh được trao huy chương là 40%"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: cùng biểu diễn tỉ lệ 20%.\nb) Đúng: 50% ứng với một nửa hình tròn.\nc) Đúng: $10\\% = 20\\% : 2$.\nd) Sai: $10\\% + 20\\% + 20\\% = 50\\%$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(20, 20)",
+        "Eq(Rational(50,100), Rational(1,2))",
+        "Eq(10, Rational(20,2))",
+        "Eq(10+20+20, 40)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0009",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Một lớp có $40$ học sinh được khảo sát về vật nuôi yêu thích (mỗi bạn chọn một loại): Chó $10$ bạn, Mèo $20$ bạn, Chim $6$ bạn, Cá $4$ bạn. Trong biểu đồ hình quạt tròn, hình quạt ứng với $\\dfrac{1}{4}$ hình tròn biểu diễn loại vật nuôi nào?",
+    "options": [
+      "Mèo",
+      "Chó",
+      "Chim",
+      "Cá"
+    ],
+    "answer": 1,
+    "solution": "$\\dfrac{1}{4}$ hình tròn ứng với $\\dfrac{1}{4}$ số học sinh, tức là $40 : 4 = 10$ (bạn). Đó là số bạn thích chó.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(40,4)",
+      "options": [
+        "20",
+        "10",
+        "6",
+        "4"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0010",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Biểu đồ hình quạt tròn cho biết tỉ lệ nhóm máu của một đội hiến máu gồm $300$ tình nguyện viên: Nhóm A 20%, Nhóm B 30%, Nhóm AB 10%, Nhóm O 40%. Có bao nhiêu người mang nhóm máu A hoặc O?",
+    "options": null,
+    "answer": "180",
+    "solution": "Tỉ lệ người mang nhóm máu A hoặc O: $20\\% + 40\\% = 60\\%$.\nSố người: $300 \\cdot 60\\% = 180$ (người).",
+    "source": "ai",
+    "verify": {
+      "expr": "300*Rational(20+40,100)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0011",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Trong một biểu đồ hình quạt tròn về phương tiện đến trường của học sinh, phần Xe đạp chiếm 45% và ứng với $270$ học sinh. Tổng số học sinh được khảo sát là bao nhiêu?",
+    "options": null,
+    "answer": "600",
+    "solution": "Tổng số học sinh: $270 : 45\\% = 270 : \\dfrac{45}{100} = 600$ (học sinh).",
+    "source": "ai",
+    "verify": {
+      "expr": "270/Rational(45,100)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0012",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Kết quả dự đoán đội vô địch của các bạn khối 7: Lớp 7A 15%, Lớp 7B 30%, Lớp 7C 20%, Lớp 7D 35%. Biết có $42$ bạn dự đoán lớp 7D vô địch. Có bao nhiêu bạn dự đoán lớp 7A vô địch?",
+    "options": null,
+    "answer": "18",
+    "solution": "Số bạn tham gia dự đoán: $42 : 35\\% = 120$ (bạn).\nSố bạn dự đoán lớp 7A: $120 \\cdot 15\\% = 18$ (bạn).",
+    "source": "ai",
+    "verify": {
+      "expr": "42/Rational(35,100)*Rational(15,100)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B18-0013",
+    "lesson_id": "t7-b18",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Biểu đồ hình quạt tròn về các loại kem bán được trong một ngày gồm bốn phần: Đậu xanh, Ốc quế, Sô cô la, Sữa dừa. Biết phần Ốc quế ứng với $\\dfrac{1}{4}$ hình tròn, phần Sữa dừa bằng phần Ốc quế, phần Sô cô la gấp đôi phần Đậu xanh, và cửa hàng bán được $50$ chiếc kem Đậu xanh. Cửa hàng đã bán được tất cả bao nhiêu chiếc kem?",
+    "options": null,
+    "answer": "300",
+    "solution": "Phần Ốc quế và Sữa dừa chiếm $\\dfrac{1}{4} + \\dfrac{1}{4} = \\dfrac{1}{2}$ hình tròn, nên Đậu xanh và Sô cô la chiếm $\\dfrac{1}{2}$ hình tròn.\nSô cô la gấp đôi Đậu xanh: số kem Sô cô la là $100$ chiếc, cả hai loại có $150$ chiếc.\nTổng số kem: $150 : \\dfrac{1}{2} = 300$ (chiếc).",
+    "source": "ai",
+    "verify": {
+      "expr": "(50+100)/(1-Rational(1,4)-Rational(1,4))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B19-0001",
+    "lesson_id": "t7-b19",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Biểu đồ đoạn thẳng thường được dùng để biểu diễn:",
+    "options": [
+      "Tỉ lệ của các phần trong toàn bộ dữ liệu",
+      "Sự thay đổi của một đại lượng theo thời gian",
+      "Tên của các đối tượng",
+      "Hình dạng của một vật thể"
+    ],
+    "answer": 1,
+    "solution": "Biểu đồ đoạn thẳng thường được dùng để biểu diễn sự thay đổi của một đại lượng theo thời gian.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B19-0002",
+    "lesson_id": "t7-b19",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong biểu đồ đoạn thẳng, trục ngang thường biểu diễn:",
+    "options": [
+      "Thời gian",
+      "Đại lượng ta đang quan tâm",
+      "Tiêu đề của biểu đồ",
+      "Tỉ lệ phần trăm"
+    ],
+    "answer": 0,
+    "solution": "Trục ngang biểu diễn thời gian; trục đứng biểu diễn đại lượng ta đang quan tâm.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B19-0003",
+    "lesson_id": "t7-b19",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Bước nào sau đây là bước nối các điểm trong cách vẽ biểu đồ đoạn thẳng?",
+    "options": [
+      "Nối mỗi điểm với gốc của hai trục",
+      "Nối điểm đầu tiên với tất cả các điểm còn lại",
+      "Nối các điểm liên tiếp với nhau bằng các đoạn thẳng",
+      "Nối điểm cao nhất với điểm thấp nhất"
+    ],
+    "answer": 2,
+    "solution": "Sau khi biểu diễn các điểm, ta nối các điểm liên tiếp với nhau bằng các đoạn thẳng.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B19-0004",
+    "lesson_id": "t7-b19",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Biểu đồ đoạn thẳng biểu diễn chiều cao của một cây đậu: ngày 1 cao $0{,}5$ cm; ngày 2 cao $0{,}8$ cm; ngày 3 cao $1{,}2$ cm; ngày 4 cao $1{,}9$ cm; ngày 5 cao $2{,}4$ cm. Từ ngày 1 đến ngày 5, chiều cao của cây đậu tăng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "1,9",
+    "solution": "$2{,}4 - 0{,}5 = 1{,}9$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('2.4')-Rational('0.5')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B19-0005",
+    "lesson_id": "t7-b19",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Biểu đồ đoạn thẳng biểu diễn chiều cao của một cây đậu: ngày 1 cao $0{,}5$ cm; ngày 2 cao $0{,}8$ cm; ngày 3 cao $1{,}2$ cm; ngày 4 cao $1{,}9$ cm; ngày 5 cao $2{,}4$ cm. Trong các ngày từ ngày 2 đến ngày 5, ngày nào chiều cao của cây đậu tăng nhiều nhất so với ngày liền trước?",
+    "options": [
+      "Ngày 2",
+      "Ngày 3",
+      "Ngày 5",
+      "Ngày 4"
+    ],
+    "answer": 3,
+    "solution": "Mức tăng: ngày 2 là $0{,}3$ cm; ngày 3 là $0{,}4$ cm; ngày 4 là $0{,}7$ cm; ngày 5 là $0{,}5$ cm.\nVậy ngày 4 cây đậu tăng nhiều nhất.",
+    "source": "ai",
+    "verify": {
+      "expr": "Max(Rational('0.8')-Rational('0.5'), Rational('1.2')-Rational('0.8'), Rational('1.9')-Rational('1.2'), Rational('2.4')-Rational('1.9'))",
+      "options": [
+        "Rational('0.8')-Rational('0.5')",
+        "Rational('1.2')-Rational('0.8')",
+        "Rational('2.4')-Rational('1.9')",
+        "Rational('1.9')-Rational('1.2')"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B19-0006",
+    "lesson_id": "t7-b19",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Biểu đồ đoạn thẳng biểu diễn nhiệt độ tại một địa điểm trong một ngày: lúc 8 giờ là $23^\\circ$C; 10 giờ là $25^\\circ$C; 12 giờ là $34^\\circ$C; 14 giờ là $32^\\circ$C; 16 giờ là $26^\\circ$C; 18 giờ là $22^\\circ$C; 20 giờ là $18^\\circ$C. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Trong các thời điểm trên, nhiệt độ cao nhất là lúc 12 giờ",
+      "Từ 12 giờ đến 20 giờ, nhiệt độ ghi được giảm dần",
+      "Nhiệt độ lúc 10 giờ thấp hơn nhiệt độ lúc 16 giờ",
+      "Chênh lệch giữa nhiệt độ cao nhất và thấp nhất ghi được là $14^\\circ$C"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $34^\\circ$C là giá trị lớn nhất.\nb) Đúng: $34 > 32 > 26 > 22 > 18$.\nc) Đúng: $25 < 26$.\nd) Sai: $34 - 18 = 16$ nên chênh lệch là $16^\\circ$C.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Max(23,25,34,32,26,22,18), 34)",
+        "And(34 > 32, 32 > 26, 26 > 22, 22 > 18)",
+        "25 < 26",
+        "Eq(34-18, 14)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B19-0007",
+    "lesson_id": "t7-b19",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Biểu đồ đoạn thẳng biểu diễn thành tích chạy cự li $1\\,500$ m của một vận động viên từ tuần 1 đến tuần 7 lần lượt là (đơn vị: phút): $8; 8; 8; 7; 6{,}5; 6{,}5; 6$. Nhận xét nào sau đây đúng?",
+    "options": [
+      "Thời gian chạy có xu hướng tăng, thành tích kém đi",
+      "Thời gian chạy không thay đổi trong 7 tuần",
+      "Tuần 4 có thời gian chạy ngắn nhất",
+      "Thời gian chạy có xu hướng giảm, thành tích tốt lên"
+    ],
+    "answer": 3,
+    "solution": "Thời gian chạy giảm từ $8$ phút xuống còn $6$ phút nên vận động viên chạy nhanh hơn, thành tích tốt lên.\nThời gian chạy ngắn nhất là ở tuần 7 ($6$ phút).",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B19-0008",
+    "lesson_id": "t7-b19",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Biểu đồ đoạn thẳng biểu diễn nhiệt độ tại một địa điểm trong một ngày: lúc 8 giờ là $23^\\circ$C; 10 giờ là $25^\\circ$C; 12 giờ là $34^\\circ$C; 14 giờ là $32^\\circ$C; 16 giờ là $26^\\circ$C; 18 giờ là $22^\\circ$C; 20 giờ là $18^\\circ$C. Trong các thời điểm ghi nhiệt độ, có bao nhiêu thời điểm nhiệt độ cao hơn $25^\\circ$C?",
+    "options": null,
+    "answer": "3",
+    "solution": "Các thời điểm có nhiệt độ cao hơn $25^\\circ$C: 12 giờ ($34^\\circ$C), 14 giờ ($32^\\circ$C), 16 giờ ($26^\\circ$C). Vậy có $3$ thời điểm.",
+    "source": "ai",
+    "verify": {
+      "expr": "Piecewise((1, 23 > 25), (0, True))+Piecewise((1, 25 > 25), (0, True))+Piecewise((1, 34 > 25), (0, True))+Piecewise((1, 32 > 25), (0, True))+Piecewise((1, 26 > 25), (0, True))+Piecewise((1, 22 > 25), (0, True))+Piecewise((1, 18 > 25), (0, True))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B19-0009",
+    "lesson_id": "t7-b19",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Biểu đồ đoạn thẳng biểu diễn số trận thắng của một đội bóng qua các năm: 2015 là $20$ trận; 2016 là $24$ trận; 2017 là $30$ trận; 2018 là $27$ trận; 2019 là $36$ trận. Trung bình mỗi năm trong 5 năm đó đội bóng thắng bao nhiêu trận (viết kết quả dưới dạng số thập phân)?",
+    "options": null,
+    "answer": "27,4",
+    "solution": "$(20 + 24 + 30 + 27 + 36) : 5 = 137 : 5 = 27{,}4$ (trận).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(20+24+30+27+36,5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B19-0010",
+    "lesson_id": "t7-b19",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Biểu đồ đoạn thẳng biểu diễn số trận thắng của một đội bóng qua các năm: 2015 là $20$ trận; 2016 là $24$ trận; 2017 là $30$ trận; 2018 là $27$ trận; 2019 là $36$ trận. Số trận thắng năm 2019 tăng bao nhiêu phần trăm so với năm 2016?",
+    "options": null,
+    "answer": "50",
+    "solution": "Số trận thắng tăng thêm: $36 - 24 = 12$ (trận).\nTỉ lệ tăng: $\\dfrac{12}{24} = 50\\%$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(36-24,24)*100"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B19-0011",
+    "lesson_id": "t7-b19",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Một cửa hàng dùng biểu đồ đoạn thẳng để theo dõi số máy tính bán được từ tháng 1 đến tháng 6. Máy tính để bàn: $80; 45; 25; 20; 10; 5$. Máy tính xách tay: $30; 25; 35; 50; 45; 55$. Nhận xét nào sau đây sai?",
+    "options": [
+      "Số máy tính để bàn bán được giảm dần qua các tháng",
+      "Số máy tính xách tay bán được tháng nào cũng nhiều hơn tháng liền trước",
+      "Trong hai tháng đầu, máy tính để bàn bán được nhiều hơn máy tính xách tay",
+      "Từ tháng 3, máy tính xách tay bán được nhiều hơn máy tính để bàn"
+    ],
+    "answer": 1,
+    "solution": "Máy tính xách tay có tháng bán ít hơn tháng liền trước: tháng 2 ($25 < 30$) và tháng 5 ($45 < 50$). Vậy nhận xét “tháng nào cũng nhiều hơn tháng liền trước” là sai.\nCác nhận xét còn lại đúng.",
+    "source": "ai",
+    "verify": {
+      "expr": "False",
+      "options": [
+        "And(80 > 45, 45 > 25, 25 > 20, 20 > 10, 10 > 5)",
+        "And(25 > 30, 35 > 25, 50 > 35, 45 > 50, 55 > 45)",
+        "And(80 > 30, 45 > 25)",
+        "And(35 > 25, 50 > 20, 45 > 10, 55 > 5)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B19-0012",
+    "lesson_id": "t7-b19",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Biểu đồ đoạn thẳng biểu diễn tỉ lệ học sinh biết bơi của hai tỉnh A và B. Tỉnh A: năm 2016 là 37%, năm 2020 là 90%. Tỉnh B: năm 2016 là 25%, năm 2020 là 45%. Từ năm 2016 đến năm 2020, khoảng cách giữa tỉ lệ học sinh biết bơi của hai tỉnh tăng thêm bao nhiêu điểm phần trăm (lấy hiệu của hai số phần trăm)?",
+    "options": null,
+    "answer": "33",
+    "solution": "Năm 2016, tỉ lệ của tỉnh A cao hơn tỉnh B: $37 - 25 = 12$ (điểm phần trăm).\nNăm 2020: $90 - 45 = 45$ (điểm phần trăm).\nKhoảng cách tăng thêm: $45 - 12 = 33$ (điểm phần trăm).",
+    "source": "ai",
+    "verify": {
+      "expr": "(90-45)-(37-25)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]
