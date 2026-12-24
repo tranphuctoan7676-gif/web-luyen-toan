@@ -1,0 +1,1070 @@
+[
+  {
+    "id": "T7-B08-0001",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hai góc kề bù là hai góc:",
+    "options": [
+      "Có tổng số đo bằng $90^\\circ$",
+      "Có chung đỉnh và có số đo bằng nhau",
+      "Có một cạnh chung, hai cạnh còn lại là hai tia đối nhau",
+      "Có mỗi cạnh của góc này là tia đối của một cạnh của góc kia"
+    ],
+    "answer": 2,
+    "solution": "Theo định nghĩa: hai góc có một cạnh chung, hai cạnh còn lại là hai tia đối nhau được gọi là hai góc kề bù.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0002",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hai đường thẳng $xx'$ và $yy'$ cắt nhau tại $O$ ($Ox$ và $Ox'$ là hai tia đối nhau, $Oy$ và $Oy'$ là hai tia đối nhau). Góc đối đỉnh với góc $xOy$ là:",
+    "options": [
+      "Góc $x'Oy'$",
+      "Góc $xOy'$",
+      "Góc $x'Oy$",
+      "Góc $xOx'$"
+    ],
+    "answer": 0,
+    "solution": "Hai góc đối đỉnh là hai góc mà mỗi cạnh của góc này là tia đối của một cạnh của góc kia.\n$Ox'$ là tia đối của $Ox$, $Oy'$ là tia đối của $Oy$ nên góc đối đỉnh với góc $xOy$ là góc $x'Oy'$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0003",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Hai góc $mOt$ và $tOn$ kề bù, biết $\\widehat{tOn} = 55^\\circ$. Số đo góc $mOt$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "125",
+    "solution": "Hai góc kề bù có tổng số đo bằng $180^\\circ$ nên $\\widehat{mOt} = 180^\\circ - 55^\\circ = 125^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-55"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0004",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Cho góc $xOy$ có số đo bằng $84^\\circ$, tia $Oz$ là tia phân giác của góc $xOy$. Số đo góc $xOz$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "42",
+    "solution": "Vì $Oz$ là tia phân giác của góc $xOy$ nên $\\widehat{xOz} = \\dfrac{1}{2}\\widehat{xOy} = \\dfrac{1}{2} \\cdot 84^\\circ = 42^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(84,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0005",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho $Am$ là tia phân giác của góc $xAy$ và $\\widehat{xAm} = 58^\\circ$. Số đo góc $xAy$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "116",
+    "solution": "Vì $Am$ là tia phân giác của góc $xAy$ nên $\\widehat{xAy} = 2 \\cdot \\widehat{xAm} = 2 \\cdot 58^\\circ = 116^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*58"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0006",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Hai đường thẳng $xx'$ và $yy'$ cắt nhau tại $O$ ($Ox$ và $Ox'$ là hai tia đối nhau, $Oy$ và $Oy'$ là hai tia đối nhau). Biết $\\widehat{xOy} = 40^\\circ$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$\\widehat{x'Oy'} = 40^\\circ$",
+      "$\\widehat{x'Oy} = 140^\\circ$",
+      "Hai góc $xOy$ và $xOy'$ là hai góc đối đỉnh",
+      "$\\widehat{xOy'} = 50^\\circ$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "solution": "a) Đúng: $\\widehat{x'Oy'} = \\widehat{xOy} = 40^\\circ$ (hai góc đối đỉnh).\nb) Đúng: hai góc $x'Oy$ và $xOy$ kề bù nên $\\widehat{x'Oy} = 180^\\circ - 40^\\circ = 140^\\circ$.\nc) Sai: hai góc này có cạnh chung $Ox$, hai cạnh $Oy$ và $Oy'$ là hai tia đối nhau nên chúng là hai góc kề bù.\nd) Sai: $\\widehat{xOy'} = 180^\\circ - 40^\\circ = 140^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(40, 40)",
+        "Eq(180-40, 140)",
+        null,
+        "Eq(180-40, 50)"
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0007",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Khẳng định nào sau đây sai?",
+    "options": [
+      "Hai góc đối đỉnh thì bằng nhau",
+      "Hai góc bằng nhau và có chung đỉnh thì đối đỉnh",
+      "Hai góc kề bù có tổng số đo bằng $180^\\circ$",
+      "Hai đường thẳng cắt nhau và trong các góc tạo thành có một góc vuông thì vuông góc với nhau"
+    ],
+    "answer": 1,
+    "solution": "Hai góc bằng nhau và có chung đỉnh chưa chắc đối đỉnh. Chẳng hạn, tia phân giác $Oz$ của góc $xOy$ tạo ra hai góc $xOz$ và $zOy$ bằng nhau, có chung đỉnh $O$ nhưng không đối đỉnh.\nBa khẳng định còn lại đúng theo tính chất và định nghĩa đã học.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0008",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho góc $xOy$ khác góc bẹt. Tia $Oz$ là tia phân giác của góc $xOy$ khi:",
+    "options": [
+      "Tia $Oz$ nằm giữa hai tia $Ox$ và $Oy$",
+      "$\\widehat{xOz} = \\widehat{zOy}$",
+      "$\\widehat{xOz} + \\widehat{zOy} = \\widehat{xOy}$",
+      "Tia $Oz$ nằm giữa hai tia $Ox$, $Oy$ và $\\widehat{xOz} = \\widehat{zOy}$"
+    ],
+    "answer": 3,
+    "solution": "Tia phân giác của một góc là tia nằm giữa hai cạnh của góc và tạo với hai cạnh ấy hai góc bằng nhau. Phải có đủ cả hai điều kiện.\nNếu chỉ có $\\widehat{xOz} = \\widehat{zOy}$ thì $Oz$ có thể là tia đối của tia phân giác.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0009",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Hai đường thẳng cắt nhau tạo thành bốn góc (không kể góc bẹt), trong đó có một góc bằng $90^\\circ$. Có bao nhiêu góc bằng $90^\\circ$ trong bốn góc đó?",
+    "options": null,
+    "answer": "4",
+    "solution": "Góc đối đỉnh với góc $90^\\circ$ cũng bằng $90^\\circ$.\nHai góc còn lại đều kề bù với góc $90^\\circ$ nên bằng $180^\\circ - 90^\\circ = 90^\\circ$.\nVậy cả $4$ góc đều bằng $90^\\circ$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0010",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho $\\widehat{xOy} = 60^\\circ$. Vẽ tia $Om$ là tia đối của tia $Ox$, vẽ tia $Ot$ là tia phân giác của góc $xOy$. Số đo góc $tOm$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "150",
+    "solution": "Vì $Ot$ là tia phân giác của góc $xOy$ nên $\\widehat{xOt} = \\dfrac{1}{2} \\cdot 60^\\circ = 30^\\circ$.\nHai góc $xOt$ và $tOm$ kề bù nên $\\widehat{tOm} = 180^\\circ - 30^\\circ = 150^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-Rational(60,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0011",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Hai góc $xOz$ và $zOy$ kề bù, biết $\\widehat{xOz} = 4 \\cdot \\widehat{zOy}$. Số đo góc $zOy$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "36",
+    "solution": "$\\widehat{xOz} + \\widehat{zOy} = 180^\\circ$ nên $4 \\cdot \\widehat{zOy} + \\widehat{zOy} = 5 \\cdot \\widehat{zOy} = 180^\\circ$.\nSuy ra $\\widehat{zOy} = 180^\\circ : 5 = 36^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve(4*x+x-180, x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0012",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Hai đường thẳng cắt nhau tại $O$ tạo thành bốn góc khác góc bẹt. Biết tổng số đo của hai góc đối đỉnh trong bốn góc đó bằng $130^\\circ$. Số đo của góc lớn nhất trong bốn góc bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "115",
+    "solution": "Hai góc đối đỉnh bằng nhau nên mỗi góc bằng $130^\\circ : 2 = 65^\\circ$.\nHai góc còn lại cùng kề bù với góc $65^\\circ$ nên bằng $180^\\circ - 65^\\circ = 115^\\circ$.\nGóc lớn nhất bằng $115^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Max(Rational(130,2), 180-Rational(130,2))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0013",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho hai góc kề bù $xOy$ và $yOz$, biết $\\widehat{xOy} = 70^\\circ$. Gọi $Ou$ là tia phân giác của góc $xOy$, $Ov$ là tia phân giác của góc $yOz$. Số đo góc $uOv$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "90",
+    "solution": "$\\widehat{yOz} = 180^\\circ - 70^\\circ = 110^\\circ$.\n$\\widehat{uOy} = \\dfrac{1}{2} \\cdot 70^\\circ = 35^\\circ$; $\\widehat{yOv} = \\dfrac{1}{2} \\cdot 110^\\circ = 55^\\circ$.\nTia $Oy$ nằm giữa hai tia $Ou$ và $Ov$ nên $\\widehat{uOv} = 35^\\circ + 55^\\circ = 90^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(70,2)+Rational(180-70,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B08-0014",
+    "lesson_id": "t7-b08",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Ba tia $Ox$, $Oy$, $Oz$ chung gốc $O$ chia mặt phẳng thành ba góc $xOy$, $yOz$, $zOx$ không có điểm trong chung, đều nhỏ hơn $180^\\circ$. Biết $\\widehat{xOy} = 125^\\circ$ và $\\widehat{yOz} = 105^\\circ$. Số đo góc $zOx$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "130",
+    "solution": "Kẻ tia $Ot$ là tia đối của tia $Oy$. Khi đó tia $Ot$ nằm giữa hai tia $Oz$ và $Ox$.\n$\\widehat{xOt} = 180^\\circ - 125^\\circ = 55^\\circ$ (kề bù với góc $xOy$).\n$\\widehat{zOt} = 180^\\circ - 105^\\circ = 75^\\circ$ (kề bù với góc $yOz$).\n$\\widehat{zOx} = \\widehat{zOt} + \\widehat{xOt} = 75^\\circ + 55^\\circ = 130^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "360-125-105"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B09-0001",
+    "lesson_id": "t7-b09",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Đường thẳng $c$ cắt hai đường thẳng phân biệt $a$ và $b$ lần lượt tại $A$ và $B$. Trong các góc tạo thành có một cặp góc so le trong bằng nhau. Khi đó:",
+    "options": [
+      "$a$ song song với $b$",
+      "$a$ vuông góc với $b$",
+      "$a$ cắt $b$",
+      "$c$ vuông góc với $a$"
+    ],
+    "answer": 0,
+    "solution": "Theo dấu hiệu nhận biết hai đường thẳng song song: nếu trong các góc tạo thành có một cặp góc so le trong bằng nhau thì $a$ và $b$ song song với nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B09-0002",
+    "lesson_id": "t7-b09",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Đường thẳng $c$ cắt hai đường thẳng $a$ và $b$ lần lượt tại $A$ và $B$. Trong các góc đỉnh $A$ và đỉnh $B$ (không kể góc bẹt) có bao nhiêu cặp góc đồng vị?",
+    "options": null,
+    "answer": "4",
+    "solution": "Mỗi góc đỉnh $A$ có đúng một góc đỉnh $B$ đồng vị với nó. Có $4$ góc đỉnh $A$ nên có $4$ cặp góc đồng vị.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B09-0003",
+    "lesson_id": "t7-b09",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Đường thẳng $c$ cắt hai đường thẳng $a$ và $b$ lần lượt tại $A$ và $B$. Trong các góc đỉnh $A$ và đỉnh $B$ (không kể góc bẹt) có bao nhiêu cặp góc so le trong?",
+    "options": null,
+    "answer": "2",
+    "solution": "Có hai góc đỉnh $A$ nằm giữa hai đường thẳng $a$ và $b$; mỗi góc đó có đúng một góc đỉnh $B$ so le trong với nó. Vậy có $2$ cặp góc so le trong.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B09-0004",
+    "lesson_id": "t7-b09",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thứ ba thì:",
+    "options": [
+      "Vuông góc với nhau",
+      "Cắt nhau",
+      "Trùng nhau",
+      "Song song với nhau"
+    ],
+    "answer": 3,
+    "solution": "Hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thứ ba tạo ra một cặp góc đồng vị bằng nhau (cùng bằng $90^\\circ$) nên chúng song song với nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B09-0005",
+    "lesson_id": "t7-b09",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$, điểm $M$ nằm giữa $A$ và $B$, điểm $N$ nằm giữa $A$ và $C$. Góc đồng vị với góc $ACB$ (đối với hai đường thẳng $MN$, $BC$ và đường thẳng $AC$ cắt chúng) là:",
+    "options": [
+      "Góc $MNC$",
+      "Góc $AMN$",
+      "Góc $ANM$",
+      "Góc $MNB$"
+    ],
+    "answer": 2,
+    "solution": "Đường thẳng $AC$ cắt $MN$ tại $N$ và cắt $BC$ tại $C$.\nGóc $ACB$ có một cạnh là tia $CA$ và nằm về phía điểm $B$ đối với đường thẳng $AC$. Góc đỉnh $N$ có vị trí tương ứng là góc tạo bởi tia $NA$ và tia $NM$, tức là góc $ANM$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B09-0006",
+    "lesson_id": "t7-b09",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho bốn điểm $M$, $N$, $P$, $Q$ sao cho $M$ và $P$ nằm khác phía nhau đối với đường thẳng $NQ$. Biết $\\widehat{MNQ} = 35^\\circ$ và $\\widehat{PQN} = 35^\\circ$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$MQ \\parallel NP$",
+      "$MN \\parallel PQ$",
+      "$MN \\perp PQ$",
+      "$MP \\parallel NQ$"
+    ],
+    "answer": 1,
+    "solution": "Đường thẳng $NQ$ cắt hai đường thẳng $MN$ và $PQ$. Hai góc $MNQ$ và $PQN$ ở vị trí so le trong (vì $M$ và $P$ nằm khác phía nhau đối với $NQ$) và cùng bằng $35^\\circ$.\nTheo dấu hiệu nhận biết, $MN \\parallel PQ$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B09-0007",
+    "lesson_id": "t7-b09",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Đường thẳng $c$ cắt hai đường thẳng phân biệt $a$ và $b$ lần lượt tại $A$ và $B$. Biết một cặp góc so le trong cùng bằng $40^\\circ$. Mỗi góc của cặp góc so le trong còn lại bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "140",
+    "solution": "Mỗi góc của cặp so le trong còn lại kề bù với một góc $40^\\circ$ nên bằng $180^\\circ - 40^\\circ = 140^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-40"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B09-0008",
+    "lesson_id": "t7-b09",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Đường thẳng $c$ cắt hai đường thẳng phân biệt $a$ và $b$ lần lượt tại $A$ và $B$. Biết trong các góc tạo thành có một cặp góc so le trong cùng bằng $65^\\circ$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$a \\parallel b$",
+      "Hai góc đồng vị bất kì trong hình đều bằng nhau",
+      "Hai góc trong cùng phía có tổng số đo bằng $130^\\circ$",
+      "Trong tám góc tạo thành (không kể góc bẹt) có đúng bốn góc bằng $65^\\circ$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: có một cặp góc so le trong bằng nhau.\nb) Đúng: có một cặp góc so le trong bằng nhau thì hai góc đồng vị bằng nhau.\nc) Sai: hai góc trong cùng phía là một góc $65^\\circ$ và một góc $115^\\circ$, tổng bằng $180^\\circ$.\nd) Đúng: tại mỗi đỉnh có hai góc $65^\\circ$ (đối đỉnh) và hai góc $115^\\circ$, nên có tất cả bốn góc $65^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        null,
+        null,
+        "Eq(65+(180-65), 130)",
+        "Eq(2+2, 4)"
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B09-0009",
+    "lesson_id": "t7-b09",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Đường thẳng $c$ cắt hai đường thẳng phân biệt $a$ và $b$ lần lượt tại $A$ và $B$. Trường hợp nào sau đây chưa đủ để kết luận $a \\parallel b$?",
+    "options": [
+      "Có một cặp góc so le trong bằng nhau",
+      "Có một cặp góc đồng vị bằng nhau",
+      "Có một cặp góc đối đỉnh bằng nhau",
+      "$a \\perp c$ và $b \\perp c$"
+    ],
+    "answer": 2,
+    "solution": "Hai góc đối đỉnh luôn bằng nhau, dù $a$ và $b$ có song song hay không, nên không kết luận được $a \\parallel b$.\nBa trường hợp còn lại đều là dấu hiệu nhận biết hoặc suy ra từ dấu hiệu nhận biết hai đường thẳng song song.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B09-0010",
+    "lesson_id": "t7-b09",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Đường thẳng $c$ cắt hai đường thẳng phân biệt $a$ và $b$ lần lượt tại $A$ và $B$. Một góc đỉnh $A$ và một góc đỉnh $B$ ở vị trí trong cùng phía. Biết góc đỉnh $A$ đó bằng $72^\\circ$. Góc đỉnh $B$ đó phải bằng bao nhiêu độ để $a \\parallel b$?",
+    "options": null,
+    "answer": "108",
+    "solution": "Góc kề bù với góc $72^\\circ$ ở đỉnh $A$ và nằm giữa hai đường thẳng $a$, $b$ có số đo $180^\\circ - 72^\\circ = 108^\\circ$. Góc này so le trong với góc đỉnh $B$ đã cho.\nNếu góc đỉnh $B$ bằng $108^\\circ$ thì có một cặp góc so le trong bằng nhau nên $a \\parallel b$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-72"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B09-0011",
+    "lesson_id": "t7-b09",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Đường thẳng $c$ cắt hai đường thẳng phân biệt $a$ và $b$ lần lượt tại $A$ và $B$. Hai góc đồng vị có số đo lần lượt là $(2x + 10)^\\circ$ và $70^\\circ$. Tìm $x$ để $a \\parallel b$.",
+    "options": null,
+    "answer": "30",
+    "solution": "Để $a \\parallel b$ thì hai góc đồng vị bằng nhau: $2x + 10 = 70$.\n$2x = 60$ nên $x = 30$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve(2*x+10-70, x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B09-0012",
+    "lesson_id": "t7-b09",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho $\\widehat{xAB} = 50^\\circ$. Gọi $Bz$ là tia đối của tia $BA$. Vẽ tia $By$ sao cho $By$ và $Ax$ nằm cùng phía đối với đường thẳng $AB$. Góc $zBy$ phải bằng bao nhiêu độ để đường thẳng $By$ song song với đường thẳng $Ax$?",
+    "options": null,
+    "answer": "50",
+    "solution": "Đường thẳng $AB$ cắt hai đường thẳng $Ax$ và $By$. Hai tia $Ax$, $By$ nằm cùng phía đối với $AB$; tia $AB$ và tia $Bz$ cùng hướng nên hai góc $xAB$ và $yBz$ ở vị trí đồng vị.\nĐể $Ax \\parallel By$ ta vẽ $\\widehat{zBy} = \\widehat{xAB} = 50^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "50"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0001",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Phát biểu nào sau đây diễn đạt đúng nội dung của tiên đề Euclid?",
+    "options": [
+      "Qua một điểm ở ngoài một đường thẳng, có vô số đường thẳng song song với đường thẳng đó",
+      "Có duy nhất một đường thẳng song song với một đường thẳng cho trước",
+      "Qua một điểm ở ngoài một đường thẳng, không có đường thẳng nào song song với đường thẳng đó",
+      "Qua một điểm ở ngoài một đường thẳng, chỉ có một đường thẳng song song với đường thẳng đó"
+    ],
+    "answer": 3,
+    "solution": "Tiên đề Euclid: Qua một điểm ở ngoài một đường thẳng, chỉ có một đường thẳng song song với đường thẳng đó.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0002",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Nếu một đường thẳng cắt hai đường thẳng song song thì:",
+    "options": [
+      "Hai góc so le trong bằng nhau",
+      "Hai góc trong cùng phía bằng nhau",
+      "Hai góc so le trong có tổng số đo bằng $180^\\circ$",
+      "Hai góc đồng vị có tổng số đo bằng $90^\\circ$"
+    ],
+    "answer": 0,
+    "solution": "Tính chất của hai đường thẳng song song: nếu một đường thẳng cắt hai đường thẳng song song thì hai góc so le trong bằng nhau, hai góc đồng vị bằng nhau.\nCác phát biểu còn lại không đúng trong trường hợp tổng quát.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0003",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Cho $a \\parallel b$, đường thẳng $c$ cắt $a$ tại $A$ và cắt $b$ tại $B$. Một góc đỉnh $A$ bằng $75^\\circ$. Góc đỉnh $B$ đồng vị với góc đó bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "75",
+    "solution": "Vì $a \\parallel b$ nên hai góc đồng vị bằng nhau. Góc cần tìm bằng $75^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "75"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0004",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cho ba đường thẳng phân biệt $a$, $b$, $c$. Biết $a \\parallel c$ và $b \\parallel c$. Khi đó:",
+    "options": [
+      "$a \\perp b$",
+      "$a \\parallel b$",
+      "$a$ cắt $b$",
+      "$a \\perp c$"
+    ],
+    "answer": 1,
+    "solution": "Hai đường thẳng phân biệt cùng song song với một đường thẳng thứ ba thì chúng song song với nhau. Vậy $a \\parallel b$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0005",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho $a \\parallel b$ và đường thẳng $c$ vuông góc với $a$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$c \\parallel b$",
+      "$c \\perp b$",
+      "$c$ không cắt $b$",
+      "$c$ trùng với $b$"
+    ],
+    "answer": 1,
+    "solution": "Một đường thẳng vuông góc với một trong hai đường thẳng song song thì nó cũng vuông góc với đường thẳng kia. Vậy $c \\perp b$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0006",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho $a \\parallel b$, đường thẳng $c$ cắt $a$ tại $A$ và cắt $b$ tại $B$. Hai góc trong cùng phía đỉnh $A$ và đỉnh $B$ có một góc bằng $48^\\circ$. Góc còn lại bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "132",
+    "solution": "Giả sử góc đỉnh $A$ bằng $48^\\circ$. Góc đỉnh $B$ so le trong với góc này cũng bằng $48^\\circ$ (vì $a \\parallel b$).\nGóc trong cùng phía ở đỉnh $B$ kề bù với góc so le trong đó nên bằng $180^\\circ - 48^\\circ = 132^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-48"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0007",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$ có $\\widehat{ABC} = 60^\\circ$. Điểm $M$ nằm giữa $A$ và $B$, điểm $N$ nằm giữa $A$ và $C$ sao cho $MN \\parallel BC$. Số đo góc $BMN$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "120",
+    "solution": "Vì $MN \\parallel BC$ nên $\\widehat{AMN} = \\widehat{ABC} = 60^\\circ$ (hai góc đồng vị).\nHai góc $AMN$ và $BMN$ kề bù nên $\\widehat{BMN} = 180^\\circ - 60^\\circ = 120^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-60"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0008",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho hai đường thẳng $xy$ và $x'y'$ song song với nhau. Đường thẳng $zz'$ cắt $xy$ tại $A$, cắt $x'y'$ tại $B$ sao cho tia $Ay$ và tia $By'$ nằm cùng phía đối với $zz'$, tia $Az$ là tia đối của tia $AB$, tia $Bz'$ là tia đối của tia $BA$. Biết $\\widehat{BAy} = 50^\\circ$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$\\widehat{ABx'} = 50^\\circ$",
+      "$\\widehat{y'Bz'} = 50^\\circ$",
+      "$\\widehat{ABy'} = 50^\\circ$",
+      "$\\widehat{xAz} = 130^\\circ$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "solution": "a) Đúng: $\\widehat{ABx'} = \\widehat{BAy}$ (hai góc so le trong).\nb) Đúng: $\\widehat{y'Bz'} = \\widehat{BAy}$ (hai góc đồng vị).\nc) Sai: $\\widehat{ABy'}$ kề bù với $\\widehat{ABx'}$ nên bằng $180^\\circ - 50^\\circ = 130^\\circ$.\nd) Sai: $\\widehat{xAz}$ đối đỉnh với $\\widehat{BAy}$ nên bằng $50^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(50, 50)",
+        "Eq(50, 50)",
+        "Eq(180-50, 50)",
+        "Eq(50, 130)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0009",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Nếu một đường thẳng cắt một trong hai đường thẳng song song thì nó cũng cắt đường thẳng còn lại",
+      "Hai đường thẳng phân biệt cùng song song với một đường thẳng thứ ba thì song song với nhau",
+      "Nếu một đường thẳng cắt hai đường thẳng bất kì thì hai góc so le trong bằng nhau",
+      "Cho điểm $M$ nằm ngoài đường thẳng $a$. Nếu hai đường thẳng $b$ và $c$ cùng đi qua $M$ và cùng song song với $a$ thì $b$ và $c$ trùng nhau"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: suy ra từ tiên đề Euclid.\nb) Đúng.\nc) Sai: chỉ đúng khi hai đường thẳng bị cắt song song với nhau.\nd) Đúng: theo tiên đề Euclid, qua $M$ chỉ có một đường thẳng song song với $a$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0010",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho hình thang $ABCD$ có hai đáy $AB \\parallel CD$, cạnh $AD$ vuông góc với hai đáy. Biết số đo góc $ABC$ gấp đôi số đo góc $BCD$. Số đo góc $BCD$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "60",
+    "solution": "Vì $AB \\parallel CD$ nên hai góc trong cùng phía $ABC$ và $BCD$ có tổng số đo bằng $180^\\circ$.\n$\\widehat{ABC} = 2 \\cdot \\widehat{BCD}$ nên $3 \\cdot \\widehat{BCD} = 180^\\circ$, suy ra $\\widehat{BCD} = 60^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve(2*x+x-180, x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0011",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho $a \\parallel b$, đường thẳng $c$ cắt $a$ và $b$. Hai góc so le trong có số đo lần lượt là $(3x - 15)^\\circ$ và $(x + 45)^\\circ$. Tìm $x$.",
+    "options": null,
+    "answer": "30",
+    "solution": "Vì $a \\parallel b$ nên hai góc so le trong bằng nhau: $3x - 15 = x + 45$.\n$3x - x = 45 + 15$, tức là $2x = 60$, suy ra $x = 30$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve(3*x-15-x-45, x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0012",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho $a \\parallel b$, đường thẳng $c$ cắt $a$ và $b$. Hai góc trong cùng phía có hiệu số đo bằng $40^\\circ$. Góc lớn hơn trong hai góc đó bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "110",
+    "solution": "Vì $a \\parallel b$ nên hai góc trong cùng phía có tổng số đo bằng $180^\\circ$.\nGóc lớn hơn bằng $(180^\\circ + 40^\\circ) : 2 = 110^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(180+40,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0013",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho hai tia $Ax$ và $By$ nằm trên hai đường thẳng song song. Điểm $C$ nằm giữa hai đường thẳng song song đó; hai tia $Ax$, $By$ và điểm $C$ cùng nằm về một phía của đường thẳng $AB$. Biết $\\widehat{xAC} = 40^\\circ$ và $\\widehat{CBy} = 55^\\circ$. Số đo góc $ACB$ (góc nhỏ hơn $180^\\circ$) bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "95",
+    "solution": "Qua $C$ kẻ đường thẳng song song với đường thẳng chứa tia $Ax$; đường thẳng này cũng song song với đường thẳng chứa tia $By$. Trên đường thẳng đó lấy tia $Ct$ ngược hướng với tia $Ax$.\n$\\widehat{ACt} = \\widehat{xAC} = 40^\\circ$ và $\\widehat{tCB} = \\widehat{CBy} = 55^\\circ$ (các cặp góc so le trong).\nTia $Ct$ nằm giữa hai tia $CA$ và $CB$ nên $\\widehat{ACB} = 40^\\circ + 55^\\circ = 95^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "40+55"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B10-0014",
+    "lesson_id": "t7-b10",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Vẽ ba đường thẳng phân biệt $a$, $b$, $c$ sao cho $a \\parallel b$, $b \\parallel c$ và hai đường thẳng phân biệt $m$, $n$ cùng vuông góc với $a$. Có bao nhiêu cặp đường thẳng song song trong năm đường thẳng đó?",
+    "options": null,
+    "answer": "4",
+    "solution": "$a$, $b$, $c$ đôi một song song: có $3$ cặp $(a, b)$, $(b, c)$, $(a, c)$.\n$m$ và $n$ phân biệt, cùng vuông góc với $a$ nên $m \\parallel n$: có $1$ cặp.\nMỗi đường thẳng $m$, $n$ đều vuông góc với $a$, $b$, $c$ nên không có thêm cặp nào. Vậy có $4$ cặp.",
+    "source": "ai",
+    "verify": {
+      "expr": "3+1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B11-0001",
+    "lesson_id": "t7-b11",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong định lí phát biểu dưới dạng “Nếu … thì …”, phần nằm giữa từ “nếu” và từ “thì” là:",
+    "options": [
+      "Giả thiết",
+      "Kết luận",
+      "Chứng minh",
+      "Tiên đề"
+    ],
+    "answer": 0,
+    "solution": "Phần giữa từ “nếu” và từ “thì” là giả thiết của định lí; phần sau từ “thì” là kết luận của định lí.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B11-0002",
+    "lesson_id": "t7-b11",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Chứng minh một định lí là:",
+    "options": [
+      "Đo đạc trên một hình vẽ để kiểm tra kết luận",
+      "Dùng lập luận để từ kết luận suy ra giả thiết",
+      "Dùng lập luận để từ giả thiết và những khẳng định đúng đã biết suy ra kết luận",
+      "Nêu một ví dụ mà định lí đúng"
+    ],
+    "answer": 2,
+    "solution": "Chứng minh một định lí là dùng lập luận để từ giả thiết và những khẳng định đúng đã biết suy ra kết luận của định lí.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B11-0003",
+    "lesson_id": "t7-b11",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Kết luận của định lí “Nếu hai góc đối đỉnh thì hai góc đó bằng nhau” là:",
+    "options": [
+      "Hai góc đối đỉnh",
+      "Hai góc có chung đỉnh",
+      "Hai góc kề bù",
+      "Hai góc đó bằng nhau"
+    ],
+    "answer": 3,
+    "solution": "Phần sau từ “thì” là kết luận: “hai góc đó bằng nhau”.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B11-0004",
+    "lesson_id": "t7-b11",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho định lí “Một đường thẳng vuông góc với một trong hai đường thẳng song song thì nó cũng vuông góc với đường thẳng còn lại”. Gọi hai đường thẳng song song là $a$, $b$ và đường thẳng thứ ba là $c$. Giả thiết, kết luận viết bằng kí hiệu là:",
+    "options": [
+      "Giả thiết: $c \\perp a$, $c \\perp b$. Kết luận: $a \\parallel b$",
+      "Giả thiết: $c \\perp b$. Kết luận: $a \\parallel b$, $c \\perp a$",
+      "Giả thiết: $a \\parallel b$. Kết luận: $c \\perp a$, $c \\perp b$",
+      "Giả thiết: $a \\parallel b$, $c \\perp a$. Kết luận: $c \\perp b$"
+    ],
+    "answer": 3,
+    "solution": "Giả thiết: “một đường thẳng vuông góc với một trong hai đường thẳng song song”, tức là $a \\parallel b$ và $c \\perp a$.\nKết luận: “nó cũng vuông góc với đường thẳng còn lại”, tức là $c \\perp b$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B11-0005",
+    "lesson_id": "t7-b11",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Khẳng định nào sau đây đúng?",
+    "options": [
+      "Hai góc bằng nhau thì đối đỉnh",
+      "Hai góc kề bù thì có tổng số đo bằng $180^\\circ$",
+      "Hai góc có tổng số đo bằng $180^\\circ$ thì kề bù",
+      "Hai góc có chung đỉnh thì bằng nhau"
+    ],
+    "answer": 1,
+    "solution": "Hai góc kề bù có tổng số đo bằng $180^\\circ$ là khẳng định đúng.\nCác khẳng định còn lại sai: hai góc bằng nhau có thể không chung đỉnh; hai góc bù nhau có thể không kề nhau; hai góc chung đỉnh có thể có số đo khác nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B11-0006",
+    "lesson_id": "t7-b11",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Để chứng tỏ khẳng định “Hai góc bằng nhau thì đối đỉnh” là không đúng, ta có thể:",
+    "options": [
+      "Nêu ví dụ hai góc bằng nhau nhưng không đối đỉnh",
+      "Vẽ hai góc đối đỉnh và đo thấy chúng bằng nhau",
+      "Nêu ví dụ hai góc không bằng nhau và không đối đỉnh",
+      "Nêu ví dụ hai góc đối đỉnh và bằng nhau"
+    ],
+    "answer": 0,
+    "solution": "Muốn chứng tỏ một khẳng định là không đúng, ta chỉ cần nêu một ví dụ thoả mãn giả thiết mà không thoả mãn kết luận: hai góc bằng nhau nhưng không đối đỉnh.\nChẳng hạn hai góc tạo bởi tia phân giác của một góc với hai cạnh của góc đó.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B11-0007",
+    "lesson_id": "t7-b11",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho định lí “Nếu hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thứ ba thì chúng song song với nhau”. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Giả thiết là “hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thứ ba”",
+      "Kết luận là “chúng song song với nhau”",
+      "Có thể chứng minh định lí này nhờ dấu hiệu nhận biết hai đường thẳng song song",
+      "Chỉ cần đo đạc trên một hình vẽ là chứng minh được định lí này"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: đó là phần giữa từ “nếu” và từ “thì”.\nb) Đúng: đó là phần sau từ “thì”.\nc) Đúng: có một cặp góc đồng vị bằng nhau (cùng bằng $90^\\circ$) nên hai đường thẳng song song.\nd) Sai: đo đạc chỉ cho kết quả gần đúng trong một trường hợp cụ thể, chứng minh phải dùng lập luận.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B11-0008",
+    "lesson_id": "t7-b11",
+    "grade": 7,
+    "type": "true_false",
+    "level": "van_dung",
+    "content": "Cho góc $xOy$ không phải là góc bẹt. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Nếu $Ot$ là tia phân giác của góc $xOy$ thì $\\widehat{xOt} = \\widehat{tOy}$",
+      "Nếu tia $Ot$ thoả mãn $\\widehat{xOt} = \\widehat{tOy}$ thì $Ot$ là tia phân giác của góc $xOy$",
+      "Nếu $Ot$ là tia phân giác của góc $xOy$ thì $\\widehat{xOt} = \\dfrac{1}{2}\\widehat{xOy}$",
+      "Nếu $Ot$ là tia đối của tia phân giác của góc $xOy$ thì $\\widehat{xOt} = \\widehat{tOy}$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: định nghĩa tia phân giác.\nb) Sai: tia đối của tia phân giác cũng tạo với $Ox$, $Oy$ hai góc bằng nhau nhưng không phải là tia phân giác của góc $xOy$.\nc) Đúng: tính chất tia phân giác.\nd) Đúng: gọi $Oz$ là tia phân giác thì $\\widehat{xOt} = 180^\\circ - \\widehat{xOz}$ và $\\widehat{tOy} = 180^\\circ - \\widehat{zOy}$, mà $\\widehat{xOz} = \\widehat{zOy}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B11-0009",
+    "lesson_id": "t7-b11",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Chứng minh định lí “Hai góc đối đỉnh thì bằng nhau”: Cho hai góc đối đỉnh $O_1$ và $O_2$, gọi $O_3$ là một góc kề bù với cả hai góc đó. Ta có $\\widehat{O_1} + \\widehat{O_3} = 180^\\circ$ và $\\widehat{O_2} + \\widehat{O_3} = 180^\\circ$. Suy ra $\\widehat{O_1} = \\widehat{O_2}$. Khẳng định đúng đã biết nào được dùng trong chứng minh này?",
+    "options": [
+      "Tiên đề Euclid",
+      "Hai góc so le trong bằng nhau",
+      "Hai góc kề bù có tổng số đo bằng $180^\\circ$",
+      "Tính chất tia phân giác của một góc"
+    ],
+    "answer": 2,
+    "solution": "Hai đẳng thức $\\widehat{O_1} + \\widehat{O_3} = 180^\\circ$ và $\\widehat{O_2} + \\widehat{O_3} = 180^\\circ$ có được nhờ tính chất: hai góc kề bù có tổng số đo bằng $180^\\circ$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B11-0010",
+    "lesson_id": "t7-b11",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho định lí: “Nếu hai góc kề bù bằng nhau thì mỗi góc có số đo bằng $n^\\circ$”. Tìm số $n$ để có khẳng định đúng.",
+    "options": null,
+    "answer": "90",
+    "solution": "Hai góc kề bù có tổng số đo bằng $180^\\circ$.\nVì hai góc bằng nhau nên mỗi góc bằng $180^\\circ : 2 = 90^\\circ$. Vậy $n = 90$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve(2*x-180, x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B11-0011",
+    "lesson_id": "t7-b11",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung_cao",
+    "content": "Cho hai đường thẳng phân biệt $a$, $b$ cùng vuông góc với đường thẳng $c$; đường thẳng $d$ khác $c$ và $d$ vuông góc với $a$. Trong các khẳng định (1) $a \\parallel b$; (2) $c \\parallel d$; (3) $b \\perp d$; (4) $a \\perp b$, các khẳng định đúng là:",
+    "options": [
+      "Chỉ (1)",
+      "(1), (2) và (3)",
+      "(1) và (2)",
+      "Cả bốn khẳng định"
+    ],
+    "answer": 1,
+    "solution": "(1) Đúng: $a$, $b$ phân biệt cùng vuông góc với $c$ nên $a \\parallel b$.\n(2) Đúng: $c$, $d$ phân biệt cùng vuông góc với $a$ nên $c \\parallel d$.\n(3) Đúng: $a \\parallel b$ và $d \\perp a$ nên $d \\perp b$.\n(4) Sai vì $a \\parallel b$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  }
+]
