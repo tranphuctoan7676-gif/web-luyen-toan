@@ -1,0 +1,1456 @@
+[
+  {
+    "id": "T7-B24-0001",
+    "lesson_id": "t7-b24",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Biểu thức nào sau đây là biểu thức số?",
+    "options": [
+      "$3a + 7$",
+      "$x^2 - 1$",
+      "$(3^4 - 5) : 8$",
+      "$2(x + y)$"
+    ],
+    "answer": 2,
+    "solution": "Biểu thức không chứa chữ gọi là biểu thức số. $(3^4 - 5) : 8$ không chứa chữ nên là biểu thức số.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B24-0002",
+    "lesson_id": "t7-b24",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Các biến của biểu thức đại số $5x^2 - 2y + 1$ là:",
+    "options": [
+      "$x$ và $y$",
+      "$5$ và $-2$",
+      "Chỉ có $x$",
+      "$x^2$ và $1$"
+    ],
+    "answer": 0,
+    "solution": "Các chữ trong biểu thức là $x$ và $y$ nên các biến là $x$ và $y$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B24-0003",
+    "lesson_id": "t7-b24",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính giá trị của biểu thức $3p - q$ tại $p = 6$ và $q = 7$.",
+    "options": null,
+    "answer": "11",
+    "solution": "Thay $p = 6$, $q = 7$: $3 \\cdot 6 - 7 = 18 - 7 = 11$.",
+    "source": "ai",
+    "verify": {
+      "expr": "3*6-7"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B24-0004",
+    "lesson_id": "t7-b24",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Biểu thức đại số biểu thị nửa tổng của $x$ và $y$ là:",
+    "options": [
+      "$\\dfrac{1}{2}x + y$",
+      "$\\dfrac{1}{2}(x + y)$",
+      "$x + \\dfrac{1}{2}y$",
+      "$\\dfrac{1}{2}xy$"
+    ],
+    "answer": 1,
+    "solution": "Tổng của $x$ và $y$ là $x + y$; nửa tổng là $\\dfrac{1}{2}(x + y)$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(x+y)/2",
+      "options": [
+        "x/2+y",
+        "(x+y)/2",
+        "x+y/2",
+        "x*y/2"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B24-0005",
+    "lesson_id": "t7-b24",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Hình chữ nhật có chiều rộng $x$ (cm), chiều dài hơn chiều rộng $5$ cm. Biểu thức biểu thị chu vi (đơn vị: cm) của hình chữ nhật là:",
+    "options": [
+      "$x(x + 5)$",
+      "$x + x + 5$",
+      "$2 \\cdot x \\cdot 5$",
+      "$2(x + x + 5)$"
+    ],
+    "answer": 3,
+    "solution": "Chiều dài là $x + 5$ (cm). Chu vi là $2(x + x + 5)$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "2*(x+x+5)",
+      "options": [
+        "x*(x+5)",
+        "x+x+5",
+        "2*x*5",
+        "2*(x+x+5)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B24-0006",
+    "lesson_id": "t7-b24",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính giá trị của biểu thức $y^2 - 4y + 3$ tại $y = -2$.",
+    "options": null,
+    "answer": "15",
+    "solution": "Thay $y = -2$: $(-2)^2 - 4 \\cdot (-2) + 3 = 4 + 8 + 3 = 15$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-2)**2-4*(-2)+3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B24-0007",
+    "lesson_id": "t7-b24",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính giá trị của biểu thức $(2m + n)(m - n)$ tại $m = 4{,}5$ và $n = 1$.",
+    "options": null,
+    "answer": "35",
+    "solution": "$(2 \\cdot 4{,}5 + 1)(4{,}5 - 1) = 10 \\cdot 3{,}5 = 35$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(2*Rational('4.5')+1)*(Rational('4.5')-1)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B24-0008",
+    "lesson_id": "t7-b24",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Bác Hoà mua $x$ kg cam giá $40$ nghìn đồng một ki-lô-gam và một túi rau giá $15$ nghìn đồng. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Biểu thức biểu thị tổng số tiền phải trả (nghìn đồng) là $40x + 15$",
+      "Nếu mua $2$ kg cam thì phải trả tất cả $95$ nghìn đồng",
+      "Nếu mua $1{,}5$ kg cam thì phải trả tất cả $60$ nghìn đồng",
+      "Biểu thức biểu thị tổng số tiền phải trả (nghìn đồng) là $(40 + 15)x$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "solution": "a) Đúng: tiền cam là $40x$, tiền rau là $15$ (nghìn đồng).\nb) Đúng: $40 \\cdot 2 + 15 = 95$.\nc) Sai: $40 \\cdot 1{,}5 + 15 = 75$ (nghìn đồng).\nd) Sai: $(40 + 15)x = 55x$ khác $40x + 15$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(40*x+15, 40*x+15)",
+        "Eq(40*2+15, 95)",
+        "Eq(40*Rational('1.5')+15, 60)",
+        "Eq((40+15)*x, 40*x+15)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B24-0009",
+    "lesson_id": "t7-b24",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một người đi ô tô với vận tốc $45$ km/h trong $x$ giờ, sau đó đi bộ với vận tốc $5$ km/h trong $y$ giờ. Tính tổng quãng đường (km) người đó đi được khi $x = 1{,}4$ và $y = 0{,}6$.",
+    "options": null,
+    "answer": "66",
+    "solution": "Biểu thức biểu thị tổng quãng đường: $45x + 5y$ (km).\nThay $x = 1{,}4$, $y = 0{,}6$: $45 \\cdot 1{,}4 + 5 \\cdot 0{,}6 = 63 + 3 = 66$ (km).",
+    "source": "ai",
+    "verify": {
+      "expr": "45*Rational('1.4')+5*Rational('0.6')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B24-0010",
+    "lesson_id": "t7-b24",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Diện tích hình thang có hai đáy $a$, $b$ và chiều cao $h$ (cùng đơn vị đo) được tính theo biểu thức $\\dfrac{(a + b)h}{2}$. Tính diện tích (cm²) khi $a = 7$ cm, $b = 5$ cm, $h = 4{,}5$ cm.",
+    "options": null,
+    "answer": "27",
+    "solution": "$\\dfrac{(7 + 5) \\cdot 4{,}5}{2} = \\dfrac{54}{2} = 27$ (cm²).",
+    "source": "ai",
+    "verify": {
+      "expr": "(7+5)*Rational('4.5')/2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B24-0011",
+    "lesson_id": "t7-b24",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho $x + y = 7$. Tính giá trị của biểu thức $3x + 3y - 5$.",
+    "options": null,
+    "answer": "16",
+    "solution": "$3x + 3y - 5 = 3(x + y) - 5 = 3 \\cdot 7 - 5 = 16$.",
+    "source": "ai",
+    "verify": {
+      "expr": "3*7-5"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0001",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Biểu thức nào sau đây là đơn thức một biến?",
+    "options": [
+      "$-\\dfrac{3}{4}x^5$",
+      "$2x + 1$",
+      "$x^2 - x$",
+      "$\\dfrac{3}{x}$"
+    ],
+    "answer": 0,
+    "solution": "Đơn thức một biến là tích của một số thực với một luỹ thừa của biến. $-\\dfrac{3}{4}x^5$ có dạng đó.\n$2x + 1$ và $x^2 - x$ là đa thức có hai hạng tử; $\\dfrac{3}{x}$ không phải là tích của một số với một luỹ thừa (số mũ tự nhiên) của $x$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0002",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tìm bậc của đơn thức $-7x^4$.",
+    "options": null,
+    "answer": "4",
+    "solution": "Số mũ của luỹ thừa của biến là $4$ nên đơn thức có bậc $4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "degree(-7*x**4, x)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0003",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hệ số cao nhất và hệ số tự do của đa thức $-3x^4 + 5x^2 - 2x + 1$ lần lượt là:",
+    "options": [
+      "$5$ và $1$",
+      "$4$ và $-2$",
+      "$-3$ và $-2$",
+      "$-3$ và $1$"
+    ],
+    "answer": 3,
+    "solution": "Hạng tử có bậc cao nhất là $-3x^4$ nên hệ số cao nhất là $-3$. Hạng tử bậc $0$ là $1$ nên hệ số tự do là $1$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0004",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số $a$ là một nghiệm của đa thức $F(x)$ khi:",
+    "options": [
+      "$F(0) = a$",
+      "$F(a) = a$",
+      "$F(a) = 0$",
+      "$F(a) \\ne 0$"
+    ],
+    "answer": 2,
+    "solution": "Nếu tại $x = a$, đa thức $F(x)$ có giá trị bằng $0$, tức là $F(a) = 0$, thì $a$ là một nghiệm của $F(x)$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0005",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép nhân $\\left(-6x^3\\right) \\cdot \\left(\\dfrac{1}{3}x^2\\right)$ là:",
+    "options": [
+      "$-2x^6$",
+      "$-2x^5$",
+      "$2x^5$",
+      "$-18x^5$"
+    ],
+    "answer": 1,
+    "solution": "$\\left[(-6) \\cdot \\dfrac{1}{3}\\right](x^3 \\cdot x^2) = -2x^5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "-6*x**3*x**2/3",
+      "options": [
+        "-2*x**6",
+        "-2*x**5",
+        "2*x**5",
+        "-18*x**5"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0006",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Thu gọn đa thức $2x^3 - 5x^2 + 4x^3 + 4x + 9 + x$, ta được:",
+    "options": [
+      "$6x^3 - 5x^2 + 4x + 9$",
+      "$6x^6 - 5x^2 + 5x + 9$",
+      "$6x^3 - 5x^2 + 5x + 9$",
+      "$-2x^3 - 5x^2 + 5x + 9$"
+    ],
+    "answer": 2,
+    "solution": "$(2x^3 + 4x^3) - 5x^2 + (4x + x) + 9 = 6x^3 - 5x^2 + 5x + 9$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*x**3-5*x**2+4*x**3+4*x+9+x",
+      "options": [
+        "6*x**3-5*x**2+4*x+9",
+        "6*x**6-5*x**2+5*x+9",
+        "6*x**3-5*x**2+5*x+9",
+        "-2*x**3-5*x**2+5*x+9"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0007",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm bậc của đa thức $x^5 - 3x^2 + 8x^4 - 5x^2 - x^5 + x - 7$.",
+    "options": null,
+    "answer": "4",
+    "solution": "Thu gọn: $(x^5 - x^5) + 8x^4 + (-3x^2 - 5x^2) + x - 7 = 8x^4 - 8x^2 + x - 7$.\nHạng tử có bậc cao nhất là $8x^4$ nên đa thức có bậc $4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "degree(x**5-3*x**2+8*x**4-5*x**2-x**5+x-7, x)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0008",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho đa thức $F(x) = 2x^2 - 3x - 2$. Tính $F(-1)$.",
+    "options": null,
+    "answer": "3",
+    "solution": "$F(-1) = 2 \\cdot (-1)^2 - 3 \\cdot (-1) - 2 = 2 + 3 - 2 = 3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*(-1)**2-3*(-1)-2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0009",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Số nào sau đây là nghiệm của đa thức $Q(x) = x^2 + x - 6$?",
+    "options": [
+      "$-2$",
+      "$1$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 3,
+    "solution": "$Q(2) = 4 + 2 - 6 = 0$ nên $x = 2$ là nghiệm.\n$Q(-2) = -4$; $Q(1) = -4$; $Q(3) = 6$ đều khác $0$.",
+    "source": "ai",
+    "verify": {
+      "expr": "0",
+      "options": [
+        "(-2)**2+(-2)-6",
+        "1+1-6",
+        "9+3-6",
+        "4+2-6"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0010",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho đa thức $A(x) = 2x^2 + 6x$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$A(x)$ có hệ số tự do bằng $0$",
+      "$x = 0$ là một nghiệm của $A(x)$",
+      "$x = -3$ là một nghiệm của $A(x)$",
+      "$A(1) = 6$"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $A(x)$ không có hạng tử bậc $0$ nên hệ số tự do bằng $0$.\nb) Đúng: $A(0) = 0$.\nc) Đúng: $A(-3) = 2 \\cdot 9 - 18 = 0$.\nd) Sai: $A(1) = 2 + 6 = 8$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(2*0**2+6*0, 0)",
+        "Eq(2*0**2+6*0, 0)",
+        "Eq(2*(-3)**2+6*(-3), 0)",
+        "Eq(2+6, 6)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0011",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tìm nghiệm của đa thức $P(x) = 4x - 10$ (viết kết quả dưới dạng số thập phân).",
+    "options": null,
+    "answer": "2,5",
+    "solution": "$4x - 10 = 0$ nên $4x = 10$, suy ra $x = 2{,}5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve(4*x-10, x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0012",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tìm số $m$ để $x = 2$ là một nghiệm của đa thức $P(x) = x^2 - mx + 6$.",
+    "options": null,
+    "answer": "5",
+    "solution": "$P(2) = 0$ nên $4 - 2m + 6 = 0$, tức là $2m = 10$.\nVậy $m = 5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve(4-2*m+6, m)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0013",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Độ cao $H$ (mét) của một vật được ném lên từ mặt đất sau $x$ giây được biểu thị bởi đa thức $H(x) = -5x^2 + 20x$. Sau bao nhiêu giây kể từ khi ném, vật rơi trở lại mặt đất?",
+    "options": null,
+    "answer": "4",
+    "solution": "Vật ở mặt đất khi $H(x) = 0$: $-5x^2 + 20x = 0$, tức là $-5x(x - 4) = 0$.\n$x = 0$ (lúc ném) hoặc $x = 4$. Thử lại: $H(4) = -80 + 80 = 0$. Vậy vật rơi trở lại mặt đất sau $4$ giây.",
+    "source": "ai",
+    "verify": {
+      "expr": "Max(*solve(-5*x**2+20*x, x))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B25-0014",
+    "lesson_id": "t7-b25",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung_cao",
+    "content": "Đa thức nào sau đây không có nghiệm?",
+    "options": [
+      "$x^2 + 3$",
+      "$x^2 - 1$",
+      "$x^2 + x$",
+      "$3x + 1$"
+    ],
+    "answer": 0,
+    "solution": "Với mọi $x$ ta có $x^2 \\ge 0$ nên $x^2 + 3 \\ge 3 > 0$. Vậy đa thức $x^2 + 3$ không có nghiệm.\n$x^2 - 1$ có nghiệm $x = 1$; $x^2 + x$ có nghiệm $x = 0$; $3x + 1$ có nghiệm $x = -\\dfrac{1}{3}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "0",
+      "options": [
+        "Integer(len(real_roots(x**2+3)))",
+        "Integer(len(real_roots(x**2-1)))",
+        "Integer(len(real_roots(x**2+x)))",
+        "Integer(len(real_roots(3*x+1)))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B26-0001",
+    "lesson_id": "t7-b26",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Tổng của hai đa thức $x^2 + 3x$ và $2x^2 - x$ là:",
+    "options": [
+      "$3x^2 + 4x$",
+      "$3x^2 + 2x$",
+      "$3x^4 + 2x^2$",
+      "$-x^2 + 4x$"
+    ],
+    "answer": 1,
+    "solution": "$(x^2 + 2x^2) + (3x - x) = 3x^2 + 2x$.",
+    "source": "ai",
+    "verify": {
+      "expr": "x**2+3*x+2*x**2-x",
+      "options": [
+        "3*x**2+4*x",
+        "3*x**2+2*x",
+        "3*x**4+2*x**2",
+        "-x**2+4*x"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B26-0002",
+    "lesson_id": "t7-b26",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hiệu $(5x - 4) - (2x - 1)$ bằng:",
+    "options": [
+      "$3x - 5$",
+      "$3x - 3$",
+      "$3x + 3$",
+      "$7x - 5$"
+    ],
+    "answer": 1,
+    "solution": "$(5x - 4) - (2x - 1) = 5x - 4 - 2x + 1 = 3x - 3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(5*x-4)-(2*x-1)",
+      "options": [
+        "3*x-5",
+        "3*x-3",
+        "3*x+3",
+        "7*x-5"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B26-0003",
+    "lesson_id": "t7-b26",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cho ba đa thức $P$, $Q$, $R$ thoả mãn $Q + R = P$. Khi đó:",
+    "options": [
+      "$R = P - Q$",
+      "$R = P + Q$",
+      "$R = Q - P$",
+      "$R = -P - Q$"
+    ],
+    "answer": 0,
+    "solution": "Tương tự như với các số: nếu $Q + R = P$ thì $R = P - Q$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B26-0004",
+    "lesson_id": "t7-b26",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho $M = x^3 - 5x + 2$ và $N = x^3 - x^2 + 6x - 4$. Tổng $M + N$ bằng:",
+    "options": [
+      "$2x^3 - x^2 - x - 2$",
+      "$2x^3 - x^2 + 11x - 2$",
+      "$2x^3 - x^2 + x - 2$",
+      "$x^2 - 11x + 6$"
+    ],
+    "answer": 2,
+    "solution": "$M + N = (x^3 + x^3) - x^2 + (-5x + 6x) + (2 - 4) = 2x^3 - x^2 + x - 2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "x**3-5*x+2+x**3-x**2+6*x-4",
+      "options": [
+        "2*x**3-x**2-x-2",
+        "2*x**3-x**2+11*x-2",
+        "2*x**3-x**2+x-2",
+        "x**2-11*x+6"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B26-0005",
+    "lesson_id": "t7-b26",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Hiệu $(-x^3 - 5x + 2) - (3x + 8)$ bằng:",
+    "options": [
+      "$-x^3 - 2x - 6$",
+      "$-x^3 - 8x + 10$",
+      "$-x^3 - 2x + 10$",
+      "$-x^3 - 8x - 6$"
+    ],
+    "answer": 3,
+    "solution": "$-x^3 - 5x + 2 - 3x - 8 = -x^3 - 8x - 6$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(-x**3-5*x+2)-(3*x+8)",
+      "options": [
+        "-x**3-2*x-6",
+        "-x**3-8*x+10",
+        "-x**3-2*x+10",
+        "-x**3-8*x-6"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B26-0006",
+    "lesson_id": "t7-b26",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho $P = -5x^4 + 3x^3 + x - 3$ và $Q = 5x^4 - 4x^3 + 3x + 3$. Tìm bậc của đa thức $P + Q$.",
+    "options": null,
+    "answer": "3",
+    "solution": "$P + Q = (-5x^4 + 5x^4) + (3x^3 - 4x^3) + (x + 3x) + (-3 + 3) = -x^3 + 4x$.\nVậy $P + Q$ có bậc $3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "degree(-5*x**4+3*x**3+x-3+5*x**4-4*x**3+3*x+3, x)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B26-0007",
+    "lesson_id": "t7-b26",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho hai đa thức $A = 2x^2 - 3x + 1$ và $B = 2x^2 + x - 4$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$A + B = 4x^2 - 2x - 3$",
+      "$A - B = -4x + 5$",
+      "$B - A = 4x + 5$",
+      "Bậc của $A - B$ bằng $2$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "solution": "a) Đúng: $(2 + 2)x^2 + (-3 + 1)x + (1 - 4) = 4x^2 - 2x - 3$.\nb) Đúng: $2x^2 - 3x + 1 - 2x^2 - x + 4 = -4x + 5$.\nc) Sai: $B - A = 4x - 5$.\nd) Sai: $A - B = -4x + 5$ có bậc $1$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq((2*x**2-3*x+1)+(2*x**2+x-4), 4*x**2-2*x-3)",
+        "Eq((2*x**2-3*x+1)-(2*x**2+x-4), -4*x+5)",
+        "Eq((2*x**2+x-4)-(2*x**2-3*x+1), 4*x+5)",
+        "Eq(degree((2*x**2-3*x+1)-(2*x**2+x-4), x), 2)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B26-0008",
+    "lesson_id": "t7-b26",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Cho $A = x^4 - 3x^2 - 2x + 1$. Đa thức $C$ thoả mãn $A - C = x^3$ là:",
+    "options": [
+      "$x^4 + x^3 - 3x^2 - 2x + 1$",
+      "$-x^4 + x^3 + 3x^2 + 2x - 1$",
+      "$x^4 - x^3 + 3x^2 + 2x - 1$",
+      "$x^4 - x^3 - 3x^2 - 2x + 1$"
+    ],
+    "answer": 3,
+    "solution": "Từ $A - C = x^3$ suy ra $C = A - x^3 = x^4 - x^3 - 3x^2 - 2x + 1$.",
+    "source": "ai",
+    "verify": {
+      "expr": "x**4-3*x**2-2*x+1-x**3",
+      "options": [
+        "x**4+x**3-3*x**2-2*x+1",
+        "-x**4+x**3+3*x**2+2*x-1",
+        "x**4-x**3+3*x**2+2*x-1",
+        "x**4-x**3-3*x**2-2*x+1"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B26-0009",
+    "lesson_id": "t7-b26",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho $F(x) = x^3 - x^2 - 3x - 5$ và $G(x) = 3x^2 - 2x - 1$. Gọi $H(x) = F(x) + G(x)$. Tính $H(-2)$.",
+    "options": null,
+    "answer": "4",
+    "solution": "$H(x) = x^3 + 2x^2 - 5x - 6$.\n$H(-2) = -8 + 8 + 10 - 6 = 4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(x**3-x**2-3*x-5+3*x**2-2*x-1).subs(x,-2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B26-0010",
+    "lesson_id": "t7-b26",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Nam mua $x$ cuốn sách khoa học giá $20$ nghìn đồng một cuốn và $x + 8$ cuốn sách tham khảo giá $12$ nghìn đồng một cuốn. Tổng số tiền phải trả (nghìn đồng) được biểu thị bởi đa thức thu gọn $ax + b$. Tính $a + b$.",
+    "options": null,
+    "answer": "128",
+    "solution": "Tiền sách khoa học: $20x$; tiền sách tham khảo: $12(x + 8) = 12x + 96$ (nghìn đồng).\nTổng: $32x + 96$ nên $a = 32$, $b = 96$ và $a + b = 128$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(20*x+12*(x+8)).subs(x,1)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B26-0011",
+    "lesson_id": "t7-b26",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho $P(x) + Q(x) = 3x^2 + 5$ và $P(x) - Q(x) = x^2 - 4x + 1$. Tính $P(1)$.",
+    "options": null,
+    "answer": "3",
+    "solution": "Cộng hai đẳng thức: $2P(x) = 4x^2 - 4x + 6$, suy ra $P(x) = 2x^2 - 2x + 3$.\n$P(1) = 2 - 2 + 3 = 3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "((3*x**2+5+x**2-4*x+1)/2).subs(x,1)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B27-0001",
+    "lesson_id": "t7-b27",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Kết quả của phép nhân $2x \\cdot (3x^2 - 8x + 1)$ là:",
+    "options": [
+      "$6x^3 - 8x + 1$",
+      "$6x^3 - 16x^2 + 2x$",
+      "$5x^3 - 6x^2 + 3x$",
+      "$6x^2 - 16x + 2$"
+    ],
+    "answer": 1,
+    "solution": "$2x \\cdot 3x^2 + 2x \\cdot (-8x) + 2x \\cdot 1 = 6x^3 - 16x^2 + 2x$.",
+    "source": "ai",
+    "verify": {
+      "expr": "expand(2*x*(3*x**2-8*x+1))",
+      "options": [
+        "6*x**3-8*x+1",
+        "6*x**3-16*x**2+2*x",
+        "5*x**3-6*x**2+3*x",
+        "6*x**2-16*x+2"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B27-0002",
+    "lesson_id": "t7-b27",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Kết quả của phép nhân $(-3x^2) \\cdot (x - 2)$ là:",
+    "options": [
+      "$-3x^3 + 6x^2$",
+      "$-3x^3 - 6x^2$",
+      "$-3x^3 + 6x$",
+      "$-3x^2 + 6$"
+    ],
+    "answer": 0,
+    "solution": "$(-3x^2) \\cdot x + (-3x^2) \\cdot (-2) = -3x^3 + 6x^2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "expand(-3*x**2*(x-2))",
+      "options": [
+        "-3*x**3+6*x**2",
+        "-3*x**3-6*x**2",
+        "-3*x**3+6*x",
+        "-3*x**2+6"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B27-0003",
+    "lesson_id": "t7-b27",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Muốn nhân một đa thức với một đa thức, ta:",
+    "options": [
+      "Nhân các hạng tử cùng bậc với nhau rồi cộng các tích",
+      "Nhân các hệ số cao nhất với nhau",
+      "Nhân mỗi hạng tử của đa thức này với từng hạng tử của đa thức kia rồi cộng các tích với nhau",
+      "Cộng các hạng tử cùng bậc với nhau"
+    ],
+    "answer": 2,
+    "solution": "Quy tắc: nhân mỗi hạng tử của đa thức này với từng hạng tử của đa thức kia rồi cộng các tích với nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B27-0004",
+    "lesson_id": "t7-b27",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép nhân $(x + 3)(x - 5)$ là:",
+    "options": [
+      "$x^2 - 15$",
+      "$x^2 - 2x - 15$",
+      "$x^2 + 2x - 15$",
+      "$x^2 - 8x - 15$"
+    ],
+    "answer": 1,
+    "solution": "$(x + 3)(x - 5) = x^2 - 5x + 3x - 15 = x^2 - 2x - 15$.",
+    "source": "ai",
+    "verify": {
+      "expr": "expand((x+3)*(x-5))",
+      "options": [
+        "x**2-15",
+        "x**2-2*x-15",
+        "x**2+2*x-15",
+        "x**2-8*x-15"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B27-0005",
+    "lesson_id": "t7-b27",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép nhân $(x^2 - 2x + 5)(x - 2)$ là:",
+    "options": [
+      "$x^3 - 4x^2 + 9x - 10$",
+      "$x^3 - 4x^2 + x - 10$",
+      "$x^3 + 9x - 10$",
+      "$x^3 - 4x^2 + 9x + 10$"
+    ],
+    "answer": 0,
+    "solution": "$x^3 - 2x^2 - 2x^2 + 4x + 5x - 10 = x^3 - 4x^2 + 9x - 10$.",
+    "source": "ai",
+    "verify": {
+      "expr": "expand((x**2-2*x+5)*(x-2))",
+      "options": [
+        "x**3-4*x**2+9*x-10",
+        "x**3-4*x**2+x-10",
+        "x**3+9*x-10",
+        "x**3-4*x**2+9*x+10"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B27-0006",
+    "lesson_id": "t7-b27",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm hệ số của $x^2$ trong đa thức thu gọn của tích $(2x - 3)(x^2 - 5x + 1)$.",
+    "options": null,
+    "answer": "-13",
+    "solution": "$(2x - 3)(x^2 - 5x + 1) = 2x^3 - 10x^2 + 2x - 3x^2 + 15x - 3 = 2x^3 - 13x^2 + 17x - 3$.\nHệ số của $x^2$ là $-13$.",
+    "source": "ai",
+    "verify": {
+      "expr": "expand((2*x-3)*(x**2-5*x+1)).coeff(x,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B27-0007",
+    "lesson_id": "t7-b27",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$x(x^2 + 1) = x^3 + x$",
+      "$(x + 1)(x + 1) = x^2 + 1$",
+      "$(x - 1)(x + 1) = x^2 - 1$",
+      "Tích của một đa thức bậc $2$ và một đa thức bậc $3$ là một đa thức bậc $6$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "solution": "a) Đúng.\nb) Sai: $(x + 1)(x + 1) = x^2 + x + x + 1 = x^2 + 2x + 1$.\nc) Đúng: $x^2 + x - x - 1 = x^2 - 1$.\nd) Sai: bậc của tích bằng $2 + 3 = 5$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(x*(x**2+1), x**3+x)",
+        "Eq((x+1)*(x+1), x**2+1)",
+        "Eq((x-1)*(x+1), x**2-1)",
+        "Eq(degree(x**2*x**3, x), 6)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B27-0008",
+    "lesson_id": "t7-b27",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Rút gọn biểu thức $7x^2(x^2 - 5x + 2) - 5x(x^3 - 7x^2 + 3x)$, ta được:",
+    "options": [
+      "$2x^4 - 70x^3 - x^2$",
+      "$2x^4 + x^2$",
+      "$2x^4 - 29x^2$",
+      "$2x^4 - x^2$"
+    ],
+    "answer": 3,
+    "solution": "$7x^4 - 35x^3 + 14x^2 - 5x^4 + 35x^3 - 15x^2 = 2x^4 - x^2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "expand(7*x**2*(x**2-5*x+2)-5*x*(x**3-7*x**2+3*x))",
+      "options": [
+        "2*x**4-70*x**3-x**2",
+        "2*x**4+x**2",
+        "2*x**4-29*x**2",
+        "2*x**4-x**2"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B27-0009",
+    "lesson_id": "t7-b27",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tìm $x$, biết $3x^2 - 3x(x - 2) = 36$.",
+    "options": null,
+    "answer": "6",
+    "solution": "$3x^2 - 3x^2 + 6x = 36$ nên $6x = 36$, suy ra $x = 6$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve(3*x**2-3*x*(x-2)-36, x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B27-0010",
+    "lesson_id": "t7-b27",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một hình hộp chữ nhật có ba kích thước là $x$; $x + 1$; $x - 1$ (cm) với $x > 1$. Thể tích (cm³) của hình hộp là một đa thức của $x$. Tính thể tích khi $x = 5$.",
+    "options": null,
+    "answer": "120",
+    "solution": "$V = x(x + 1)(x - 1) = x(x^2 - 1) = x^3 - x$ (cm³).\nKhi $x = 5$: $V = 125 - 5 = 120$ (cm³).",
+    "source": "ai",
+    "verify": {
+      "expr": "expand(x*(x+1)*(x-1)).subs(x,5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B27-0011",
+    "lesson_id": "t7-b27",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Bạn Lan lấy tuổi của mình cộng với $1$ rồi bình phương được kết quả thứ nhất; lấy tuổi của mình trừ đi $1$ rồi bình phương được kết quả thứ hai. Kết quả thứ nhất trừ đi kết quả thứ hai bằng $52$. Hỏi Lan bao nhiêu tuổi?",
+    "options": null,
+    "answer": "13",
+    "solution": "Gọi $x$ là số tuổi. $(x + 1)(x + 1) = x^2 + 2x + 1$; $(x - 1)(x - 1) = x^2 - 2x + 1$.\nHiệu: $4x = 52$, suy ra $x = 13$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve((x+1)**2-(x-1)**2-52, x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B28-0001",
+    "lesson_id": "t7-b28",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Kết quả của phép chia $12x^3 : 4x$ là:",
+    "options": [
+      "$8x^2$",
+      "$3x^3$",
+      "$3x^2$",
+      "$3x^4$"
+    ],
+    "answer": 2,
+    "solution": "$12x^3 : 4x = (12 : 4) \\cdot (x^3 : x) = 3x^2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "12*x**3/(4*x)",
+      "options": [
+        "8*x**2",
+        "3*x**3",
+        "3*x**2",
+        "3*x**4"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B28-0002",
+    "lesson_id": "t7-b28",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Kết quả của phép chia $6x^4 : (-2x^3)$ là:",
+    "options": [
+      "$-3x$",
+      "$3x$",
+      "$-3x^7$",
+      "$-12x$"
+    ],
+    "answer": 0,
+    "solution": "$6 : (-2) = -3$; $x^4 : x^3 = x$. Vậy thương là $-3x$.",
+    "source": "ai",
+    "verify": {
+      "expr": "6*x**4/(-2*x**3)",
+      "options": [
+        "-3*x",
+        "3*x",
+        "-3*x**7",
+        "-12*x"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B28-0003",
+    "lesson_id": "t7-b28",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Khi chia đa thức $A$ cho đa thức $B$ (có bậc lớn hơn $0$) được thương $Q$ và dư $R$ thì:",
+    "options": [
+      "$R$ luôn bằng $0$",
+      "$R$ có bậc lớn hơn bậc của $B$",
+      "$R$ bằng $0$ hoặc có bậc nhỏ hơn bậc của $B$",
+      "$R$ có cùng bậc với $B$"
+    ],
+    "answer": 2,
+    "solution": "Khi chia đa thức $A$ cho đa thức $B$: đa thức dư $R$ phải bằng $0$ hoặc có bậc nhỏ hơn bậc của $B$, và $A = BQ + R$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B28-0004",
+    "lesson_id": "t7-b28",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép chia $(-5x^3 + 15x^2 + 18x) : (-5x)$ là:",
+    "options": [
+      "$x^2 + 3x + \\dfrac{18}{5}$",
+      "$x^2 - 3x + \\dfrac{18}{5}$",
+      "$-x^2 + 3x + \\dfrac{18}{5}$",
+      "$x^2 - 3x - \\dfrac{18}{5}$"
+    ],
+    "answer": 3,
+    "solution": "$-5x^3 : (-5x) = x^2$; $15x^2 : (-5x) = -3x$; $18x : (-5x) = -\\dfrac{18}{5}$.\nVậy thương là $x^2 - 3x - \\dfrac{18}{5}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "quo(-5*x**3+15*x**2+18*x, -5*x, x)",
+      "options": [
+        "x**2+3*x+Rational(18,5)",
+        "x**2-3*x+Rational(18,5)",
+        "-x**2+3*x+Rational(18,5)",
+        "x**2-3*x-Rational(18,5)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B28-0005",
+    "lesson_id": "t7-b28",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Kết quả của phép chia $(9x^2 - 4) : (3x + 2)$ là:",
+    "options": [
+      "$3x + 2$",
+      "$3x - 2$",
+      "$3x - 4$",
+      "$6x - 2$"
+    ],
+    "answer": 1,
+    "solution": "Đặt tính chia: $9x^2 : 3x = 3x$; $(9x^2 - 4) - 3x(3x + 2) = -6x - 4$; $-6x : 3x = -2$; $(-6x - 4) + 2(3x + 2) = 0$.\nVậy thương là $3x - 2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "quo(9*x**2-4, 3*x+2, x)",
+      "options": [
+        "3*x+2",
+        "3*x-2",
+        "3*x-4",
+        "6*x-2"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B28-0006",
+    "lesson_id": "t7-b28",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Thương của phép chia $(6x^3 - 2x^2 - 9x + 3) : (3x - 1)$ là:",
+    "options": [
+      "$2x^2 + 3$",
+      "$2x^2 - 3$",
+      "$2x^2 - 3x$",
+      "$2x^2 - x - 3$"
+    ],
+    "answer": 1,
+    "solution": "$6x^3 : 3x = 2x^2$; $(6x^3 - 2x^2 - 9x + 3) - 2x^2(3x - 1) = -9x + 3$; $-9x : 3x = -3$; $(-9x + 3) + 3(3x - 1) = 0$.\nVậy thương là $2x^2 - 3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "quo(6*x**3-2*x**2-9*x+3, 3*x-1, x)",
+      "options": [
+        "2*x**2+3",
+        "2*x**2-3",
+        "2*x**2-3*x",
+        "2*x**2-x-3"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B28-0007",
+    "lesson_id": "t7-b28",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm số dư trong phép chia đa thức $x^2 + 3x + 5$ cho đa thức $x + 1$.",
+    "options": null,
+    "answer": "3",
+    "solution": "$x^2 : x = x$; $(x^2 + 3x + 5) - x(x + 1) = 2x + 5$; $2x : x = 2$; $(2x + 5) - 2(x + 1) = 3$.\nVậy thương là $x + 2$, dư $3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "rem(x**2+3*x+5, x+1, x)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B28-0008",
+    "lesson_id": "t7-b28",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Chia đa thức $D = 5x^3 - 3x^2 - x + 7$ cho đa thức $E = x^2 + 1$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Thương là $5x - 3$",
+      "Dư là $-6x + 10$",
+      "Đây là phép chia hết",
+      "$D = E \\cdot (5x - 3) - 6x + 10$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "$5x^3 : x^2 = 5x$, dư thứ nhất $-3x^2 - 6x + 7$; $-3x^2 : x^2 = -3$, dư thứ hai $-6x + 10$ có bậc nhỏ hơn bậc của $E$ nên dừng lại.\na) Đúng.\nb) Đúng.\nc) Sai: dư khác $0$.\nd) Đúng: $D = E \\cdot Q + R$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(quo(5*x**3-3*x**2-x+7, x**2+1, x), 5*x-3)",
+        "Eq(rem(5*x**3-3*x**2-x+7, x**2+1, x), -6*x+10)",
+        "Eq(rem(5*x**3-3*x**2-x+7, x**2+1, x), 0)",
+        "Eq(5*x**3-3*x**2-x+7, (x**2+1)*(5*x-3)-6*x+10)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B28-0009",
+    "lesson_id": "t7-b28",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tính giá trị của biểu thức $(4x^4 - 6x^3) : (2x^2) + 3x$ tại $x = 5$.",
+    "options": null,
+    "answer": "50",
+    "solution": "$(4x^4 - 6x^3) : (2x^2) = 2x^2 - 3x$.\nBiểu thức bằng $2x^2 - 3x + 3x = 2x^2$. Tại $x = 5$: $2 \\cdot 25 = 50$.",
+    "source": "ai",
+    "verify": {
+      "expr": "((4*x**4-6*x**3)/(2*x**2)+3*x).subs(x,5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B28-0010",
+    "lesson_id": "t7-b28",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Đa thức $P$ thoả mãn $x^3 - 8 = (x - 2) \\cdot P$ là:",
+    "options": [
+      "$x^2 + 4$",
+      "$x^2 - 2x + 4$",
+      "$x^2 + 2x + 4$",
+      "$x^2 + 4x + 4$"
+    ],
+    "answer": 2,
+    "solution": "$P = (x^3 - 8) : (x - 2)$. Đặt tính chia: $x^3 : x = x^2$, dư $2x^2 - 8$; $2x^2 : x = 2x$, dư $4x - 8$; $4x : x = 4$, dư $0$.\nVậy $P = x^2 + 2x + 4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "quo(x**3-8, x-2, x)",
+      "options": [
+        "x**2+4",
+        "x**2-2*x+4",
+        "x**2+2*x+4",
+        "x**2+4*x+4"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B28-0011",
+    "lesson_id": "t7-b28",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tìm số $b$ sao cho đa thức $x^3 - 3x^2 + 4x - b$ chia hết cho đa thức $x - 3$.",
+    "options": null,
+    "answer": "12",
+    "solution": "$x^3 - 3x^2 + 4x - b = x^2(x - 3) + 4(x - 3) + 12 - b$ nên dư là $12 - b$.\nPhép chia hết khi $12 - b = 0$, tức là $b = 12$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve(rem(x**3-3*x**2+4*x-b, x-3, x), b)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B28-0012",
+    "lesson_id": "t7-b28",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Có bao nhiêu số nguyên $x$ để giá trị của $2x + 3$ chia hết cho giá trị của $x - 1$ (với $x \\ne 1$)?",
+    "options": null,
+    "answer": "4",
+    "solution": "Chia đa thức: $2x + 3 = 2(x - 1) + 5$.\n$2x + 3$ chia hết cho $x - 1$ khi $5$ chia hết cho $x - 1$, tức là $x - 1 \\in \\{1; -1; 5; -5\\}$.\n$x \\in \\{2; 0; 6; -4\\}$. Vậy có $4$ số.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*divisor_count(5)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]
