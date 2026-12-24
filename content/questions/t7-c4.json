@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "T7-B12-0001",
+    "lesson_id": "t7-b12",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Cho tam giác $ABC$ có $\\widehat{A} = 65^\\circ$, $\\widehat{B} = 45^\\circ$. Số đo góc $C$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "70",
+    "solution": "$\\widehat{A} + \\widehat{B} + \\widehat{C} = 180^\\circ$ nên $\\widehat{C} = 180^\\circ - 65^\\circ - 45^\\circ = 70^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-65-45"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B12-0002",
+    "lesson_id": "t7-b12",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Tổng ba góc trong một tam giác bằng:",
+    "options": [
+      "$90^\\circ$",
+      "$360^\\circ$",
+      "$180^\\circ$",
+      "$120^\\circ$"
+    ],
+    "answer": 2,
+    "solution": "Định lí: Tổng ba góc trong một tam giác bằng $180^\\circ$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B12-0003",
+    "lesson_id": "t7-b12",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Cho tam giác $MNP$ vuông tại $M$, $\\widehat{N} = 38^\\circ$. Số đo góc $P$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "52",
+    "solution": "Trong tam giác vuông, hai góc nhọn phụ nhau: $\\widehat{N} + \\widehat{P} = 90^\\circ$.\nSuy ra $\\widehat{P} = 90^\\circ - 38^\\circ = 52^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "90-38"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B12-0004",
+    "lesson_id": "t7-b12",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Tam giác $DEF$ vuông tại $E$. Cạnh huyền của tam giác là:",
+    "options": [
+      "$DF$",
+      "$DE$",
+      "$EF$",
+      "$DE$ và $EF$"
+    ],
+    "answer": 0,
+    "solution": "Trong tam giác vuông, cạnh đối diện với góc vuông là cạnh huyền. Góc vuông là góc $E$ nên cạnh huyền là $DF$; $DE$ và $EF$ là hai cạnh góc vuông.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B12-0005",
+    "lesson_id": "t7-b12",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Tam giác $ABC$ có $\\widehat{A} = 25^\\circ$, $\\widehat{B} = 50^\\circ$. Tam giác $ABC$ là:",
+    "options": [
+      "Tam giác nhọn",
+      "Tam giác tù",
+      "Tam giác vuông",
+      "Tam giác có ba góc bằng nhau"
+    ],
+    "answer": 1,
+    "solution": "$\\widehat{C} = 180^\\circ - 25^\\circ - 50^\\circ = 105^\\circ > 90^\\circ$.\nTam giác có một góc tù nên là tam giác tù.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "And(25 < 90, 50 < 90, 180-25-50 < 90)",
+        "180-25-50 > 90",
+        "Eq(180-25-50, 90)",
+        "Eq(25, 50)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B12-0006",
+    "lesson_id": "t7-b12",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$, tia $Cx$ là tia đối của tia $CB$. Biết $\\widehat{BAC} = 62^\\circ$, $\\widehat{ABC} = 53^\\circ$. Số đo góc $ACx$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "115",
+    "solution": "Góc $ACx$ là góc ngoài tại $C$ của tam giác $ABC$ nên $\\widehat{ACx} = \\widehat{BAC} + \\widehat{ABC} = 62^\\circ + 53^\\circ = 115^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-(180-62-53)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B12-0007",
+    "lesson_id": "t7-b12",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Bộ ba số đo nào sau đây là số đo ba góc của một tam giác?",
+    "options": [
+      "$50^\\circ;\\ 60^\\circ;\\ 80^\\circ$",
+      "$90^\\circ;\\ 45^\\circ;\\ 55^\\circ$",
+      "$30^\\circ;\\ 60^\\circ;\\ 80^\\circ$",
+      "$100^\\circ;\\ 45^\\circ;\\ 35^\\circ$"
+    ],
+    "answer": 3,
+    "solution": "Tổng ba góc trong một tam giác bằng $180^\\circ$. Chỉ có $100^\\circ + 45^\\circ + 35^\\circ = 180^\\circ$.\nCác tổng còn lại lần lượt là $190^\\circ$; $190^\\circ$; $170^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180",
+      "options": [
+        "50+60+80",
+        "90+45+55",
+        "30+60+80",
+        "100+45+35"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B12-0008",
+    "lesson_id": "t7-b12",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Một tam giác có thể có hai góc tù",
+      "Trong tam giác vuông, hai góc nhọn phụ nhau",
+      "Tam giác có hai góc bằng $42^\\circ$ và $48^\\circ$ là tam giác vuông",
+      "Mỗi góc ngoài của một tam giác bằng tổng hai góc trong không kề với nó"
+    ],
+    "answer": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "solution": "a) Sai: hai góc tù có tổng lớn hơn $180^\\circ$, trong khi tổng cả ba góc chỉ bằng $180^\\circ$.\nb) Đúng: tổng hai góc nhọn bằng $180^\\circ - 90^\\circ = 90^\\circ$.\nc) Đúng: góc còn lại bằng $180^\\circ - 42^\\circ - 48^\\circ = 90^\\circ$.\nd) Đúng: tính chất góc ngoài của tam giác.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        null,
+        "Eq(180-90, 90)",
+        "Eq(180-42-48, 90)",
+        null
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B12-0009",
+    "lesson_id": "t7-b12",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tam giác $ABC$ có $\\widehat{A} = 40^\\circ$ và $\\widehat{B} = \\widehat{C}$. Số đo góc $B$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "70",
+    "solution": "$\\widehat{B} + \\widehat{C} = 180^\\circ - 40^\\circ = 140^\\circ$.\nVì $\\widehat{B} = \\widehat{C}$ nên $\\widehat{B} = 140^\\circ : 2 = 70^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(180-40,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B12-0010",
+    "lesson_id": "t7-b12",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho tam giác $ABC$ có $\\widehat{BCA} = 50^\\circ$ và điểm $M$ nằm trên cạnh $BC$ ($M$ khác $B$ và $C$) sao cho $\\widehat{BAM} = 25^\\circ$, $\\widehat{AMC} = 70^\\circ$. Số đo góc $ABC$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "45",
+    "solution": "Góc $AMC$ là góc ngoài tại $M$ của tam giác $ABM$ nên $\\widehat{AMC} = \\widehat{ABM} + \\widehat{BAM}$.\nSuy ra $\\widehat{ABC} = \\widehat{ABM} = 70^\\circ - 25^\\circ = 45^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "70-25"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B12-0011",
+    "lesson_id": "t7-b12",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tam giác $ABC$ có $\\widehat{B} = 2 \\cdot \\widehat{A}$ và $\\widehat{C} = 3 \\cdot \\widehat{A}$. Số đo góc lớn nhất của tam giác bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "90",
+    "solution": "$\\widehat{A} + 2 \\cdot \\widehat{A} + 3 \\cdot \\widehat{A} = 6 \\cdot \\widehat{A} = 180^\\circ$ nên $\\widehat{A} = 30^\\circ$.\nGóc lớn nhất là $\\widehat{C} = 3 \\cdot 30^\\circ = 90^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "3*solve(x+2*x+3*x-180, x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B12-0012",
+    "lesson_id": "t7-b12",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho tam giác $ABC$ có $\\widehat{A} = 80^\\circ$. Các tia phân giác của góc $B$ và góc $C$ cắt nhau tại $I$. Số đo góc $BIC$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "130",
+    "solution": "$\\widehat{ABC} + \\widehat{ACB} = 180^\\circ - 80^\\circ = 100^\\circ$.\n$\\widehat{IBC} + \\widehat{ICB} = \\dfrac{1}{2}(\\widehat{ABC} + \\widehat{ACB}) = 50^\\circ$.\nTrong tam giác $BIC$: $\\widehat{BIC} = 180^\\circ - 50^\\circ = 130^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-Rational(180-80,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B13-0001",
+    "lesson_id": "t7-b13",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cho $\\Delta ABC = \\Delta MNP$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$BC = NP$",
+      "$AB = NP$",
+      "$\\widehat{A} = \\widehat{P}$",
+      "$\\widehat{B} = \\widehat{M}$"
+    ],
+    "answer": 0,
+    "solution": "$\\Delta ABC = \\Delta MNP$ nên các đỉnh tương ứng là $A$ và $M$, $B$ và $N$, $C$ và $P$. Do đó $BC = NP$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B13-0002",
+    "lesson_id": "t7-b13",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Cho $\\Delta ABC = \\Delta DEF$, biết $AC = 7$ cm. Độ dài cạnh $DF$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "7",
+    "solution": "Cạnh $DF$ tương ứng với cạnh $AC$ nên $DF = AC = 7$ cm.",
+    "source": "ai",
+    "verify": {
+      "expr": "7"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B13-0003",
+    "lesson_id": "t7-b13",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hai tam giác bằng nhau theo trường hợp cạnh - cạnh - cạnh khi:",
+    "options": [
+      "Ba góc của tam giác này bằng ba góc của tam giác kia",
+      "Hai cạnh của tam giác này bằng hai cạnh của tam giác kia",
+      "Một cạnh của tam giác này bằng một cạnh của tam giác kia",
+      "Ba cạnh của tam giác này bằng ba cạnh của tam giác kia"
+    ],
+    "answer": 3,
+    "solution": "Trường hợp c.c.c: nếu ba cạnh của tam giác này bằng ba cạnh của tam giác kia thì hai tam giác đó bằng nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B13-0004",
+    "lesson_id": "t7-b13",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho $\\Delta ABC = \\Delta DEF$, biết $\\widehat{A} = 55^\\circ$, $\\widehat{E} = 75^\\circ$. Số đo góc $F$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "50",
+    "solution": "$\\widehat{D} = \\widehat{A} = 55^\\circ$ (hai góc tương ứng).\n$\\widehat{F} = 180^\\circ - \\widehat{D} - \\widehat{E} = 180^\\circ - 55^\\circ - 75^\\circ = 50^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-55-75"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B13-0005",
+    "lesson_id": "t7-b13",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Hai tam giác $ABC$ và $HIK$ có $AB = KI$, $BC = IH$, $CA = HK$. Cách viết nào sau đây đúng?",
+    "options": [
+      "$\\Delta ABC = \\Delta HIK$",
+      "$\\Delta ABC = \\Delta KHI$",
+      "$\\Delta ABC = \\Delta KIH$",
+      "$\\Delta ABC = \\Delta IKH$"
+    ],
+    "answer": 2,
+    "solution": "$AB = KI$ và $BC = IH$: đỉnh $B$ (chung của $AB$, $BC$) tương ứng với đỉnh $I$ (chung của $KI$, $IH$).\nTừ đó $A$ tương ứng với $K$, $C$ tương ứng với $H$. Vậy $\\Delta ABC = \\Delta KIH$ (c.c.c).",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B13-0006",
+    "lesson_id": "t7-b13",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho bốn điểm $A$, $B$, $C$, $D$ sao cho $B$ và $D$ nằm khác phía nhau đối với đường thẳng $AC$, $AB = AD$, $BC = DC$. Hai tam giác nào sau đây bằng nhau?",
+    "options": [
+      "$\\Delta ABC = \\Delta ACD$",
+      "$\\Delta ABC = \\Delta ADC$",
+      "$\\Delta ABC = \\Delta CDA$",
+      "$\\Delta ABC = \\Delta DAC$"
+    ],
+    "answer": 1,
+    "solution": "Hai tam giác $ABC$ và $ADC$ có $AB = AD$, $BC = DC$, $AC$ là cạnh chung.\nVậy $\\Delta ABC = \\Delta ADC$ (c.c.c). Viết đúng thứ tự: $A$ ứng với $A$, $B$ ứng với $D$, $C$ ứng với $C$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B13-0007",
+    "lesson_id": "t7-b13",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho $\\Delta ABC = \\Delta MNP$, biết $AB = 5$ cm, $NP = 8$ cm, $\\widehat{C} = 30^\\circ$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$MN = 5$ cm",
+      "$BC = 8$ cm",
+      "$\\widehat{P} = 60^\\circ$",
+      "$\\widehat{M} + \\widehat{N} = 150^\\circ$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: $MN = AB = 5$ cm.\nb) Đúng: $BC = NP = 8$ cm.\nc) Sai: góc tương ứng với góc $C$ là góc $P$ nên $\\widehat{P} = \\widehat{C} = 30^\\circ$.\nd) Đúng: $\\widehat{M} + \\widehat{N} = 180^\\circ - \\widehat{P} = 150^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(5, 5)",
+        "Eq(8, 8)",
+        "Eq(30, 60)",
+        "Eq(180-30, 150)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B13-0008",
+    "lesson_id": "t7-b13",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho $\\Delta ABC = \\Delta DEF$, biết $AB = 4$ cm, $EF = 6$ cm và chu vi tam giác $ABC$ bằng $15$ cm. Độ dài cạnh $DF$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "5",
+    "solution": "$BC = EF = 6$ cm.\n$AC = 15 - 4 - 6 = 5$ (cm).\n$DF = AC = 5$ cm.",
+    "source": "ai",
+    "verify": {
+      "expr": "15-4-6"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B13-0009",
+    "lesson_id": "t7-b13",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho hai điểm $C$, $D$ nằm khác phía nhau đối với đường thẳng $AB$ sao cho $AC = AD$, $BC = BD$. Biết $\\widehat{BAC} = 35^\\circ$, $\\widehat{ABC} = 65^\\circ$. Số đo góc $ADB$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "80",
+    "solution": "Hai tam giác $ABC$ và $ABD$ có $AC = AD$, $BC = BD$, $AB$ là cạnh chung nên $\\Delta ABC = \\Delta ABD$ (c.c.c).\n$\\widehat{ACB} = 180^\\circ - 35^\\circ - 65^\\circ = 80^\\circ$.\n$\\widehat{ADB} = \\widehat{ACB} = 80^\\circ$ (hai góc tương ứng).",
+    "source": "ai",
+    "verify": {
+      "expr": "180-35-65"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B13-0010",
+    "lesson_id": "t7-b13",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho tứ giác $ABCD$ có đường chéo $BD$, $AB = CB$, $AD = CD$, $\\widehat{DAB} = 90^\\circ$, $\\widehat{BDC} = 35^\\circ$. Biết tia $BD$ nằm giữa hai tia $BA$ và $BC$. Số đo góc $ABC$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "110",
+    "solution": "$\\Delta ABD = \\Delta CBD$ (c.c.c) vì $AB = CB$, $AD = CD$, $BD$ là cạnh chung.\nSuy ra $\\widehat{ADB} = \\widehat{CDB} = 35^\\circ$ và $\\widehat{ABD} = \\widehat{CBD}$.\nTam giác $ABD$ vuông tại $A$ nên $\\widehat{ABD} = 90^\\circ - 35^\\circ = 55^\\circ$.\n$\\widehat{ABC} = 2 \\cdot 55^\\circ = 110^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "2*(90-35)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B13-0011",
+    "lesson_id": "t7-b13",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho tam giác $ABC$ có $AB = AC$, $\\widehat{BAC} = 50^\\circ$, $M$ là trung điểm của $BC$. Số đo góc $ABM$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "65",
+    "solution": "$\\Delta ABM = \\Delta ACM$ (c.c.c) vì $AB = AC$, $BM = CM$, $AM$ là cạnh chung.\nSuy ra $\\widehat{ABM} = \\widehat{ACM}$, tức là $\\widehat{ABC} = \\widehat{ACB}$.\n$\\widehat{ABC} + \\widehat{ACB} = 180^\\circ - 50^\\circ = 130^\\circ$ nên $\\widehat{ABM} = 65^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(180-50,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B14-0001",
+    "lesson_id": "t7-b14",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong tam giác $ABC$, góc xen giữa hai cạnh $BA$ và $BC$ là:",
+    "options": [
+      "Góc $A$",
+      "Góc $C$",
+      "Góc $B$",
+      "Góc $A$ và góc $C$"
+    ],
+    "answer": 2,
+    "solution": "Hai cạnh $BA$ và $BC$ có chung đỉnh $B$ nên góc xen giữa hai cạnh đó là góc $B$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B14-0002",
+    "lesson_id": "t7-b14",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hai góc kề cạnh $MN$ của tam giác $MNP$ là:",
+    "options": [
+      "Góc $M$ và góc $P$",
+      "Góc $N$ và góc $P$",
+      "Chỉ có góc $P$",
+      "Góc $M$ và góc $N$"
+    ],
+    "answer": 3,
+    "solution": "Hai góc kề một cạnh là hai góc có đỉnh là hai đầu mút của cạnh đó. Hai góc kề cạnh $MN$ là góc $M$ và góc $N$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B14-0003",
+    "lesson_id": "t7-b14",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hai tam giác $ABC$ và $DEF$ có $AB = DE$, $\\widehat{B} = \\widehat{E}$, $BC = EF$. Hai tam giác này bằng nhau theo trường hợp:",
+    "options": [
+      "Cạnh - góc - cạnh",
+      "Cạnh - cạnh - cạnh",
+      "Góc - cạnh - góc",
+      "Góc - góc - góc"
+    ],
+    "answer": 0,
+    "solution": "Góc $B$ xen giữa hai cạnh $AB$, $BC$; góc $E$ xen giữa hai cạnh $DE$, $EF$.\nVậy $\\Delta ABC = \\Delta DEF$ theo trường hợp cạnh - góc - cạnh.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B14-0004",
+    "lesson_id": "t7-b14",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Hai tam giác $ABC$ và $DEF$ có $AB = DE$, $\\widehat{A} = \\widehat{D}$. Cần thêm điều kiện nào để $\\Delta ABC = \\Delta DEF$ theo trường hợp cạnh - góc - cạnh?",
+    "options": [
+      "$BC = EF$",
+      "$AC = DF$",
+      "$\\widehat{B} = \\widehat{E}$",
+      "$\\widehat{C} = \\widehat{F}$"
+    ],
+    "answer": 1,
+    "solution": "Góc $A$ phải xen giữa hai cạnh bằng nhau. Góc $A$ xen giữa $AB$ và $AC$, góc $D$ xen giữa $DE$ và $DF$ nên cần thêm $AC = DF$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B14-0005",
+    "lesson_id": "t7-b14",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Hai tam giác $ABC$ và $DEF$ có $BC = EF$, $\\widehat{B} = \\widehat{E}$. Cần thêm điều kiện nào để $\\Delta ABC = \\Delta DEF$ theo trường hợp góc - cạnh - góc?",
+    "options": [
+      "$AB = DE$",
+      "$\\widehat{C} = \\widehat{F}$",
+      "$AC = DF$",
+      "$\\widehat{C} = \\widehat{D}$"
+    ],
+    "answer": 1,
+    "solution": "Hai góc kề cạnh $BC$ là góc $B$ và góc $C$; hai góc kề cạnh $EF$ là góc $E$ và góc $F$.\nĐã có $\\widehat{B} = \\widehat{E}$ nên cần thêm $\\widehat{C} = \\widehat{F}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B14-0006",
+    "lesson_id": "t7-b14",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Hai đoạn thẳng $AC$ và $BD$ cắt nhau tại $O$ sao cho $OA = OC$, $OB = OD$ ($A$, $B$, $C$, $D$ không thẳng hàng). Khẳng định nào sau đây đúng?",
+    "options": [
+      "$\\Delta OAB = \\Delta OCD$ (c.g.c)",
+      "$\\Delta OAB = \\Delta ODC$ (c.g.c)",
+      "$\\Delta OAB = \\Delta OBC$ (c.g.c)",
+      "$\\Delta OAB = \\Delta CDO$ (c.g.c)"
+    ],
+    "answer": 0,
+    "solution": "Hai tam giác $OAB$ và $OCD$ có $OA = OC$, $\\widehat{AOB} = \\widehat{COD}$ (hai góc đối đỉnh), $OB = OD$.\nVậy $\\Delta OAB = \\Delta OCD$ (c.g.c).",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B14-0007",
+    "lesson_id": "t7-b14",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho hai tam giác $ABC$ và $DEF$ có $AB = DE$, $AC = DF$, $\\widehat{BAC} = \\widehat{EDF}$ và $BC = 9$ cm. Độ dài cạnh $EF$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "9",
+    "solution": "$\\Delta ABC = \\Delta DEF$ (c.g.c) nên $EF = BC = 9$ cm (hai cạnh tương ứng).",
+    "source": "ai",
+    "verify": {
+      "expr": "9"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B14-0008",
+    "lesson_id": "t7-b14",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho tia $Oz$ là tia phân giác của góc nhọn $xOy$. Trên tia $Ox$ lấy điểm $A$, trên tia $Oy$ lấy điểm $B$ sao cho $OA = OB$ ($A$, $B$ khác $O$). Lấy điểm $M$ trên tia $Oz$, $M$ khác $O$ và không nằm trên đường thẳng $AB$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$\\Delta OAM = \\Delta OBM$ (c.g.c)",
+      "$MA = MB$",
+      "$\\widehat{OAM} = \\widehat{OBM}$",
+      "$\\widehat{OMA} = \\widehat{OBM}$ với mọi vị trí của $M$"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $OA = OB$, $\\widehat{AOM} = \\widehat{BOM}$, $OM$ là cạnh chung.\nb) Đúng: hai cạnh tương ứng.\nc) Đúng: hai góc tương ứng.\nd) Sai: góc tương ứng với $\\widehat{OMA}$ là $\\widehat{OMB}$. Hai góc $OMA$ và $OBM$ nói chung không bằng nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B14-0009",
+    "lesson_id": "t7-b14",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho hai tam giác $ABC$ và $DEF$ có $AB = DE$, $AC = DF$, $\\widehat{BAC} = \\widehat{EDF} = 70^\\circ$, $\\widehat{ABC} = 45^\\circ$. Số đo góc $EFD$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "65",
+    "solution": "$\\Delta ABC = \\Delta DEF$ (c.g.c) nên $\\widehat{EFD} = \\widehat{BCA}$.\n$\\widehat{BCA} = 180^\\circ - 70^\\circ - 45^\\circ = 65^\\circ$. Vậy $\\widehat{EFD} = 65^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-70-45"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B14-0010",
+    "lesson_id": "t7-b14",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho hai tam giác $ABC$ và $MNP$ có $AB = MN$, $\\widehat{A} = \\widehat{M} = 60^\\circ$, $\\widehat{C} = \\widehat{P} = 50^\\circ$ và $BC = 7{,}5$ cm. Độ dài cạnh $NP$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "7,5",
+    "solution": "$\\widehat{B} = 180^\\circ - 60^\\circ - 50^\\circ = 70^\\circ$; $\\widehat{N} = 180^\\circ - 60^\\circ - 50^\\circ = 70^\\circ$ nên $\\widehat{B} = \\widehat{N}$.\n$\\Delta ABC = \\Delta MNP$ (g.c.g) vì $\\widehat{A} = \\widehat{M}$, $AB = MN$, $\\widehat{B} = \\widehat{N}$.\nVậy $NP = BC = 7{,}5$ cm.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('7.5')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B14-0011",
+    "lesson_id": "t7-b14",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Muốn đo khoảng cách giữa hai điểm $A$ và $B$ ở hai bên bờ một cái ao, người ta chọn điểm $O$ không thẳng hàng với $A$, $B$; trên tia đối của tia $OA$ lấy điểm $C$ sao cho $OC = OA$, trên tia đối của tia $OB$ lấy điểm $D$ sao cho $OD = OB$. Để biết khoảng cách $AB$, chỉ cần đo đoạn thẳng nào?",
+    "options": [
+      "$AD$",
+      "$BC$",
+      "$CD$",
+      "$AC$"
+    ],
+    "answer": 2,
+    "solution": "$\\Delta OAB = \\Delta OCD$ (c.g.c) vì $OA = OC$, $\\widehat{AOB} = \\widehat{COD}$ (đối đỉnh), $OB = OD$.\nSuy ra $AB = CD$. Vậy chỉ cần đo đoạn thẳng $CD$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B14-0012",
+    "lesson_id": "t7-b14",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho tam giác $ABC$, $M$ là trung điểm của $BC$. Trên tia đối của tia $MA$ lấy điểm $D$ sao cho $MD = MA$. Biết $\\widehat{BAC} = 75^\\circ$. Số đo góc $ACD$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "105",
+    "solution": "$\\Delta MAB = \\Delta MDC$ (c.g.c) vì $MA = MD$, $\\widehat{AMB} = \\widehat{DMC}$ (đối đỉnh), $MB = MC$.\nSuy ra $\\widehat{MAB} = \\widehat{MDC}$. Hai góc này ở vị trí so le trong nên $AB \\parallel CD$.\nHai góc $BAC$ và $ACD$ là hai góc trong cùng phía nên $\\widehat{ACD} = 180^\\circ - 75^\\circ = 105^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-75"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B15-0001",
+    "lesson_id": "t7-b15",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cho tam giác $ABC$ vuông tại $A$ và tam giác $DEF$ vuông tại $D$. Biết $AB = DE$, $AC = DF$. Hai tam giác vuông này bằng nhau theo trường hợp:",
+    "options": [
+      "Cạnh huyền - góc nhọn",
+      "Cạnh huyền - cạnh góc vuông",
+      "Cạnh góc vuông - góc nhọn kề cạnh ấy",
+      "Hai cạnh góc vuông"
+    ],
+    "answer": 3,
+    "solution": "$AB$, $AC$ là hai cạnh góc vuông của tam giác $ABC$; $DE$, $DF$ là hai cạnh góc vuông của tam giác $DEF$. Vậy hai tam giác bằng nhau theo trường hợp hai cạnh góc vuông.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B15-0002",
+    "lesson_id": "t7-b15",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cho tam giác $ABC$ vuông tại $A$ và tam giác $DEF$ vuông tại $D$. Biết $BC = EF$, $\\widehat{B} = \\widehat{E}$. Hai tam giác vuông này bằng nhau theo trường hợp:",
+    "options": [
+      "Hai cạnh góc vuông",
+      "Cạnh góc vuông - góc nhọn kề cạnh ấy",
+      "Cạnh huyền - cạnh góc vuông",
+      "Cạnh huyền - góc nhọn"
+    ],
+    "answer": 3,
+    "solution": "$BC$ và $EF$ là hai cạnh huyền, góc $B$ và góc $E$ là hai góc nhọn. Vậy hai tam giác bằng nhau theo trường hợp cạnh huyền - góc nhọn.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B15-0003",
+    "lesson_id": "t7-b15",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Nếu cạnh huyền và một cạnh góc vuông của tam giác vuông này bằng cạnh huyền và một cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó:",
+    "options": [
+      "Có diện tích khác nhau",
+      "Bằng nhau",
+      "Có chu vi khác nhau",
+      "Chưa đủ điều kiện để kết luận bằng nhau"
+    ],
+    "answer": 1,
+    "solution": "Đây là trường hợp bằng nhau đặc biệt của tam giác vuông: cạnh huyền - cạnh góc vuông.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B15-0004",
+    "lesson_id": "t7-b15",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$ vuông tại $A$ và tam giác $DEF$ vuông tại $D$. Biết $BC = EF$. Cần thêm điều kiện nào để $\\Delta ABC = \\Delta DEF$ theo trường hợp cạnh huyền - cạnh góc vuông?",
+    "options": [
+      "$AB = DE$",
+      "$\\widehat{B} = \\widehat{E}$",
+      "$\\widehat{C} = \\widehat{F}$",
+      "$AB = DF$"
+    ],
+    "answer": 0,
+    "solution": "Đã có hai cạnh huyền $BC = EF$. Với cách viết $\\Delta ABC = \\Delta DEF$, cạnh $AB$ tương ứng với cạnh $DE$ nên cần thêm $AB = DE$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B15-0005",
+    "lesson_id": "t7-b15",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$ vuông tại $A$ và tam giác $DEF$ vuông tại $D$. Biết $AC = DF$. Cần thêm điều kiện nào để $\\Delta ABC = \\Delta DEF$ theo trường hợp cạnh góc vuông - góc nhọn kề cạnh ấy?",
+    "options": [
+      "$\\widehat{B} = \\widehat{E}$",
+      "$BC = EF$",
+      "$\\widehat{C} = \\widehat{F}$",
+      "$AB = DE$"
+    ],
+    "answer": 2,
+    "solution": "Góc nhọn kề cạnh góc vuông $AC$ là góc $C$; góc nhọn kề cạnh góc vuông $DF$ là góc $F$. Vậy cần thêm $\\widehat{C} = \\widehat{F}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B15-0006",
+    "lesson_id": "t7-b15",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho $Oz$ là tia phân giác của góc nhọn $xOy$. Lấy điểm $M$ trên tia $Oz$ ($M$ khác $O$), điểm $A$ trên tia $Ox$, điểm $B$ trên tia $Oy$ sao cho $MA \\perp Ox$, $MB \\perp Oy$. Hai tam giác vuông $OMA$ và $OMB$ bằng nhau theo trường hợp nào?",
+    "options": [
+      "Hai cạnh góc vuông",
+      "Cạnh huyền - góc nhọn",
+      "Cạnh huyền - cạnh góc vuông",
+      "Không bằng nhau"
+    ],
+    "answer": 1,
+    "solution": "Tam giác $OMA$ vuông tại $A$, tam giác $OMB$ vuông tại $B$ có $OM$ là cạnh huyền chung và $\\widehat{AOM} = \\widehat{BOM}$ (vì $Oz$ là tia phân giác).\nVậy $\\Delta OMA = \\Delta OMB$ (cạnh huyền - góc nhọn).",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B15-0007",
+    "lesson_id": "t7-b15",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$ vuông tại $B$ và tam giác $ADC$ vuông tại $D$, $B$ và $D$ nằm khác phía nhau đối với đường thẳng $AC$, $AB = AD$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$\\Delta ABC = \\Delta ADC$ (cạnh huyền - cạnh góc vuông)",
+      "$BC = DC$",
+      "$AC$ là tia phân giác của góc $BAD$",
+      "$\\widehat{BAC} = \\widehat{DCA}$ luôn đúng"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $AC$ là cạnh huyền chung, $AB = AD$.\nb) Đúng: hai cạnh tương ứng.\nc) Đúng: $\\widehat{BAC} = \\widehat{DAC}$ (hai góc tương ứng) và tia $AC$ nằm giữa hai tia $AB$, $AD$.\nd) Sai: góc tương ứng với góc $BAC$ là góc $DAC$. Hai góc $DAC$ và $DCA$ phụ nhau, nói chung không bằng nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B15-0008",
+    "lesson_id": "t7-b15",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$ vuông tại $A$ và tam giác $DEF$ vuông tại $D$. Biết $BC = EF$, $AB = DE$ và $\\widehat{C} = 32^\\circ$. Số đo góc $E$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "58",
+    "solution": "$\\Delta ABC = \\Delta DEF$ (cạnh huyền - cạnh góc vuông) nên $\\widehat{E} = \\widehat{B}$.\n$\\widehat{B} = 90^\\circ - \\widehat{C} = 90^\\circ - 32^\\circ = 58^\\circ$. Vậy $\\widehat{E} = 58^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "90-32"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B15-0009",
+    "lesson_id": "t7-b15",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Hai chiếc thang dài như nhau được dựa vào một bức tường thẳng đứng, đầu trên của hai thang ở cùng độ cao so với mặt đất nằm ngang. Chân thang thứ nhất cách tường $1{,}2$ m. Chân thang thứ hai cách tường bao nhiêu mét?",
+    "options": null,
+    "answer": "1,2",
+    "solution": "Mỗi chiếc thang cùng với tường và mặt đất tạo thành một tam giác vuông, chiếc thang là cạnh huyền.\nHai tam giác vuông có cạnh huyền bằng nhau và một cạnh góc vuông (độ cao) bằng nhau nên bằng nhau.\nSuy ra khoảng cách từ chân thang đến tường bằng nhau. Vậy chân thang thứ hai cách tường $1{,}2$ m.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('1.2')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B15-0010",
+    "lesson_id": "t7-b15",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Cho hình chữ nhật $ABCD$, $M$ là trung điểm của cạnh $BC$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$\\Delta ABM = \\Delta DCM$",
+      "$\\Delta ABM = \\Delta CDM$",
+      "$\\Delta ABM = \\Delta MCD$",
+      "$\\Delta ABM = \\Delta DMC$"
+    ],
+    "answer": 0,
+    "solution": "Tam giác $ABM$ vuông tại $B$, tam giác $DCM$ vuông tại $C$ có $AB = DC$ (hai cạnh đối của hình chữ nhật), $BM = CM$.\nVậy $\\Delta ABM = \\Delta DCM$ (hai cạnh góc vuông), viết đúng thứ tự $A$ ứng với $D$, $B$ ứng với $C$, $M$ ứng với $M$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B15-0011",
+    "lesson_id": "t7-b15",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho tam giác $ABC$ vuông tại $A$ có $AB = 6$ cm, $BC = 10$ cm, $AC = 8$ cm. Tia phân giác của góc $B$ cắt $AC$ tại $D$. Kẻ $DE$ vuông góc với $BC$ ($E$ thuộc $BC$). Chu vi tam giác $DEC$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "12",
+    "solution": "$\\Delta ABD = \\Delta EBD$ (cạnh huyền $BD$ chung, $\\widehat{ABD} = \\widehat{EBD}$) nên $DE = DA$, $BE = BA = 6$ cm.\n$EC = BC - BE = 10 - 6 = 4$ (cm).\nChu vi tam giác $DEC$: $DE + DC + EC = (DA + DC) + EC = AC + EC = 8 + 4 = 12$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "8+(10-6)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0001",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Tam giác $ABC$ cân tại $A$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$AB = BC$",
+      "$\\widehat{A} = \\widehat{B}$",
+      "$AC = BC$",
+      "$\\widehat{B} = \\widehat{C}$"
+    ],
+    "answer": 3,
+    "solution": "Tam giác $ABC$ cân tại $A$ có $AB = AC$ và hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0002",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Đường trung trực của một đoạn thẳng là đường thẳng:",
+    "options": [
+      "Đi qua trung điểm của đoạn thẳng đó",
+      "Vuông góc với đoạn thẳng đó",
+      "Vuông góc với đoạn thẳng đó tại trung điểm của nó",
+      "Đi qua một đầu mút và vuông góc với đoạn thẳng đó"
+    ],
+    "answer": 2,
+    "solution": "Đường thẳng vuông góc với một đoạn thẳng tại trung điểm của nó được gọi là đường trung trực của đoạn thẳng đó.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0003",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Điểm $M$ nằm trên đường trung trực của đoạn thẳng $AB$, biết $MA = 6{,}5$ cm. Độ dài đoạn thẳng $MB$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "6,5",
+    "solution": "Điểm nằm trên đường trung trực của một đoạn thẳng thì cách đều hai mút của đoạn thẳng đó. Vậy $MB = MA = 6{,}5$ cm.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('6.5')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0004",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Mỗi góc của tam giác đều bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "60",
+    "solution": "Tam giác đều có ba góc bằng nhau, tổng bằng $180^\\circ$ nên mỗi góc bằng $180^\\circ : 3 = 60^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(180,3)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0005",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tam giác $ABC$ cân tại $A$ có $\\widehat{B} = 52^\\circ$. Số đo góc $A$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "76",
+    "solution": "$\\widehat{C} = \\widehat{B} = 52^\\circ$.\n$\\widehat{A} = 180^\\circ - 2 \\cdot 52^\\circ = 76^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-2*52"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0006",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tam giác $MNP$ cân tại $M$ có $\\widehat{M} = 98^\\circ$. Số đo góc $N$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "41",
+    "solution": "$\\widehat{N} = \\widehat{P}$ nên $\\widehat{N} = (180^\\circ - 98^\\circ) : 2 = 41^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(180-98,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0007",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Tam giác có hai góc bằng nhau là tam giác cân",
+      "Tam giác cân có một góc bằng $60^\\circ$ là tam giác đều",
+      "Tam giác vuông có một góc nhọn bằng $45^\\circ$ là tam giác vuông cân",
+      "Điểm cách đều hai mút của một đoạn thẳng thì chưa chắc nằm trên đường trung trực của đoạn thẳng đó"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: tính chất của tam giác cân.\nb) Đúng: khi đó cả ba góc đều bằng $60^\\circ$ nên ba cạnh bằng nhau.\nc) Đúng: góc nhọn còn lại bằng $90^\\circ - 45^\\circ = 45^\\circ$ nên tam giác vuông có hai góc bằng nhau.\nd) Sai: đường trung trực của một đoạn thẳng là tập hợp tất cả các điểm cách đều hai mút của đoạn thẳng đó.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0008",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Tam giác nào sau đây là tam giác cân?",
+    "options": [
+      "Tam giác có hai góc bằng $40^\\circ$ và $100^\\circ$",
+      "Tam giác có hai góc bằng $50^\\circ$ và $60^\\circ$",
+      "Tam giác có hai góc bằng $30^\\circ$ và $90^\\circ$",
+      "Tam giác có hai góc bằng $35^\\circ$ và $75^\\circ$"
+    ],
+    "answer": 0,
+    "solution": "Góc còn lại của mỗi tam giác lần lượt là: $70^\\circ$; $40^\\circ$; $60^\\circ$; $70^\\circ$.\nChỉ có tam giác với các góc $40^\\circ; 100^\\circ; 40^\\circ$ có hai góc bằng nhau nên là tam giác cân.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "Or(Eq(40,100), Eq(180-40-100,40), Eq(180-40-100,100))",
+        "Or(Eq(50,60), Eq(180-50-60,50), Eq(180-50-60,60))",
+        "Or(Eq(30,90), Eq(180-30-90,30), Eq(180-30-90,90))",
+        "Or(Eq(35,75), Eq(180-35-75,35), Eq(180-35-75,75))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0009",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$ cân tại $A$, $M$ là trung điểm của $BC$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$\\Delta ABM = \\Delta ACM$",
+      "$AM \\perp BC$",
+      "$AM$ là tia phân giác của góc $BAC$",
+      "Tam giác $ABM$ luôn là tam giác cân"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $AB = AC$, $BM = CM$, $AM$ là cạnh chung (c.c.c).\nb) Đúng: $\\widehat{AMB} = \\widehat{AMC}$ và $\\widehat{AMB} + \\widehat{AMC} = 180^\\circ$ nên mỗi góc bằng $90^\\circ$.\nc) Đúng: $\\widehat{BAM} = \\widehat{CAM}$ (hai góc tương ứng).\nd) Sai: tam giác $ABM$ vuông tại $M$, chỉ cân khi $\\widehat{B} = 45^\\circ$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0010",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một tam giác cân có một góc bằng $110^\\circ$. Số đo mỗi góc ở đáy bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "35",
+    "solution": "Nếu góc $110^\\circ$ là góc ở đáy thì tổng hai góc ở đáy là $220^\\circ > 180^\\circ$ (vô lí). Vậy góc $110^\\circ$ là góc ở đỉnh.\nMỗi góc ở đáy bằng $(180^\\circ - 110^\\circ) : 2 = 35^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(180-110,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0011",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho tam giác $ABC$ có $AB = 5$ cm, $AC = 8$ cm. Đường trung trực của đoạn thẳng $BC$ cắt cạnh $AC$ tại $D$. Chu vi tam giác $ABD$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "13",
+    "solution": "$D$ nằm trên đường trung trực của $BC$ nên $DB = DC$.\nChu vi tam giác $ABD$: $AB + AD + DB = AB + AD + DC = AB + AC = 5 + 8 = 13$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "5+8"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0012",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho tam giác $ABC$ cân tại $A$ có $\\widehat{A} = 40^\\circ$. Trên cạnh $AC$ lấy điểm $D$ sao cho $DA = DB$. Số đo góc $DBC$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "30",
+    "solution": "$\\widehat{ABC} = (180^\\circ - 40^\\circ) : 2 = 70^\\circ$.\nTam giác $DAB$ cân tại $D$ nên $\\widehat{ABD} = \\widehat{BAD} = 40^\\circ$.\n$\\widehat{DBC} = \\widehat{ABC} - \\widehat{ABD} = 70^\\circ - 40^\\circ = 30^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(180-40,2)-40"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0013",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho tam giác $MBC$ vuông tại $M$ có $\\widehat{B} = 60^\\circ$, $BC = 12$ cm. Trên tia đối của tia $MB$ lấy điểm $A$ sao cho $MA = MB$. Độ dài đoạn thẳng $MB$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "6",
+    "solution": "$CM$ vuông góc với $AB$ tại trung điểm $M$ của $AB$ nên $CA = CB$, tam giác $ABC$ cân tại $C$.\nTam giác cân $ABC$ có $\\widehat{B} = 60^\\circ$ nên là tam giác đều, suy ra $AB = BC = 12$ cm.\n$MB = AB : 2 = 6$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(12,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B16-0014",
+    "lesson_id": "t7-b16",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho tam giác $ABC$ có $AB = AC$. Trên cạnh $AC$ lấy điểm $D$ ($D$ khác $A$ và $C$) sao cho $BD = BC = AD$. Số đo góc $BAC$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "36",
+    "solution": "Đặt $\\widehat{BAC} = x$. Tam giác $DAB$ cân tại $D$ nên $\\widehat{ABD} = x$.\nGóc $BDC$ là góc ngoài của tam giác $ABD$ nên $\\widehat{BDC} = 2x$. Tam giác $BDC$ cân tại $B$ nên $\\widehat{BCD} = 2x$.\nTam giác $ABC$ cân tại $A$ nên $\\widehat{ABC} = \\widehat{ACB} = 2x$.\n$x + 2x + 2x = 180^\\circ$, suy ra $x = 36^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve(x+2*x+2*x-180, x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]
