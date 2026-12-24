@@ -1,0 +1,558 @@
+[
+  {
+    "id": "T7-B36-0001",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Hình hộp chữ nhật có bao nhiêu cạnh?",
+    "options": null,
+    "answer": "12",
+    "solution": "Hình hộp chữ nhật có $6$ mặt, $8$ đỉnh, $12$ cạnh và $4$ đường chéo.",
+    "source": "ai",
+    "verify": {
+      "expr": "12"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B36-0002",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hình hộp chữ nhật có chiều dài đáy $a$, chiều rộng đáy $b$ và chiều cao $c$. Diện tích xung quanh của hình hộp là:",
+    "options": [
+      "$(a + b)c$",
+      "$abc$",
+      "$2(a + b)c$",
+      "$2(ab + bc + ca)$"
+    ],
+    "answer": 2,
+    "solution": "Diện tích xung quanh bằng chu vi đáy nhân với chiều cao: $2(a + b)c$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B36-0003",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính thể tích (đơn vị: cm³) của hình lập phương có cạnh $4$ cm.",
+    "options": null,
+    "answer": "64",
+    "solution": "$V = a^3 = 4^3 = 64$ (cm³).",
+    "source": "ai",
+    "verify": {
+      "expr": "4**3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B36-0004",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Khẳng định nào sau đây sai?",
+    "options": [
+      "Hình hộp chữ nhật có $6$ đỉnh",
+      "Hình lập phương có $6$ mặt là hình vuông",
+      "Các cạnh bên của hình hộp chữ nhật bằng nhau",
+      "Hình hộp chữ nhật có $4$ đường chéo"
+    ],
+    "answer": 0,
+    "solution": "Hình hộp chữ nhật có $8$ đỉnh nên khẳng định “có $6$ đỉnh” là sai. Các khẳng định còn lại đúng.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B36-0005",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một hình hộp chữ nhật có chiều dài đáy $9$ cm, chiều rộng đáy $6$ cm, chiều cao $5$ cm. Tính diện tích xung quanh (đơn vị: cm²) của hình hộp.",
+    "options": null,
+    "answer": "150",
+    "solution": "$S_{xq} = 2 \\cdot (9 + 6) \\cdot 5 = 150$ (cm²).",
+    "source": "ai",
+    "verify": {
+      "expr": "2*(9+6)*5"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B36-0006",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một thùng giữ nhiệt có lòng trong dạng hình hộp chữ nhật với chiều dài $40$ cm, chiều rộng $30$ cm, chiều cao $25$ cm. Dung tích của thùng bằng bao nhiêu lít (biết $1$ lít $= 1$ dm³)?",
+    "options": null,
+    "answer": "30",
+    "solution": "Đổi: $40$ cm $= 4$ dm; $30$ cm $= 3$ dm; $25$ cm $= 2{,}5$ dm.\n$V = 4 \\cdot 3 \\cdot 2{,}5 = 30$ (dm³) $= 30$ (lít).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(40*30*25,1000)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B36-0007",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Một hình lập phương có diện tích xung quanh bằng $100$ cm². Thể tích của hình lập phương đó là:",
+    "options": [
+      "$1\\,000$ cm³",
+      "$125$ cm³",
+      "$25$ cm³",
+      "$100$ cm³"
+    ],
+    "answer": 1,
+    "solution": "$4a^2 = 100$ nên $a^2 = 25$, suy ra $a = 5$ (cm).\n$V = 5^3 = 125$ (cm³).",
+    "source": "ai",
+    "verify": {
+      "expr": "sqrt(Rational(100,4))**3",
+      "options": [
+        "1000",
+        "125",
+        "25",
+        "100"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B36-0008",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB = 5$ cm, $AD = 3$ cm, $AA' = 4$ cm. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$CC' = 4$ cm",
+      "$AC'$ là một đường chéo của hình hộp",
+      "Thể tích của hình hộp bằng $60$ cm³",
+      "Diện tích xung quanh của hình hộp (với đáy $ABCD$) bằng $32$ cm²"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: các cạnh bên bằng nhau nên $CC' = AA' = 4$ cm.\nb) Đúng: bốn đường chéo là $AC'$, $BD'$, $CA'$, $DB'$.\nc) Đúng: $5 \\cdot 3 \\cdot 4 = 60$ (cm³).\nd) Sai: $2 \\cdot (5 + 3) \\cdot 4 = 64$ (cm²).",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(4, 4)",
+        null,
+        "Eq(5*3*4, 60)",
+        "Eq(2*(5+3)*4, 32)"
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B36-0009",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Bác Tú sơn bốn mặt ngoài xung quanh thành của một bể nước dạng hình hộp chữ nhật có chiều dài $4$ m, chiều rộng $2$ m, chiều cao $1{,}5$ m với giá $20$ nghìn đồng mỗi mét vuông. Bác Tú phải trả bao nhiêu nghìn đồng?",
+    "options": null,
+    "answer": "360",
+    "solution": "Diện tích cần sơn: $2 \\cdot (4 + 2) \\cdot 1{,}5 = 18$ (m²).\nChi phí: $18 \\cdot 20 = 360$ (nghìn đồng).",
+    "source": "ai",
+    "verify": {
+      "expr": "2*(4+2)*Rational('1.5')*20"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B36-0010",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một chiếc hộp hình lập phương cạnh $20$ cm không có nắp, đáy và các mặt xung quanh được bọc vải ở mặt ngoài. Diện tích vải cần dùng là bao nhiêu xentimét vuông (coi mép vải không đáng kể)?",
+    "options": null,
+    "answer": "2000",
+    "solution": "Diện tích xung quanh: $4 \\cdot 20^2 = 1\\,600$ (cm²). Diện tích đáy: $20^2 = 400$ (cm²).\nDiện tích vải: $1\\,600 + 400 = 2\\,000$ (cm²).",
+    "source": "ai",
+    "verify": {
+      "expr": "4*20**2+20**2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B36-0011",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một bể nước dạng hình hộp chữ nhật có chiều dài $2$ m. Khi đổ vào bể (lúc đầu không có nước) $90$ thùng nước, mỗi thùng $20$ lít, thì mực nước cao $0{,}6$ m. Chiều rộng của bể bằng bao nhiêu mét?",
+    "options": null,
+    "answer": "1,5",
+    "solution": "Thể tích nước: $90 \\cdot 20 = 1\\,800$ (lít) $= 1{,}8$ (m³).\nChiều rộng của bể: $1{,}8 : (2 \\cdot 0{,}6) = 1{,}5$ (m).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(90*20,1000)/(2*Rational('0.6'))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B36-0012",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Một thùng hình lập phương cạnh $5$ dm chứa nước, độ sâu của nước là $3$ dm. Người ta thả vào thùng $20$ viên gạch dạng hình hộp chữ nhật kích thước $2$ dm, $1$ dm, $0{,}5$ dm. Biết toàn bộ gạch ngập trong nước và gạch hút nước không đáng kể. Mực nước sau khi thả gạch cách miệng thùng bao nhiêu đề-xi-mét?",
+    "options": null,
+    "answer": "1,2",
+    "solution": "Thể tích gạch: $20 \\cdot (2 \\cdot 1 \\cdot 0{,}5) = 20$ (dm³).\nMực nước dâng thêm: $20 : (5 \\cdot 5) = 0{,}8$ (dm).\nKhoảng cách đến miệng thùng: $5 - (3 + 0{,}8) = 1{,}2$ (dm).",
+    "source": "ai",
+    "verify": {
+      "expr": "5-3-20*2*1*Rational('0.5')/25"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B36-0013",
+    "lesson_id": "t7-b36",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Một khối lập phương cạnh $4$ cm được sơn đỏ tất cả các mặt rồi cắt thành các khối lập phương nhỏ cạnh $1$ cm. Có bao nhiêu khối nhỏ không có mặt nào được sơn đỏ?",
+    "options": null,
+    "answer": "8",
+    "solution": "Các khối nhỏ không được sơn nằm hoàn toàn bên trong, tạo thành khối lập phương cạnh $4 - 2 = 2$ (cm).\nSố khối: $2^3 = 8$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(4-2)**3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0001",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Các mặt bên của hình lăng trụ đứng tam giác là:",
+    "options": [
+      "Hình tam giác",
+      "Hình thang cân",
+      "Hình tròn",
+      "Hình chữ nhật"
+    ],
+    "answer": 3,
+    "solution": "Trong hình lăng trụ đứng, các mặt bên là những hình chữ nhật.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0002",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Hình lăng trụ đứng tam giác có bao nhiêu mặt (kể cả mặt đáy)?",
+    "options": null,
+    "answer": "5",
+    "solution": "Hình lăng trụ đứng tam giác có $2$ mặt đáy và $3$ mặt bên, tất cả $5$ mặt.",
+    "source": "ai",
+    "verify": {
+      "expr": "2+3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0003",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hình lăng trụ đứng có chu vi đáy $C$, diện tích đáy $S$ và chiều cao $h$. Thể tích của hình lăng trụ là:",
+    "options": [
+      "$S \\cdot h$",
+      "$C \\cdot h$",
+      "$\\dfrac{1}{2} S \\cdot h$",
+      "$2S + C \\cdot h$"
+    ],
+    "answer": 0,
+    "solution": "Thể tích của hình lăng trụ đứng bằng tích của diện tích đáy và chiều cao: $V = S \\cdot h$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0004",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cho hình lăng trụ đứng tam giác $ABC.A'B'C'$. Các cạnh bên của hình lăng trụ là:",
+    "options": [
+      "$AB$, $BC$, $CA$",
+      "$A'B'$, $B'C'$, $C'A'$",
+      "$AB'$, $BC'$, $CA'$",
+      "$AA'$, $BB'$, $CC'$"
+    ],
+    "answer": 3,
+    "solution": "Các cạnh bên nối hai đỉnh tương ứng của hai mặt đáy: $AA'$, $BB'$, $CC'$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0005",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một hình lăng trụ đứng tam giác có độ dài các cạnh đáy là $6$ cm, $8$ cm, $10$ cm và chiều cao $12$ cm. Tính diện tích xung quanh (đơn vị: cm²).",
+    "options": null,
+    "answer": "288",
+    "solution": "Chu vi đáy: $6 + 8 + 10 = 24$ (cm).\n$S_{xq} = 24 \\cdot 12 = 288$ (cm²).",
+    "source": "ai",
+    "verify": {
+      "expr": "(6+8+10)*12"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0006",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một hình lăng trụ đứng có đáy là tam giác vuông với hai cạnh góc vuông $3$ cm và $4$ cm, chiều cao của lăng trụ là $10$ cm. Tính thể tích (đơn vị: cm³).",
+    "options": null,
+    "answer": "60",
+    "solution": "Diện tích đáy: $\\dfrac{1}{2} \\cdot 3 \\cdot 4 = 6$ (cm²).\n$V = 6 \\cdot 10 = 60$ (cm³).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(3*4,2)*10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0007",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một hình lăng trụ đứng tứ giác có diện tích đáy $25$ cm² và thể tích $200$ cm³. Chiều cao của hình lăng trụ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "8",
+    "solution": "$V = S \\cdot h$ nên $h = 200 : 25 = 8$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(200,25)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0008",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Hình hộp chữ nhật cũng là hình lăng trụ đứng tứ giác",
+      "Hai mặt đáy của hình lăng trụ đứng song song với nhau",
+      "Hình lăng trụ đứng tứ giác có $8$ cạnh",
+      "Hình lăng trụ đứng tam giác có $6$ đỉnh"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: hình hộp chữ nhật và hình lập phương cũng là các hình lăng trụ đứng tứ giác.\nb) Đúng.\nc) Sai: có $4 + 4 = 8$ cạnh đáy và $4$ cạnh bên, tất cả $12$ cạnh.\nd) Đúng: mỗi đáy có $3$ đỉnh, tất cả $6$ đỉnh.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        null,
+        null,
+        "Eq(4+4+4, 8)",
+        "Eq(3+3, 6)"
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0009",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Một lăng kính thuỷ tinh dạng hình lăng trụ đứng tam giác có một cạnh đáy dài $8$ cm, chiều cao của tam giác đáy ứng với cạnh đó là $7$ cm, chiều cao của lăng trụ là $15$ cm. Thể tích của lăng kính là:",
+    "options": [
+      "$840$ cm³",
+      "$225$ cm³",
+      "$420$ cm³",
+      "$280$ cm³"
+    ],
+    "answer": 2,
+    "solution": "Diện tích đáy: $\\dfrac{1}{2} \\cdot 8 \\cdot 7 = 28$ (cm²).\n$V = 28 \\cdot 15 = 420$ (cm³).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(8*7,2)*15",
+      "options": [
+        "840",
+        "225",
+        "420",
+        "280"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0010",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Giá đỡ của một quyển lịch để bàn làm bằng bìa có dạng hình lăng trụ đứng tam giác, gồm ba mặt bên (không có hai mặt đáy). Các cạnh đáy dài $18$ cm, $18$ cm, $6$ cm, chiều cao lăng trụ $25$ cm. Diện tích bìa cần dùng là bao nhiêu xentimét vuông (bỏ qua mép dán)?",
+    "options": null,
+    "answer": "1050",
+    "solution": "Diện tích bìa là diện tích xung quanh: $(18 + 18 + 6) \\cdot 25 = 42 \\cdot 25 = 1\\,050$ (cm²).",
+    "source": "ai",
+    "verify": {
+      "expr": "(18+18+6)*25"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0011",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một khay nhựa có dạng hình lăng trụ đứng, đáy lăng trụ là hình thang vuông có hai cạnh đáy $30$ cm và $40$ cm, chiều cao hình thang $12$ cm; chiều cao của lăng trụ là $20$ cm. Thể tích của khay bằng bao nhiêu xentimét khối?",
+    "options": null,
+    "answer": "8400",
+    "solution": "Diện tích hình thang: $\\dfrac{(30 + 40) \\cdot 12}{2} = 420$ (cm²).\n$V = 420 \\cdot 20 = 8\\,400$ (cm³).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational((30+40)*12,2)*20"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0012",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một lều trại chữ A có dạng hình lăng trụ đứng tam giác, đáy là tam giác đều cạnh $2$ m, chiều cao của lăng trụ (chiều dài lều) là $4$ m. Tính diện tích vải (đơn vị: m²) để làm hai mái và trải nền của lều (không tính hai mặt tam giác ở hai đầu lều, bỏ qua mép vải).",
+    "options": null,
+    "answer": "24",
+    "solution": "Hai mái và nền lều là ba mặt bên của lăng trụ, mỗi mặt là hình chữ nhật $2$ m và $4$ m.\nDiện tích vải: $(2 + 2 + 2) \\cdot 4 = 24$ (m²).",
+    "source": "ai",
+    "verify": {
+      "expr": "(2+2+2)*4"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B37-0013",
+    "lesson_id": "t7-b37",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Một bể bơi được ghép bởi một hình hộp chữ nhật dài $25$ m, rộng $10$ m, sâu $2$ m và ở phía dưới một đầu bể là một hình lăng trụ đứng tam giác có đáy là tam giác vuông với hai cạnh góc vuông $6$ m (theo chiều dài bể) và $2$ m (theo chiều sâu), chiều cao lăng trụ bằng chiều rộng bể $10$ m. Khi đầy nước, bể chứa bao nhiêu mét khối nước (bỏ qua độ dày thành bể)?",
+    "options": null,
+    "answer": "560",
+    "solution": "Thể tích phần hình hộp chữ nhật: $25 \\cdot 10 \\cdot 2 = 500$ (m³).\nThể tích phần lăng trụ: $\\dfrac{1}{2} \\cdot 6 \\cdot 2 \\cdot 10 = 60$ (m³).\nTổng: $500 + 60 = 560$ (m³).",
+    "source": "ai",
+    "verify": {
+      "expr": "25*10*2+Rational(6*2,2)*10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]
