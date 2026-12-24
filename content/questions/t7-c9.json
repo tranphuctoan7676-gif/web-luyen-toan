@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "T7-B31-0001",
+    "lesson_id": "t7-b31",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong một tam giác, đối diện với cạnh lớn hơn là:",
+    "options": [
+      "Góc nhỏ hơn",
+      "Góc vuông",
+      "Góc lớn hơn",
+      "Góc tù"
+    ],
+    "answer": 2,
+    "solution": "Định lí 1: Trong một tam giác, góc đối diện với cạnh lớn hơn là góc lớn hơn.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B31-0002",
+    "lesson_id": "t7-b31",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong tam giác $ABC$, góc đối diện với cạnh $AC$ là:",
+    "options": [
+      "Góc $B$",
+      "Góc $A$",
+      "Góc $C$",
+      "Góc $A$ và góc $C$"
+    ],
+    "answer": 0,
+    "solution": "Cạnh $AC$ không đi qua đỉnh $B$ nên góc đối diện với cạnh $AC$ là góc $B$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B31-0003",
+    "lesson_id": "t7-b31",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Tam giác $DEF$ vuông tại $D$. Cạnh lớn nhất của tam giác là:",
+    "options": [
+      "$DE$",
+      "$EF$",
+      "$DF$",
+      "Không xác định được"
+    ],
+    "answer": 1,
+    "solution": "Trong tam giác vuông, góc vuông là góc lớn nhất nên cạnh đối diện với góc vuông (cạnh huyền) là cạnh lớn nhất. Đó là cạnh $EF$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B31-0004",
+    "lesson_id": "t7-b31",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Tam giác $MNP$ có $MN = 4$ cm, $NP = 6$ cm, $MP = 7$ cm. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$\\widehat{M} < \\widehat{N} < \\widehat{P}$",
+      "$\\widehat{N} < \\widehat{M} < \\widehat{P}$",
+      "$\\widehat{P} < \\widehat{N} < \\widehat{M}$",
+      "$\\widehat{P} < \\widehat{M} < \\widehat{N}$"
+    ],
+    "answer": 3,
+    "solution": "Các góc đối diện với cạnh $MN$, $NP$, $MP$ lần lượt là $\\widehat{P}$, $\\widehat{M}$, $\\widehat{N}$.\n$MN < NP < MP$ nên $\\widehat{P} < \\widehat{M} < \\widehat{N}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "And(6 < 7, 7 < 4)",
+        "And(7 < 6, 6 < 4)",
+        "And(4 < 7, 7 < 6)",
+        "And(4 < 6, 6 < 7)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B31-0005",
+    "lesson_id": "t7-b31",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Tam giác $ABC$ có $\\widehat{A} = 47^\\circ$, $\\widehat{B} = 72^\\circ$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$BC < AB < CA$",
+      "$AB < BC < CA$",
+      "$CA < AB < BC$",
+      "$BC < CA < AB$"
+    ],
+    "answer": 0,
+    "solution": "$\\widehat{C} = 180^\\circ - 47^\\circ - 72^\\circ = 61^\\circ$ nên $\\widehat{A} < \\widehat{C} < \\widehat{B}$.\nCác cạnh đối diện tương ứng: $BC < AB < CA$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "And(47 < 180-47-72, 180-47-72 < 72)",
+        "And(180-47-72 < 47, 47 < 72)",
+        "And(72 < 180-47-72, 180-47-72 < 47)",
+        "And(47 < 72, 72 < 180-47-72)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B31-0006",
+    "lesson_id": "t7-b31",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$ có $\\widehat{A} = 105^\\circ$, $\\widehat{B} = 35^\\circ$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$\\widehat{C} = 40^\\circ$",
+      "$BC$ là cạnh lớn nhất của tam giác",
+      "$AC > AB$",
+      "$AC$ là cạnh nhỏ nhất của tam giác"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: $180^\\circ - 105^\\circ - 35^\\circ = 40^\\circ$.\nb) Đúng: $BC$ đối diện với góc tù $A$.\nc) Sai: $\\widehat{B} < \\widehat{C}$ nên $AC < AB$.\nd) Đúng: $AC$ đối diện với góc nhỏ nhất là góc $B$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(180-105-35, 40)",
+        "105 > Max(35, 40)",
+        "35 > 40",
+        "35 < Min(105, 40)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B31-0007",
+    "lesson_id": "t7-b31",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Một tam giác cân có một góc bằng $96^\\circ$. Cạnh lớn nhất của tam giác đó là:",
+    "options": [
+      "Cạnh bên",
+      "Cạnh đáy và cạnh bên bằng nhau",
+      "Không xác định được",
+      "Cạnh đáy"
+    ],
+    "answer": 3,
+    "solution": "Hai góc ở đáy bằng nhau nên không thể cùng bằng $96^\\circ$ (tổng sẽ lớn hơn $180^\\circ$). Vậy góc $96^\\circ$ là góc ở đỉnh.\nCạnh đối diện với góc ở đỉnh là cạnh đáy nên cạnh đáy là cạnh lớn nhất.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B31-0008",
+    "lesson_id": "t7-b31",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Cho ba điểm $A$, $B$, $C$ thẳng hàng, $B$ nằm giữa $A$ và $C$; điểm $D$ nằm ngoài đường thẳng $AC$ sao cho góc $ACD$ là góc tù. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$DA < DB < DC$",
+      "$DB < DC < DA$",
+      "$DC < DB < DA$",
+      "$DC < DA < DB$"
+    ],
+    "answer": 2,
+    "solution": "Tam giác $BCD$ có góc $C$ tù nên $DB > DC$.\nGóc $ABD$ là góc ngoài của tam giác $BCD$ nên $\\widehat{ABD} > \\widehat{BCD}$, do đó góc $ABD$ tù. Tam giác $ABD$ có góc $B$ tù nên $DA > DB$.\nVậy $DC < DB < DA$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B31-0009",
+    "lesson_id": "t7-b31",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Cho tam giác $ABC$ có $AC > BC$. Trên cạnh $AC$ lấy điểm $D$ sao cho $CD = CB$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$\\widehat{BAC} = \\widehat{ABC}$",
+      "$\\widehat{BAC} < \\widehat{ABC}$",
+      "$\\widehat{BAC} > \\widehat{ABC}$",
+      "Không so sánh được hai góc $BAC$ và $ABC$"
+    ],
+    "answer": 1,
+    "solution": "Trong tam giác $ABC$: cạnh $AC$ đối diện với góc $ABC$, cạnh $BC$ đối diện với góc $BAC$.\n$AC > BC$ nên $\\widehat{ABC} > \\widehat{BAC}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B31-0010",
+    "lesson_id": "t7-b31",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tam giác $ABC$ có $\\widehat{A} = 50^\\circ$ và $AB > AC$. Biết số đo góc $B$ (theo độ) là số nguyên. Góc $B$ lớn nhất có thể bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "64",
+    "solution": "$AB > AC$ nên $\\widehat{C} > \\widehat{B}$.\n$\\widehat{B} + \\widehat{C} = 130^\\circ$ nên $2\\widehat{B} < 130^\\circ$, tức là $\\widehat{B} < 65^\\circ$.\nSố nguyên lớn nhất thoả mãn là $64$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(180-50,2)-1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B32-0001",
+    "lesson_id": "t7-b32",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Trong các đường xiên và đường vuông góc kẻ từ một điểm nằm ngoài một đường thẳng đến đường thẳng đó, đường ngắn nhất là:",
+    "options": [
+      "Đường xiên",
+      "Mọi đường đều bằng nhau",
+      "Đường vuông góc",
+      "Không xác định được"
+    ],
+    "answer": 2,
+    "solution": "Định lí: Trong các đường xiên và đường vuông góc kẻ từ một điểm nằm ngoài một đường thẳng đến đường thẳng đó thì đường vuông góc là đường ngắn nhất.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B32-0002",
+    "lesson_id": "t7-b32",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cho điểm $A$ không nằm trên đường thẳng $d$, $AH \\perp d$ tại $H$, điểm $M$ thuộc $d$ và $M$ khác $H$. Khoảng cách từ $A$ đến đường thẳng $d$ là độ dài đoạn thẳng:",
+    "options": [
+      "$AM$",
+      "$HM$",
+      "$AM + HM$",
+      "$AH$"
+    ],
+    "answer": 3,
+    "solution": "Độ dài đoạn vuông góc $AH$ kẻ từ $A$ đến $d$ gọi là khoảng cách từ điểm $A$ đến đường thẳng $d$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B32-0003",
+    "lesson_id": "t7-b32",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Cho hình vuông $ABCD$ có độ dài cạnh bằng $5$ cm. Khoảng cách từ điểm $C$ đến đường thẳng $AB$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "5",
+    "solution": "$CB \\perp AB$ tại $B$ nên khoảng cách từ $C$ đến đường thẳng $AB$ là $CB = 5$ cm.",
+    "source": "ai",
+    "verify": {
+      "expr": "5"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B32-0004",
+    "lesson_id": "t7-b32",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$ vuông tại $A$. Khẳng định nào sau đây sai?",
+    "options": [
+      "Khoảng cách từ $C$ đến đường thẳng $AB$ bằng $CB$",
+      "$AB$ là đường vuông góc kẻ từ $B$ đến đường thẳng $AC$",
+      "$BC$ là một đường xiên kẻ từ $B$ đến đường thẳng $AC$",
+      "$BA < BC$"
+    ],
+    "answer": 0,
+    "solution": "$CA \\perp AB$ tại $A$ nên khoảng cách từ $C$ đến đường thẳng $AB$ bằng $CA$, không phải $CB$.\nBa khẳng định còn lại đều đúng.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B32-0005",
+    "lesson_id": "t7-b32",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho hình chữ nhật $ABCD$ có $AB = 6$ cm, $AD = 4$ cm; $M$ là điểm nằm giữa $B$ và $C$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$AM > AB$",
+      "Khoảng cách từ $A$ đến đường thẳng $BC$ bằng $6$ cm",
+      "Khoảng cách từ $M$ đến đường thẳng $AD$ bằng $4$ cm",
+      "$AB$ là một đường xiên kẻ từ $A$ đến đường thẳng $BC$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "solution": "a) Đúng: $AB$ là đường vuông góc, $AM$ là đường xiên kẻ từ $A$ đến $BC$.\nb) Đúng: $AB \\perp BC$ nên khoảng cách là $AB = 6$ cm.\nc) Sai: $AD \\parallel BC$ nên khoảng cách từ $M$ đến $AD$ bằng $AB = 6$ cm.\nd) Sai: $AB \\perp BC$ nên $AB$ là đường vuông góc.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B32-0006",
+    "lesson_id": "t7-b32",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$ cân tại $A$, điểm $M$ thay đổi trên cạnh $BC$. Độ dài $AM$ nhỏ nhất khi:",
+    "options": [
+      "$M$ trùng với $B$",
+      "$M$ là trung điểm của $BC$",
+      "$M$ trùng với $C$",
+      "$BM = 2CM$"
+    ],
+    "answer": 1,
+    "solution": "$AM$ nhỏ nhất khi $AM \\perp BC$.\nTam giác $ABC$ cân tại $A$ nên đường vuông góc kẻ từ $A$ đến $BC$ đi qua trung điểm của $BC$. Vậy $M$ là trung điểm của $BC$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B32-0007",
+    "lesson_id": "t7-b32",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho tam giác $ABC$ có diện tích $30$ cm² và $BC = 12$ cm. Điểm $M$ thay đổi trên đường thẳng $BC$. Độ dài nhỏ nhất của đoạn thẳng $AM$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "5",
+    "solution": "$AM$ nhỏ nhất khi $AM$ là đường vuông góc kẻ từ $A$ đến $BC$, tức là bằng chiều cao $h$ của tam giác ứng với cạnh $BC$.\n$\\dfrac{1}{2} \\cdot 12 \\cdot h = 30$ nên $h = 5$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "2*Rational(30,12)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B32-0008",
+    "lesson_id": "t7-b32",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Cho $AH \\perp d$ tại $H$; các điểm $M$, $N$ thuộc $d$ sao cho $M$ nằm giữa $H$ và $N$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$AH > AM$",
+      "$AH < AM < AN$",
+      "$AM = AN$",
+      "$AM > AN$"
+    ],
+    "answer": 1,
+    "solution": "$AH$ là đường vuông góc nên $AH < AM$.\nGóc $AMN$ là góc ngoài tại $M$ của tam giác vuông $AHM$ nên $\\widehat{AMN} > 90^\\circ$. Tam giác $AMN$ có góc $M$ tù nên $AN > AM$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B32-0009",
+    "lesson_id": "t7-b32",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho hình vuông $ABCD$ có cạnh $3$ cm. Điểm $M$ thay đổi trên bốn cạnh của hình vuông. Có bao nhiêu vị trí của $M$ để $AM = 3$ cm?",
+    "options": null,
+    "answer": "2",
+    "solution": "Trên cạnh $AB$: $AM = 3$ khi $M$ trùng $B$. Trên cạnh $AD$: $AM = 3$ khi $M$ trùng $D$.\nNếu $M$ thuộc cạnh $BC$ và khác $B$ thì $AM$ là đường xiên kẻ từ $A$ đến $BC$ nên $AM > AB = 3$. Tương tự nếu $M$ thuộc cạnh $CD$ và khác $D$ thì $AM > AD = 3$.\nVậy có $2$ vị trí: $B$ và $D$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B33-0001",
+    "lesson_id": "t7-b33",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cho tam giác $ABC$. Bất đẳng thức nào sau đây đúng?",
+    "options": [
+      "$BC < AB + AC$",
+      "$AB > AC + BC$",
+      "$AC > AB + BC$",
+      "$AB + AC < BC$"
+    ],
+    "answer": 0,
+    "solution": "Trong một tam giác, độ dài của một cạnh bất kì luôn nhỏ hơn tổng độ dài hai cạnh còn lại: $BC < AB + AC$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B33-0002",
+    "lesson_id": "t7-b33",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Bộ ba độ dài nào sau đây là độ dài ba cạnh của một tam giác?",
+    "options": [
+      "$2$ cm, $3$ cm, $5$ cm",
+      "$3$ cm, $6$ cm, $10$ cm",
+      "$5$ cm, $4$ cm, $6$ cm",
+      "$1$ cm, $2$ cm, $4$ cm"
+    ],
+    "answer": 2,
+    "solution": "So sánh độ dài lớn nhất với tổng hai độ dài còn lại: $6 < 5 + 4$ nên bộ $5; 4; 6$ thoả mãn.\nCác bộ còn lại không thoả mãn: $5 = 2 + 3$; $10 > 3 + 6$; $4 > 1 + 2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "And(2+3 > 5, 2+5 > 3, 3+5 > 2)",
+        "And(3+6 > 10, 3+10 > 6, 6+10 > 3)",
+        "And(5+4 > 6, 5+6 > 4, 4+6 > 5)",
+        "And(1+2 > 4, 1+4 > 2, 2+4 > 1)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B33-0003",
+    "lesson_id": "t7-b33",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Nếu $a$, $b$, $c$ là độ dài ba cạnh của một tam giác và $b \\ge c$ thì:",
+    "options": [
+      "$a > b + c$",
+      "$a < b - c$",
+      "$a = b + c$",
+      "$b - c < a < b + c$"
+    ],
+    "answer": 3,
+    "solution": "Trong một tam giác, độ dài một cạnh lớn hơn hiệu và nhỏ hơn tổng độ dài hai cạnh còn lại: $b - c < a < b + c$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B33-0004",
+    "lesson_id": "t7-b33",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tam giác $ABC$ có $AB = 1$ cm, $BC = 9$ cm và độ dài cạnh $CA$ (cm) là một số nguyên. Độ dài cạnh $CA$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "9",
+    "solution": "$BC - AB < CA < BC + AB$ nên $8 < CA < 10$.\n$CA$ là số nguyên nên $CA = 9$ cm.",
+    "source": "ai",
+    "verify": {
+      "expr": "9-1+1"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B33-0005",
+    "lesson_id": "t7-b33",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Một tam giác cân có hai cạnh dài $3$ cm và $7$ cm. Chu vi của tam giác đó bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "17",
+    "solution": "Cạnh còn lại bằng $3$ cm hoặc $7$ cm.\nNếu cạnh còn lại bằng $3$ cm thì $3 + 3 = 6 < 7$, không thoả mãn bất đẳng thức tam giác.\nVậy cạnh còn lại bằng $7$ cm. Chu vi: $3 + 7 + 7 = 17$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "3+7+7"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B33-0006",
+    "lesson_id": "t7-b33",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Một tam giác có hai cạnh dài $4$ cm và $9$ cm, cạnh còn lại dài $x$ (cm). Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$x > 5$",
+      "$x < 13$",
+      "$x$ có thể bằng $5$",
+      "$x$ có thể bằng $12$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "Ta có $9 - 4 < x < 9 + 4$, tức là $5 < x < 13$.\na) Đúng.\nb) Đúng.\nc) Sai: $4 + 5 = 9$ không lớn hơn $9$.\nd) Đúng: $5 < 12 < 13$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(9-4, 5)",
+        "Eq(9+4, 13)",
+        "And(4+9 > 5, 4+5 > 9, 9+5 > 4)",
+        "And(4+9 > 12, 4+12 > 9, 9+12 > 4)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B33-0007",
+    "lesson_id": "t7-b33",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Cho ba điểm $A$, $B$, $C$ bất kì không thẳng hàng. Biết $AB = 6$ cm, $AC = 2$ cm. Độ dài $BC$ có thể là:",
+    "options": [
+      "$3$ cm",
+      "$4$ cm",
+      "$8$ cm",
+      "$5$ cm"
+    ],
+    "answer": 3,
+    "solution": "$6 - 2 < BC < 6 + 2$ nên $4 < BC < 8$. Trong các phương án chỉ có $5$ cm thoả mãn.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "And(6+2 > 3, 6+3 > 2, 2+3 > 6)",
+        "And(6+2 > 4, 6+4 > 2, 2+4 > 6)",
+        "And(6+2 > 8, 6+8 > 2, 2+8 > 6)",
+        "And(6+2 > 5, 6+5 > 2, 2+5 > 6)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B33-0008",
+    "lesson_id": "t7-b33",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Độ dài hai cạnh của một tam giác bằng $8$ cm và $2$ cm. Biết số đo độ dài cạnh còn lại theo xentimét là một số tự nhiên lẻ khác $7$. Độ dài cạnh còn lại bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "9",
+    "solution": "Gọi độ dài cạnh còn lại là $x$ (cm): $8 - 2 < x < 8 + 2$, tức là $6 < x < 10$.\nCác số tự nhiên lẻ thoả mãn: $7; 9$. Vì $x \\ne 7$ nên $x = 9$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Sum(Piecewise((k, And(k > 6, k < 10, Eq(k % 2, 1), Ne(k, 7))), (0, True)), (k, 1, 20)).doit()"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B33-0009",
+    "lesson_id": "t7-b33",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tam giác $ABC$ có $AB = 3$ cm, $BC = 7$ cm và $BC$ là cạnh lớn nhất (lớn hơn hai cạnh còn lại). Có bao nhiêu giá trị nguyên (cm) của độ dài cạnh $CA$?",
+    "options": null,
+    "answer": "2",
+    "solution": "$7 - 3 < CA < 7 + 3$ và $CA < 7$ nên $4 < CA < 7$.\n$CA \\in \\{5; 6\\}$. Vậy có $2$ giá trị.",
+    "source": "ai",
+    "verify": {
+      "expr": "Sum(Piecewise((1, And(k > 4, k < 10, k < 7)), (0, True)), (k, 1, 20)).doit()"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B33-0010",
+    "lesson_id": "t7-b33",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Hai địa điểm $A$ và $B$ cách nhau $12$ km. Người ta đặt một trạm $C$ sao cho tổng khoảng cách $CA + CB$ nhỏ nhất. Giá trị nhỏ nhất của tổng đó bằng bao nhiêu ki-lô-mét?",
+    "options": null,
+    "answer": "12",
+    "solution": "Nếu $C$ không nằm trên đoạn thẳng $AB$ thì $CA + CB > AB$.\nNếu $C$ nằm trên đoạn thẳng $AB$ thì $CA + CB = AB = 12$ km. Vậy giá trị nhỏ nhất là $12$ km.",
+    "source": "ai",
+    "verify": {
+      "expr": "12"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B33-0011",
+    "lesson_id": "t7-b33",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Có bao nhiêu tam giác có độ dài ba cạnh (cm) đều là số nguyên, trong đó có một cạnh dài $5$ cm, một cạnh dài $3$ cm và không có cạnh nào dài hơn $5$ cm (hai tam giác bằng nhau chỉ tính một lần)?",
+    "options": null,
+    "answer": "3",
+    "solution": "Gọi cạnh còn lại là $x$ (cm). Vì không có cạnh nào dài hơn $5$ cm nên $x \\le 5$ và $x + 3 > 5$, tức là $2 < x \\le 5$.\n$x \\in \\{3; 4; 5\\}$, ứng với ba tam giác $(3; 3; 5)$, $(3; 4; 5)$, $(3; 5; 5)$. Vậy có $3$ tam giác.",
+    "source": "ai",
+    "verify": {
+      "expr": "Sum(Piecewise((1, And(k+3 > 5, k <= 5)), (0, True)), (k, 1, 10)).doit()"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B34-0001",
+    "lesson_id": "t7-b34",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Đường trung tuyến xuất phát từ đỉnh $A$ của tam giác $ABC$ là đoạn thẳng nối $A$ với:",
+    "options": [
+      "Trung điểm của cạnh $AB$",
+      "Trung điểm của cạnh $BC$",
+      "Chân đường vuông góc hạ từ $A$ xuống $BC$",
+      "Trung điểm của cạnh $AC$"
+    ],
+    "answer": 1,
+    "solution": "Đoạn thẳng nối đỉnh $A$ với trung điểm $M$ của cạnh $BC$ gọi là đường trung tuyến xuất phát từ đỉnh $A$ của tam giác $ABC$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B34-0002",
+    "lesson_id": "t7-b34",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Gọi $G$ là trọng tâm tam giác $ABC$, $AM$ là đường trung tuyến. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$GA = \\dfrac{2}{3}MA$",
+      "$GA = \\dfrac{1}{3}MA$",
+      "$GA = \\dfrac{1}{2}MA$",
+      "$GA = GM$"
+    ],
+    "answer": 0,
+    "solution": "Trọng tâm cách mỗi đỉnh một khoảng bằng $\\dfrac{2}{3}$ độ dài đường trung tuyến đi qua đỉnh ấy: $GA = \\dfrac{2}{3}MA$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(2,3)",
+      "options": [
+        "Rational(2,3)",
+        "Rational(1,3)",
+        "Rational(1,2)",
+        "1"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B34-0003",
+    "lesson_id": "t7-b34",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Điểm đồng quy của ba đường phân giác trong một tam giác:",
+    "options": [
+      "Cách đều ba đỉnh của tam giác",
+      "Là trung điểm của một cạnh",
+      "Cách đều ba cạnh của tam giác",
+      "Luôn nằm ngoài tam giác"
+    ],
+    "answer": 2,
+    "solution": "Ba đường phân giác của một tam giác đồng quy tại một điểm. Điểm này cách đều ba cạnh của tam giác đó.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B34-0004",
+    "lesson_id": "t7-b34",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tam giác $ABC$ có đường trung tuyến $AM = 12$ cm, $G$ là trọng tâm. Độ dài đoạn thẳng $AG$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "8",
+    "solution": "$AG = \\dfrac{2}{3}AM = \\dfrac{2}{3} \\cdot 12 = 8$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(2,3)*12"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B34-0005",
+    "lesson_id": "t7-b34",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tam giác $ABC$ có đường trung tuyến $BN$, trọng tâm $G$ và $GN = 2{,}5$ cm. Độ dài đoạn thẳng $BN$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "7,5",
+    "solution": "$GN = BN - GB = BN - \\dfrac{2}{3}BN = \\dfrac{1}{3}BN$.\n$BN = 3 \\cdot 2{,}5 = 7{,}5$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "3*Rational('2.5')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B34-0006",
+    "lesson_id": "t7-b34",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Gọi $I$ là điểm đồng quy của ba đường phân giác trong tam giác $ABC$. Biết khoảng cách từ $I$ đến cạnh $AB$ bằng $3$ cm. Khoảng cách từ $I$ đến cạnh $BC$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "3",
+    "solution": "$I$ cách đều ba cạnh của tam giác nên khoảng cách từ $I$ đến $BC$ cũng bằng $3$ cm.",
+    "source": "ai",
+    "verify": {
+      "expr": "3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B34-0007",
+    "lesson_id": "t7-b34",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$ có hai đường trung tuyến $BN$ và $CP$ cắt nhau tại $G$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$G$ là trọng tâm của tam giác $ABC$",
+      "$BG = 2GN$",
+      "$CP = 3CG$",
+      "Đường thẳng $AG$ đi qua trung điểm của $BC$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: ba đường trung tuyến đồng quy nên giao điểm của hai đường trung tuyến là trọng tâm.\nb) Đúng: $BG = \\dfrac{2}{3}BN$, $GN = \\dfrac{1}{3}BN$.\nc) Sai: $CG = \\dfrac{2}{3}CP$ nên $CP = \\dfrac{3}{2}CG$.\nd) Đúng: $AG$ là đường trung tuyến xuất phát từ $A$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        null,
+        "Eq(Rational(2,3), 2*Rational(1,3))",
+        "Eq(1, 3*Rational(2,3))",
+        null
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B34-0008",
+    "lesson_id": "t7-b34",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tam giác $ABC$ có $\\widehat{BAC} = 100^\\circ$, $I$ là điểm đồng quy của ba đường phân giác. Số đo góc $BIC$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "140",
+    "solution": "$\\widehat{ABC} + \\widehat{ACB} = 180^\\circ - 100^\\circ = 80^\\circ$ nên $\\widehat{IBC} + \\widehat{ICB} = 40^\\circ$.\n$\\widehat{BIC} = 180^\\circ - 40^\\circ = 140^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-Rational(180-100,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B34-0009",
+    "lesson_id": "t7-b34",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tam giác $ABC$ có diện tích $36$ cm², $G$ là trọng tâm. Diện tích tam giác $GBC$ bằng bao nhiêu xentimét vuông?",
+    "options": null,
+    "answer": "12",
+    "solution": "Gọi $M$ là trung điểm của $BC$. $GM = \\dfrac{1}{3}AM$ nên khoảng cách từ $G$ đến $BC$ bằng $\\dfrac{1}{3}$ khoảng cách từ $A$ đến $BC$.\nHai tam giác $GBC$ và $ABC$ có chung cạnh $BC$ nên diện tích tam giác $GBC$ bằng $\\dfrac{1}{3} \\cdot 36 = 12$ (cm²).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(36,3)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B34-0010",
+    "lesson_id": "t7-b34",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Cho tam giác $ABC$ cân tại $A$, hai đường trung tuyến $BM$ và $CN$ cắt nhau tại $G$. Khẳng định nào sau đây sai?",
+    "options": [
+      "$BM = CN$",
+      "$GA = GB$ với mọi tam giác $ABC$ cân tại $A$",
+      "$GB = GC$",
+      "$GB = 2GN$"
+    ],
+    "answer": 1,
+    "solution": "$\\Delta ABM = \\Delta ACN$ (c.g.c) nên $BM = CN$. Suy ra $GB = \\dfrac{2}{3}BM = \\dfrac{2}{3}CN = GC$ và $GB = GC = 2GN$.\n$GA = GB$ không đúng với mọi tam giác cân; chẳng hạn khi góc $A$ rất nhỏ thì đường trung tuyến kẻ từ $A$ dài hơn nhiều so với $BM$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B34-0011",
+    "lesson_id": "t7-b34",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tam giác $ABC$ có hai đường trung tuyến $BM$ và $CN$ vuông góc với nhau tại $G$, $BM = 9$ cm, $CN = 12$ cm. Diện tích tam giác $GBC$ bằng bao nhiêu xentimét vuông?",
+    "options": null,
+    "answer": "24",
+    "solution": "$GB = \\dfrac{2}{3} \\cdot 9 = 6$ (cm), $GC = \\dfrac{2}{3} \\cdot 12 = 8$ (cm).\nTam giác $GBC$ vuông tại $G$ nên diện tích bằng $\\dfrac{1}{2} \\cdot 6 \\cdot 8 = 24$ (cm²).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(1,2)*Rational(2,3)*9*Rational(2,3)*12"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B35-0001",
+    "lesson_id": "t7-b35",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Điểm đồng quy của ba đường trung trực trong một tam giác:",
+    "options": [
+      "Cách đều ba đỉnh của tam giác",
+      "Cách đều ba cạnh của tam giác",
+      "Là trọng tâm của tam giác",
+      "Luôn nằm trong tam giác"
+    ],
+    "answer": 0,
+    "solution": "Ba đường trung trực của một tam giác đồng quy tại một điểm. Điểm này cách đều ba đỉnh của tam giác.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B35-0002",
+    "lesson_id": "t7-b35",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Điểm đồng quy của ba đường cao trong một tam giác được gọi là:",
+    "options": [
+      "Trọng tâm",
+      "Trung điểm",
+      "Đỉnh",
+      "Trực tâm"
+    ],
+    "answer": 3,
+    "solution": "Điểm đồng quy của ba đường cao của một tam giác gọi là trực tâm của tam giác đó.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B35-0003",
+    "lesson_id": "t7-b35",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Tam giác $ABC$ vuông tại $B$. Trực tâm của tam giác là:",
+    "options": [
+      "Điểm $A$",
+      "Điểm $C$",
+      "Điểm $B$",
+      "Trung điểm của $AC$"
+    ],
+    "answer": 2,
+    "solution": "Tam giác vuông có trực tâm trùng với đỉnh góc vuông. Vậy trực tâm là điểm $B$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B35-0004",
+    "lesson_id": "t7-b35",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Ba ngôi nhà nằm ở ba đỉnh của một tam giác nhọn. Để khoan một giếng cách đều ba ngôi nhà, cần chọn vị trí là:",
+    "options": [
+      "Giao điểm của ba đường trung trực",
+      "Giao điểm của ba đường trung tuyến",
+      "Giao điểm của ba đường phân giác",
+      "Giao điểm của ba đường cao"
+    ],
+    "answer": 0,
+    "solution": "Điểm cách đều ba đỉnh của tam giác là giao điểm của ba đường trung trực.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B35-0005",
+    "lesson_id": "t7-b35",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Trực tâm của tam giác nằm bên ngoài tam giác khi tam giác đó là:",
+    "options": [
+      "Tam giác nhọn",
+      "Tam giác vuông",
+      "Tam giác tù",
+      "Tam giác đều"
+    ],
+    "answer": 2,
+    "solution": "Trực tâm nằm bên trong tam giác nhọn, trùng với đỉnh góc vuông của tam giác vuông và nằm bên ngoài tam giác tù. Tam giác đều là tam giác nhọn.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B35-0006",
+    "lesson_id": "t7-b35",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Gọi $O$ là giao điểm của ba đường trung trực của tam giác $ABC$, biết $OA = 6{,}5$ cm. Tính $OB + OC$ (đơn vị: cm).",
+    "options": null,
+    "answer": "13",
+    "solution": "$O$ cách đều ba đỉnh nên $OA = OB = OC = 6{,}5$ cm.\n$OB + OC = 13$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "2*Rational('6.5')"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B35-0007",
+    "lesson_id": "t7-b35",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho tam giác $ABC$ cân tại $A$ (không đều), $I$ là trung điểm của $BC$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$AI$ là đường cao của tam giác $ABC$",
+      "Đường thẳng $AI$ là đường trung trực của $BC$",
+      "Trực tâm của tam giác $ABC$ nằm trên đường thẳng $AI$",
+      "Đường trung trực của cạnh $AB$ luôn đi qua $C$"
+    ],
+    "answer": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $\\Delta AIB = \\Delta AIC$ (c.c.c) nên $\\widehat{AIB} = \\widehat{AIC} = 90^\\circ$.\nb) Đúng: $AI$ vuông góc với $BC$ tại trung điểm của $BC$.\nc) Đúng: $AI$ là một đường cao mà trực tâm nằm trên cả ba đường cao.\nd) Sai: nếu đường trung trực của $AB$ đi qua $C$ thì $CA = CB$, khi đó tam giác $ABC$ đều, trái với giả thiết.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B35-0008",
+    "lesson_id": "t7-b35",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho tam giác nhọn $ABC$ có $\\widehat{A} = 65^\\circ$, hai đường cao $BE$ và $CF$ cắt nhau tại $H$ ($E$ thuộc $AC$, $F$ thuộc $AB$). Số đo góc $BHC$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "115",
+    "solution": "Tam giác $ABE$ vuông tại $E$ nên $\\widehat{ABE} = 90^\\circ - 65^\\circ = 25^\\circ$.\nGóc $BHC$ là góc ngoài tại $H$ của tam giác $BFH$ vuông tại $F$ nên $\\widehat{BHC} = 90^\\circ + \\widehat{FBH} = 90^\\circ + 25^\\circ = 115^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "90+(90-65)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B35-0009",
+    "lesson_id": "t7-b35",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Gọi $H$ là trực tâm của tam giác nhọn $ABC$. Trực tâm của tam giác $HBC$ là:",
+    "options": [
+      "Điểm $H$",
+      "Điểm $B$",
+      "Điểm $C$",
+      "Điểm $A$"
+    ],
+    "answer": 3,
+    "solution": "$AB \\perp CH$ và $AC \\perp BH$ nên trong tam giác $HBC$: đường thẳng $BA$ là đường cao xuất phát từ $B$, đường thẳng $CA$ là đường cao xuất phát từ $C$.\nHai đường này cắt nhau tại $A$. Vậy trực tâm của tam giác $HBC$ là điểm $A$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B35-0010",
+    "lesson_id": "t7-b35",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cho tam giác $ABC$ vuông tại $A$, $O$ là trung điểm của $BC$, biết $O$ cách đều ba đỉnh của tam giác và $BC = 15$ cm. Độ dài đoạn thẳng $OA$ bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "7,5",
+    "solution": "$OA = OB = OC = BC : 2 = 7{,}5$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(15,2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B35-0011",
+    "lesson_id": "t7-b35",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho tam giác $ABC$ có góc $A$ tù, $\\widehat{A} = 110^\\circ$, $H$ là trực tâm. Số đo góc $BHC$ bằng bao nhiêu độ?",
+    "options": null,
+    "answer": "70",
+    "solution": "Gọi $J$ là chân đường cao kẻ từ $B$ đến đường thẳng $AC$. Vì góc $A$ tù nên $J$ nằm trên tia đối của tia $AC$ và $\\widehat{BAJ} = 180^\\circ - 110^\\circ = 70^\\circ$.\nTam giác $ABJ$ vuông tại $J$ nên $\\widehat{ABJ} = 20^\\circ$. Gọi $K$ là chân đường cao kẻ từ $C$ đến đường thẳng $AB$.\nTam giác $HBK$ vuông tại $K$ nên $\\widehat{BHK} = 90^\\circ - \\widehat{HBK} = 90^\\circ - 20^\\circ = 70^\\circ$. Vậy $\\widehat{BHC} = 70^\\circ$.",
+    "source": "ai",
+    "verify": {
+      "expr": "180-110"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]
