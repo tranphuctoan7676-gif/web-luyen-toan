@@ -1,0 +1,1109 @@
+[
+  {
+    "id": "T7-B05-0001",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số nào sau đây là số thập phân vô hạn tuần hoàn?",
+    "options": [
+      "$0{,}1$",
+      "$-6{,}725$",
+      "$-1{,}(23)$",
+      "$11{,}23$"
+    ],
+    "answer": 2,
+    "solution": "$-1{,}(23) = -1{,}232323\\ldots$ có nhóm chữ số $23$ lặp lại vô hạn lần nên là số thập phân vô hạn tuần hoàn.\nBa số còn lại là số thập phân hữu hạn.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0002",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số thập phân vô hạn tuần hoàn $0{,}4777\\ldots$ (chữ số $7$ lặp lại mãi) được viết gọn là:",
+    "options": [
+      "$0{,}4(7)$",
+      "$0{,}(47)$",
+      "$0{,}47$",
+      "$0{,}(477)$"
+    ],
+    "answer": 0,
+    "solution": "Chỉ có chữ số $7$ lặp lại vô hạn lần nên chu kì là $7$. Ta viết gọn $0{,}4777\\ldots = 0{,}4(7)$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(43,90)",
+      "options": [
+        "Rational(43,90)",
+        "Rational(47,99)",
+        "Rational('0.47')",
+        "Rational(477,999)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0003",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Chu kì của số thập phân vô hạn tuần hoàn $-2{,}5363636\\ldots$ (nhóm chữ số $36$ lặp lại mãi) là số nào?",
+    "options": null,
+    "answer": "36",
+    "solution": "Sau chữ số $5$, nhóm chữ số $36$ được lặp lại vô hạn lần nên chu kì là $36$ và $-2{,}5363636\\ldots = -2{,}5(36)$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0004",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Khi làm tròn một số đến hàng phần mười, kết quả làm tròn có độ chính xác là:",
+    "options": [
+      "$0{,}5$",
+      "$0{,}05$",
+      "$0{,}1$",
+      "$0{,}005$"
+    ],
+    "answer": 1,
+    "solution": "Khi làm tròn đến một hàng nào đó, độ chính xác bằng một nửa đơn vị hàng làm tròn.\nHàng phần mười: $0{,}1 : 2 = 0{,}05$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('0.1')/2",
+      "options": [
+        "Rational('0.5')",
+        "Rational('0.05')",
+        "Rational('0.1')",
+        "Rational('0.005')"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0005",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Viết phân số $\\dfrac{5}{11}$ dưới dạng số thập phân, ta được:",
+    "options": [
+      "$0{,}4(5)$",
+      "$0{,}45$",
+      "$0{,}(54)$",
+      "$0{,}(45)$"
+    ],
+    "answer": 3,
+    "solution": "Thực hiện phép chia $5 : 11 = 0{,}454545\\ldots$, nhóm chữ số $45$ lặp lại mãi.\nVậy $\\dfrac{5}{11} = 0{,}(45)$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(5,11)",
+      "options": [
+        "Rational(41,90)",
+        "Rational('0.45')",
+        "Rational(54,99)",
+        "Rational(45,99)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0006",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Phân số nào sau đây viết được dưới dạng số thập phân hữu hạn?",
+    "options": [
+      "$\\dfrac{7}{16}$",
+      "$\\dfrac{5}{6}$",
+      "$\\dfrac{4}{15}$",
+      "$\\dfrac{2}{7}$"
+    ],
+    "answer": 0,
+    "solution": "$\\dfrac{7}{16} = 0{,}4375$ là số thập phân hữu hạn.\nCác phân số còn lại là số thập phân vô hạn tuần hoàn: $\\dfrac{5}{6} = 0{,}8(3)$; $\\dfrac{4}{15} = 0{,}2(6)$; $\\dfrac{2}{7} = 0{,}(285714)$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "Eq(Mod(7*10**12, 16), 0)",
+        "Eq(Mod(5*10**12, 6), 0)",
+        "Eq(Mod(4*10**12, 15), 0)",
+        "Eq(Mod(2*10**12, 7), 0)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0007",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Làm tròn số $7{,}2(84)$ đến chữ số thập phân thứ ba.",
+    "options": null,
+    "answer": "7,285",
+    "solution": "$7{,}2(84) = 7{,}28484\\ldots$\nChữ số thập phân thứ ba là $4$, chữ số ngay sau nó là $8 > 5$ nên ta tăng chữ số $4$ thêm $1$: $7{,}2(84) \\approx 7{,}285$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(floor((Rational(7212,990))*Integer(10)**(3)+Rational(1,2))/Integer(10)**(3))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0008",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Làm tròn số $24\\,683{,}57$ với độ chính xác $50$.",
+    "options": null,
+    "answer": "24700",
+    "solution": "Để kết quả làm tròn có độ chính xác $50$, ta làm tròn số đến hàng trăm.\nChữ số hàng trăm là $6$, chữ số hàng chục là $8 > 5$ nên $24\\,683{,}57 \\approx 24\\,700$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(floor((Rational('24683.57'))*Integer(10)**(-2)+Rational(1,2))/Integer(10)**(-2))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0009",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Làm tròn số $5{,}(27)$ với độ chính xác $0{,}005$.",
+    "options": null,
+    "answer": "5,27",
+    "solution": "Để kết quả làm tròn có độ chính xác $0{,}005$, ta làm tròn số đến hàng phần trăm.\n$5{,}(27) = 5{,}272727\\ldots$; chữ số hàng phần nghìn là $2 < 5$ nên $5{,}(27) \\approx 5{,}27$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(floor((Rational(522,99))*Integer(10)**(2)+Rational(1,2))/Integer(10)**(2))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0010",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$\\dfrac{3}{8}$ viết được dưới dạng số thập phân hữu hạn",
+      "$\\dfrac{1}{3} = 0{,}3$",
+      "$-\\dfrac{7}{9} = -0{,}(7)$",
+      "Mọi số hữu tỉ đều viết được dưới dạng số thập phân hữu hạn hoặc vô hạn tuần hoàn"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: $\\dfrac{3}{8} = 0{,}375$.\nb) Sai: $\\dfrac{1}{3} = 0{,}333\\ldots = 0{,}(3)$, còn $0{,}3 = \\dfrac{3}{10}$.\nc) Đúng: $7 : 9 = 0{,}777\\ldots$ nên $-\\dfrac{7}{9} = -0{,}(7)$.\nd) Đúng: đây là chú ý trong bài học.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Mod(3*1000, 8), 0)",
+        "Eq(Rational(1,3), Rational('0.3'))",
+        "Eq(Rational(-7,9), -Rational(7,9))",
+        null
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0011",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tìm chữ số thập phân thứ $50$ của số $0{,}(135)$.",
+    "options": null,
+    "answer": "3",
+    "solution": "Chu kì $135$ gồm $3$ chữ số.\n$50 = 3 \\cdot 16 + 2$ nên chữ số thập phân thứ $50$ là chữ số thứ hai của chu kì, tức là chữ số $3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "floor(Rational(135,999)*Integer(10)**50) - 10*floor(Rational(135,999)*Integer(10)**49)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0012",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Ước lượng kết quả phép tính $19{,}(71) \\cdot 6{,}08$ bằng cách làm tròn hai thừa số đến hàng đơn vị.",
+    "options": null,
+    "answer": "120",
+    "solution": "$19{,}(71) = 19{,}7171\\ldots \\approx 20$ và $6{,}08 \\approx 6$.\nVậy $19{,}(71) \\cdot 6{,}08 \\approx 20 \\cdot 6 = 120$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(floor((Rational(1952,99))*Integer(10)**(0)+Rational(1,2))/Integer(10)**(0))*(floor((Rational('6.08'))*Integer(10)**(0)+Rational(1,2))/Integer(10)**(0))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0013",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Chia đều một sợi dây dài $20$ m thành $7$ đoạn bằng nhau. Mỗi đoạn dài bao nhiêu mét (làm tròn kết quả với độ chính xác $0{,}05$)?",
+    "options": null,
+    "answer": "2,9",
+    "solution": "Độ dài mỗi đoạn: $20 : 7 = 2{,}857\\ldots$ (m).\nĐộ chính xác $0{,}05$ ứng với làm tròn đến hàng phần mười: $2{,}857\\ldots \\approx 2{,}9$ (m).",
+    "source": "ai",
+    "verify": {
+      "expr": "(floor((Rational(20,7))*Integer(10)**(1)+Rational(1,2))/Integer(10)**(1))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0014",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho biết $0{,}(1) = \\dfrac{1}{9}$. Tính tổng $0{,}(4) + 1{,}(5)$.",
+    "options": null,
+    "answer": "2",
+    "solution": "$0{,}(4) = 4 \\cdot 0{,}(1) = \\dfrac{4}{9}$.\n$1{,}(5) = 1 + 5 \\cdot 0{,}(1) = 1 + \\dfrac{5}{9}$.\nTổng bằng $\\dfrac{4}{9} + 1 + \\dfrac{5}{9} = 2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(4,9)+Rational(14,9)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B05-0015",
+    "lesson_id": "t7-b05",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Có bao nhiêu số tự nhiên $n$ từ $1$ đến $20$ để phân số $\\dfrac{n}{12}$ viết được dưới dạng số thập phân hữu hạn?",
+    "options": null,
+    "answer": "6",
+    "solution": "Ta có $12 = 2^2 \\cdot 3$. Phân số $\\dfrac{n}{12}$ viết được dưới dạng số thập phân hữu hạn khi sau khi rút gọn, mẫu không còn ước nguyên tố $3$, tức là $n$ chia hết cho $3$.\nCác số $n$ từ $1$ đến $20$ chia hết cho $3$: $3; 6; 9; 12; 15; 18$. Vậy có $6$ số.",
+    "source": "ai",
+    "verify": {
+      "expr": "Sum(Piecewise((1, Eq(Mod(k*Integer(10)**6, 12), 0)), (0, True)), (k, 1, 20)).doit()"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0001",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số vô tỉ là số viết được dưới dạng:",
+    "options": [
+      "Số thập phân hữu hạn",
+      "Số thập phân vô hạn tuần hoàn",
+      "Phân số $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}$, $b \\ne 0$",
+      "Số thập phân vô hạn không tuần hoàn"
+    ],
+    "answer": 3,
+    "solution": "Số vô tỉ là số viết được dưới dạng số thập phân vô hạn không tuần hoàn. Tập hợp các số vô tỉ kí hiệu là $\\mathbb{I}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0002",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính $\\sqrt{64}$.",
+    "options": null,
+    "answer": "8",
+    "solution": "Vì $8^2 = 64$ và $8 > 0$ nên $\\sqrt{64} = 8$.",
+    "source": "ai",
+    "verify": {
+      "expr": "sqrt(64)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0003",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Căn bậc hai số học của $49$ là:",
+    "options": [
+      "$7$ và $-7$",
+      "$-7$",
+      "$7$",
+      "$2\\,401$"
+    ],
+    "answer": 2,
+    "solution": "Căn bậc hai số học của số $a$ không âm là số $x$ không âm sao cho $x^2 = a$.\nVì $7^2 = 49$ và $7 > 0$ nên căn bậc hai số học của $49$ là $7$.",
+    "source": "ai",
+    "verify": {
+      "expr": "sqrt(49)",
+      "options": [
+        "FiniteSet(7,-7)",
+        "-7",
+        "7",
+        "2401"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0004",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Cho biết $137^2 = 18\\,769$. Tính $\\sqrt{18\\,769}$.",
+    "options": null,
+    "answer": "137",
+    "solution": "Vì $137^2 = 18\\,769$ và $137 > 0$ nên $\\sqrt{18\\,769} = 137$.",
+    "source": "ai",
+    "verify": {
+      "expr": "sqrt(18769)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0005",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Số nào sau đây là số vô tỉ?",
+    "options": [
+      "$\\sqrt{36}$",
+      "$\\sqrt{12}$",
+      "$3{,}(14)$",
+      "$-\\dfrac{22}{7}$"
+    ],
+    "answer": 1,
+    "solution": "$12$ không phải là số chính phương nên $\\sqrt{12}$ là số vô tỉ.\n$\\sqrt{36} = 6$; $3{,}(14)$ là số thập phân vô hạn tuần hoàn; $-\\dfrac{22}{7}$ là phân số. Đó đều là số hữu tỉ.",
+    "source": "ai",
+    "verify": {
+      "expr": "False",
+      "options": [
+        "Contains(sqrt(36), Rationals)",
+        "Contains(sqrt(12), Rationals)",
+        "Contains(Rational(311,99), Rationals)",
+        "Contains(Rational(-22,7), Rationals)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0006",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính $\\sqrt{13{,}5^2}$ (viết kết quả dưới dạng số thập phân).",
+    "options": null,
+    "answer": "13,5",
+    "solution": "Vì $13{,}5 > 0$ nên $\\sqrt{13{,}5^2} = 13{,}5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "sqrt(Rational('13.5')**2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0007",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính $\\sqrt{1{,}44}$ (viết kết quả dưới dạng số thập phân).",
+    "options": null,
+    "answer": "1,2",
+    "solution": "Vì $1{,}2^2 = 1{,}44$ và $1{,}2 > 0$ nên $\\sqrt{1{,}44} = 1{,}2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "sqrt(Rational('1.44'))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0008",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Dùng máy tính cầm tay tính $\\sqrt{23}$ rồi làm tròn kết quả với độ chính xác $0{,}005$.",
+    "options": null,
+    "answer": "4,8",
+    "solution": "$\\sqrt{23} = 4{,}795831\\ldots$\nĐộ chính xác $0{,}005$ ứng với làm tròn đến hàng phần trăm; chữ số hàng phần nghìn là $5$ nên làm tròn lên: $\\sqrt{23} \\approx 4{,}80$, tức là $4{,}8$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(floor((sqrt(23))*Integer(10)**(2)+Rational(1,2))/Integer(10)**(2))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0009",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Giá trị của biểu thức $\\sqrt{25} + \\sqrt{144} - \\sqrt{9}$ là:",
+    "options": [
+      "$20$",
+      "$\\sqrt{160}$",
+      "$14$",
+      "$8$"
+    ],
+    "answer": 2,
+    "solution": "$\\sqrt{25} + \\sqrt{144} - \\sqrt{9} = 5 + 12 - 3 = 14$.",
+    "source": "ai",
+    "verify": {
+      "expr": "sqrt(25)+sqrt(144)-sqrt(9)",
+      "options": [
+        "20",
+        "sqrt(160)",
+        "14",
+        "8"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0010",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$\\sqrt{0} = 0$",
+      "$\\sqrt{9 + 16} = \\sqrt{9} + \\sqrt{16}$",
+      "$\\sqrt{17}$ là số vô tỉ",
+      "$\\sqrt{0{,}4} = 0{,}2$"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "solution": "a) Đúng: $0^2 = 0$.\nb) Sai: $\\sqrt{9 + 16} = \\sqrt{25} = 5$, còn $\\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$.\nc) Đúng: $17$ không phải là số chính phương.\nd) Sai: $0{,}2^2 = 0{,}04 \\ne 0{,}4$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(sqrt(0), 0)",
+        "Eq(sqrt(9+16), sqrt(9)+sqrt(16))",
+        "Not(Contains(sqrt(17), Rationals))",
+        "Eq(sqrt(Rational('0.4')), Rational('0.2'))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0011",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một mảnh vườn hình vuông có diện tích $225$ m². Tính chu vi của mảnh vườn (đơn vị: m).",
+    "options": null,
+    "answer": "60",
+    "solution": "Độ dài cạnh mảnh vườn: $\\sqrt{225} = 15$ (m).\nChu vi: $4 \\cdot 15 = 60$ (m).",
+    "source": "ai",
+    "verify": {
+      "expr": "4*sqrt(225)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0012",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Để lát kín một nền nhà hình vuông có diện tích $36$ m², người ta dùng các viên gạch hình vuông cạnh $40$ cm (coi các mạch ghép là không đáng kể). Cần bao nhiêu viên gạch?",
+    "options": null,
+    "answer": "225",
+    "solution": "Cạnh nền nhà: $\\sqrt{36} = 6$ (m) $= 600$ (cm).\nMỗi cạnh nền lát được $600 : 40 = 15$ (viên).\nSố viên gạch cần dùng: $15 \\cdot 15 = 225$ (viên).",
+    "source": "ai",
+    "verify": {
+      "expr": "(sqrt(36)*100/40)**2"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0013",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Biết rằng bình phương độ dài đường chéo của một hình chữ nhật bằng tổng các bình phương độ dài hai cạnh của nó. Một hình chữ nhật có chiều dài $9$ cm và chiều rộng $4$ cm. Độ dài đường chéo của hình chữ nhật đó bằng bao nhiêu xentimét (làm tròn kết quả đến hàng phần mười)?",
+    "options": null,
+    "answer": "9,8",
+    "solution": "Bình phương độ dài đường chéo: $9^2 + 4^2 = 81 + 16 = 97$.\nĐộ dài đường chéo: $\\sqrt{97} = 9{,}848\\ldots \\approx 9{,}8$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "(floor((sqrt(9**2+4**2))*Integer(10)**(1)+Rational(1,2))/Integer(10)**(1))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0014",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Phân tích $1\\,764$ ra thừa số nguyên tố rồi tính $\\sqrt{1\\,764}$.",
+    "options": null,
+    "answer": "42",
+    "solution": "$1\\,764 = 2^2 \\cdot 3^2 \\cdot 7^2 = (2 \\cdot 3 \\cdot 7)^2 = 42^2$.\nVì $42 > 0$ nên $\\sqrt{1\\,764} = 42$.",
+    "source": "ai",
+    "verify": {
+      "expr": "sqrt(1764)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0015",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tính $\\sqrt{1 + 3 + 5 + 7 + \\cdots + 19}$ (dưới dấu căn là tổng các số tự nhiên lẻ từ $1$ đến $19$).",
+    "options": null,
+    "answer": "10",
+    "solution": "Từ $1$ đến $19$ có $(19 - 1) : 2 + 1 = 10$ số lẻ.\nTổng của chúng: $(1 + 19) \\cdot 10 : 2 = 100$.\nVậy $\\sqrt{100} = 10$.",
+    "source": "ai",
+    "verify": {
+      "expr": "sqrt(Sum(2*k-1, (k, 1, 10)).doit())"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B06-0016",
+    "lesson_id": "t7-b06",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Có bao nhiêu số tự nhiên $n$ khác $0$ và không vượt quá $50$ để $\\sqrt{n}$ là số vô tỉ?",
+    "options": null,
+    "answer": "43",
+    "solution": "$\\sqrt{n}$ là số hữu tỉ khi $n$ là số chính phương; nếu $n$ không là số chính phương thì $\\sqrt{n}$ là số vô tỉ.\nCác số chính phương khác $0$ không vượt quá $50$: $1; 4; 9; 16; 25; 36; 49$, có $7$ số.\nVậy có $50 - 7 = 43$ số $n$.",
+    "source": "ai",
+    "verify": {
+      "expr": "50-floor(sqrt(50))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0001",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Cách viết nào sau đây đúng?",
+    "options": [
+      "$\\sqrt{3} \\in \\mathbb{Q}$",
+      "$-5 \\notin \\mathbb{R}$",
+      "$0{,}(6) \\in \\mathbb{I}$",
+      "$\\pi \\in \\mathbb{I}$"
+    ],
+    "answer": 3,
+    "solution": "$\\pi = 3{,}14159\\ldots$ là số thập phân vô hạn không tuần hoàn nên $\\pi \\in \\mathbb{I}$.\nCác cách viết còn lại sai: $\\sqrt{3}$ là số vô tỉ; $-5$ là số thực; $0{,}(6)$ là số hữu tỉ.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "Contains(sqrt(3), Rationals)",
+        "Not(Contains(-5, Reals))",
+        "Not(Contains(Rational(6,9), Rationals))",
+        "Not(Contains(pi, Rationals))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0002",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Số đối của $-\\sqrt{7}$ là:",
+    "options": [
+      "$\\sqrt{7}$",
+      "$-7$",
+      "$\\dfrac{1}{\\sqrt{7}}$",
+      "$7$"
+    ],
+    "answer": 0,
+    "solution": "Số đối của số thực $a$ là $-a$. Số đối của $-\\sqrt{7}$ là $\\sqrt{7}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "-(-sqrt(7))",
+      "options": [
+        "sqrt(7)",
+        "-7",
+        "1/sqrt(7)",
+        "7"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0003",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tính $|-8{,}4|$ (viết kết quả dưới dạng số thập phân).",
+    "options": null,
+    "answer": "8,4",
+    "solution": "Giá trị tuyệt đối của một số âm là số đối của nó: $|-8{,}4| = 8{,}4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Abs(Rational('-8.4'))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0004",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Giá trị tuyệt đối của số thực $a$ là:",
+    "options": [
+      "Số đối của $a$",
+      "Khoảng cách từ điểm $a$ trên trục số đến gốc $O$",
+      "Bình phương của $a$",
+      "Khoảng cách từ điểm $a$ trên trục số đến điểm $1$"
+    ],
+    "answer": 1,
+    "solution": "Khoảng cách từ điểm $a$ trên trục số đến gốc $O$ là giá trị tuyệt đối của số $a$, kí hiệu là $|a|$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0005",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Khẳng định nào sau đây đúng?",
+    "options": [
+      "$\\sqrt{11} > \\sqrt{13}$",
+      "$\\sqrt{10} > 3$",
+      "$0{,}(31) > 0{,}32$",
+      "$-\\sqrt{2} > -1{,}4$"
+    ],
+    "answer": 1,
+    "solution": "$3 = \\sqrt{9}$ và $9 < 10$ nên $\\sqrt{10} > 3$.\nCác khẳng định còn lại sai: $11 < 13$ nên $\\sqrt{11} < \\sqrt{13}$; $0{,}(31) = 0{,}3131\\ldots < 0{,}32$; $\\sqrt{2} = 1{,}414\\ldots > 1{,}4$ nên $-\\sqrt{2} < -1{,}4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "sqrt(11) > sqrt(13)",
+        "sqrt(10) > 3",
+        "Rational(31,99) > Rational('0.32')",
+        "-sqrt(2) > Rational('-1.4')"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0006",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Sắp xếp các số thực $\\sqrt{5};\\ -1{,}7;\\ 2{,}(1);\\ -\\sqrt{3}$ theo thứ tự từ bé đến lớn:",
+    "options": [
+      "$-\\sqrt{3};\\ -1{,}7;\\ 2{,}(1);\\ \\sqrt{5}$",
+      "$-1{,}7;\\ -\\sqrt{3};\\ 2{,}(1);\\ \\sqrt{5}$",
+      "$-\\sqrt{3};\\ -1{,}7;\\ \\sqrt{5};\\ 2{,}(1)$",
+      "$-1{,}7;\\ -\\sqrt{3};\\ \\sqrt{5};\\ 2{,}(1)$"
+    ],
+    "answer": 0,
+    "solution": "$\\sqrt{3} = 1{,}732\\ldots > 1{,}7$ nên $-\\sqrt{3} < -1{,}7$.\n$2{,}(1) = 2{,}111\\ldots$ và $\\sqrt{5} = 2{,}236\\ldots$ nên $2{,}(1) < \\sqrt{5}$.\nThứ tự từ bé đến lớn: $-\\sqrt{3};\\ -1{,}7;\\ 2{,}(1);\\ \\sqrt{5}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "And(-sqrt(3) < Rational('-1.7'), Rational('-1.7') < Rational(19,9), Rational(19,9) < sqrt(5))",
+        "And(Rational('-1.7') < -sqrt(3), -sqrt(3) < Rational(19,9), Rational(19,9) < sqrt(5))",
+        "And(-sqrt(3) < Rational('-1.7'), Rational('-1.7') < sqrt(5), sqrt(5) < Rational(19,9))",
+        "And(Rational('-1.7') < -sqrt(3), -sqrt(3) < sqrt(5), sqrt(5) < Rational(19,9))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0007",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tính $|-6| + |2{,}5| - |-1{,}5|$.",
+    "options": null,
+    "answer": "7",
+    "solution": "$|-6| + |2{,}5| - |-1{,}5| = 6 + 2{,}5 - 1{,}5 = 7$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Abs(-6)+Abs(Rational('2.5'))-Abs(Rational('-1.5'))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0008",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tập hợp $A = \\{x \\mid x \\in \\mathbb{Z},\\ |x| < 4\\}$ có bao nhiêu phần tử?",
+    "options": null,
+    "answer": "7",
+    "solution": "$|x| < 4$ nghĩa là khoảng cách từ điểm $x$ đến gốc $O$ nhỏ hơn $4$.\n$A = \\{-3; -2; -1; 0; 1; 2; 3\\}$, có $7$ phần tử.",
+    "source": "ai",
+    "verify": {
+      "expr": "Sum(Piecewise((1, Abs(k) < 4), (0, True)), (k, -10, 10)).doit()"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0009",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Trong các số $6{,}2;\\ -3{,}(52);\\ 0;\\ \\dfrac{5}{9};\\ \\sqrt{21};\\ -\\sqrt{100};\\ \\sqrt{8}$ có bao nhiêu số vô tỉ?",
+    "options": null,
+    "answer": "2",
+    "solution": "$21$ và $8$ không phải là số chính phương nên $\\sqrt{21}$ và $\\sqrt{8}$ là số vô tỉ.\nCác số còn lại là số hữu tỉ (chú ý $-\\sqrt{100} = -10$). Vậy có $2$ số vô tỉ.",
+    "source": "ai",
+    "verify": {
+      "expr": "Piecewise((0, Contains(Rational('6.2'), Rationals)), (1, True))+Piecewise((0, Contains(-Rational(349,99), Rationals)), (1, True))+Piecewise((0, Contains(0, Rationals)), (1, True))+Piecewise((0, Contains(Rational(5,9), Rationals)), (1, True))+Piecewise((0, Contains(sqrt(21), Rationals)), (1, True))+Piecewise((0, Contains(-sqrt(100), Rationals)), (1, True))+Piecewise((0, Contains(sqrt(8), Rationals)), (1, True))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0010",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho hai số thực $a = -3{,}2$ và $b = -\\sqrt{9}$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$a < b$",
+      "$|a| < |b|$",
+      "Trên trục số nằm ngang, điểm $a$ nằm bên trái gốc $O$",
+      "$b$ là số vô tỉ"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "solution": "Ta có $b = -\\sqrt{9} = -3$.\na) Đúng: $-3{,}2 < -3$.\nb) Sai: $|a| = 3{,}2$ và $|b| = 3$ nên $|a| > |b|$.\nc) Đúng: $a$ là số âm.\nd) Sai: $b = -3$ là số hữu tỉ.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Rational('-3.2') < -sqrt(9)",
+        "Abs(Rational('-3.2')) < Abs(-sqrt(9))",
+        "Rational('-3.2') < 0",
+        "Not(Contains(-sqrt(9), Rationals))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0011",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Mỗi số thực đều được biểu diễn bởi một điểm trên trục số",
+      "Hai số đối nhau có giá trị tuyệt đối bằng nhau",
+      "$|a| = a$ với mọi số thực $a$",
+      "Có số thực không phải là số hữu tỉ"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: đây là tính chất của trục số thực.\nb) Đúng: hai điểm biểu diễn hai số đối nhau cách đều gốc $O$.\nc) Sai: chẳng hạn $a = -2$ thì $|a| = 2 \\ne a$.\nd) Đúng: các số vô tỉ, chẳng hạn $\\sqrt{2}$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        null,
+        "Eq(Abs(x), Abs(-x))",
+        "Eq(Abs(-2), -2)",
+        "Not(Contains(sqrt(2), Rationals))"
+      ]
+    },
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0012",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "mcq",
+    "level": "van_dung",
+    "content": "Tất cả các số thực $x$ thoả mãn $|x| = 3{,}7$ là:",
+    "options": [
+      "$x = 3{,}7$",
+      "$x = -3{,}7$",
+      "$x = 3{,}7$ hoặc $x = -3{,}7$",
+      "Không có số thực $x$ nào"
+    ],
+    "answer": 2,
+    "solution": "Có hai điểm trên trục số cách gốc $O$ một khoảng bằng $3{,}7$, đó là điểm $3{,}7$ và điểm $-3{,}7$.\nVậy $x = 3{,}7$ hoặc $x = -3{,}7$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solveset(Abs(x)-Rational('3.7'), x, Reals)",
+      "options": [
+        "FiniteSet(Rational('3.7'))",
+        "FiniteSet(Rational('-3.7'))",
+        "FiniteSet(Rational('3.7'),Rational('-3.7'))",
+        "set()"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0013",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Có bao nhiêu số nguyên $x$ thoả mãn $\\sqrt{5} < x < \\sqrt{50}$?",
+    "options": null,
+    "answer": "5",
+    "solution": "$4 < 5 < 9$ nên $2 < \\sqrt{5} < 3$; $49 < 50 < 64$ nên $7 < \\sqrt{50} < 8$.\nCác số nguyên $x$ thoả mãn: $3; 4; 5; 6; 7$. Vậy có $5$ số.",
+    "source": "ai",
+    "verify": {
+      "expr": "floor(sqrt(50))-floor(sqrt(5))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0014",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Trên trục số, điểm $A$ biểu diễn số $-2{,}3$ và điểm $B$ biểu diễn số $1{,}9$. Tính độ dài đoạn thẳng $AB$ (theo đơn vị của trục số).",
+    "options": null,
+    "answer": "4,2",
+    "solution": "Gốc $O$ nằm giữa $A$ và $B$ nên $AB = OA + OB = |-2{,}3| + |1{,}9| = 2{,}3 + 1{,}9 = 4{,}2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Abs(Rational('-2.3')-Rational('1.9'))"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0015",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tìm chữ số thích hợp thay cho dấu $*$ để $-5{,}08 < -5{,}{*}(2)$.",
+    "options": null,
+    "answer": "0",
+    "solution": "Hai số đều âm nên cần $5{,}08 > 5{,}{*}(2)$.\nNếu $* = 0$ thì $5{,}0(2) = 5{,}0222\\ldots < 5{,}08$ (thoả mãn).\nNếu $*$ từ $1$ trở lên thì $5{,}{*}(2) > 5{,}1 > 5{,}08$ (không thoả mãn). Vậy chữ số cần tìm là $0$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Sum(Piecewise((k+10, Rational('5.08') > 5+k/10+Rational(2,90)), (0, True)), (k, 0, 9)).doit()-10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0016",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tìm số thực $x$ lớn nhất thoả mãn $|x - 1| = 4$.",
+    "options": null,
+    "answer": "5",
+    "solution": "$|x - 1| = 4$ nên $x - 1 = 4$ hoặc $x - 1 = -4$.\nSuy ra $x = 5$ hoặc $x = -3$. Số lớn nhất là $5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Max(1+4, 1-4)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B07-0017",
+    "lesson_id": "t7-b07",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tìm giá trị nhỏ nhất của biểu thức $|x + 2| + 3$ khi $x$ là số thực tuỳ ý.",
+    "options": null,
+    "answer": "3",
+    "solution": "Giá trị tuyệt đối là khoảng cách nên $|x + 2| \\ge 0$ với mọi $x$.\nDo đó $|x + 2| + 3 \\ge 3$, dấu bằng xảy ra khi $x = -2$.\nVậy giá trị nhỏ nhất là $3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Abs(-2+2)+3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]
