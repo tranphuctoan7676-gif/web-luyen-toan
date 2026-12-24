@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "T7-B20-0001",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Tỉ lệ thức là:",
+    "options": [
+      "Đẳng thức của hai tích $a \\cdot b = c \\cdot d$",
+      "Tỉ số của hai số nguyên",
+      "Đẳng thức của hai tỉ số $\\dfrac{a}{b} = \\dfrac{c}{d}$",
+      "Tổng của hai tỉ số $\\dfrac{a}{b} + \\dfrac{c}{d}$"
+    ],
+    "answer": 2,
+    "solution": "Tỉ lệ thức là đẳng thức của hai tỉ số $\\dfrac{a}{b} = \\dfrac{c}{d}$, còn được viết dưới dạng $a : b = c : d$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B20-0002",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Nếu $\\dfrac{a}{b} = \\dfrac{c}{d}$ thì:",
+    "options": [
+      "$ad = bc$",
+      "$ab = cd$",
+      "$ac = bd$",
+      "$a + d = b + c$"
+    ],
+    "answer": 0,
+    "solution": "Tính chất của tỉ lệ thức: nếu $\\dfrac{a}{b} = \\dfrac{c}{d}$ thì $ad = bc$ (hai tích chéo bằng nhau).",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B20-0003",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Tỉ số nào sau đây lập với tỉ số $6 : 9$ thành một tỉ lệ thức?",
+    "options": [
+      "$9 : 6$",
+      "$0{,}8 : 1{,}2$",
+      "$3 : 4$",
+      "$12 : 16$"
+    ],
+    "answer": 1,
+    "solution": "$6 : 9 = \\dfrac{2}{3}$ và $0{,}8 : 1{,}2 = \\dfrac{8}{12} = \\dfrac{2}{3}$. Vậy $6 : 9 = 0{,}8 : 1{,}2$.\nCác tỉ số còn lại: $9 : 6 = \\dfrac{3}{2}$; $3 : 4 = \\dfrac{3}{4}$; $12 : 16 = \\dfrac{3}{4}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(6,9)",
+      "options": [
+        "Rational(9,6)",
+        "Rational('0.8')/Rational('1.2')",
+        "Rational(3,4)",
+        "Rational(12,16)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B20-0004",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Tìm $x$ trong tỉ lệ thức $\\dfrac{x}{8} = \\dfrac{-3}{4}$.",
+    "options": null,
+    "answer": "-6",
+    "solution": "$x = \\dfrac{8 \\cdot (-3)}{4} = -6$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve(x/8+Rational(3,4), x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B20-0005",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm $x$ trong tỉ lệ thức $\\dfrac{6}{x} = \\dfrac{18}{-21}$.",
+    "options": null,
+    "answer": "-7",
+    "solution": "$x = \\dfrac{6 \\cdot (-21)}{18} = -7$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(6*(-21),18)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B20-0006",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm $x$ trong tỉ lệ thức $\\dfrac{x}{3{,}5} = \\dfrac{4}{10}$ (viết kết quả dưới dạng số thập phân).",
+    "options": null,
+    "answer": "1,4",
+    "solution": "$x = \\dfrac{3{,}5 \\cdot 4}{10} = 1{,}4$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('3.5')*4/10"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B20-0007",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Thay tỉ số $\\dfrac{-2}{5} : 0{,}3$ bằng tỉ số giữa hai số nguyên, ta được:",
+    "options": [
+      "$-3 : 4$",
+      "$-2 : 15$",
+      "$4 : 3$",
+      "$-4 : 3$"
+    ],
+    "answer": 3,
+    "solution": "$\\dfrac{-2}{5} : 0{,}3 = \\dfrac{-2}{5} : \\dfrac{3}{10} = \\dfrac{-2}{5} \\cdot \\dfrac{10}{3} = \\dfrac{-4}{3}$, tức là $-4 : 3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-2,5)/Rational('0.3')",
+      "options": [
+        "Rational(-3,4)",
+        "Rational(-2,15)",
+        "Rational(4,3)",
+        "Rational(-4,3)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B20-0008",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Từ đẳng thức $3 \\cdot 20 = 4 \\cdot 15$, tỉ lệ thức nào sau đây không lập được?",
+    "options": [
+      "$\\dfrac{3}{20} = \\dfrac{4}{15}$",
+      "$\\dfrac{3}{4} = \\dfrac{15}{20}$",
+      "$\\dfrac{3}{15} = \\dfrac{4}{20}$",
+      "$\\dfrac{20}{4} = \\dfrac{15}{3}$"
+    ],
+    "answer": 0,
+    "solution": "Nếu $\\dfrac{3}{20} = \\dfrac{4}{15}$ thì $3 \\cdot 15 = 20 \\cdot 4$, tức là $45 = 80$ (vô lí). Vậy không lập được tỉ lệ thức này.\nBa tỉ lệ thức còn lại đều có hai tích chéo là $3 \\cdot 20$ và $4 \\cdot 15$ nên đúng.",
+    "source": "ai",
+    "verify": {
+      "expr": "False",
+      "options": [
+        "Eq(Rational(3,20), Rational(4,15))",
+        "Eq(Rational(3,4), Rational(15,20))",
+        "Eq(Rational(3,15), Rational(4,20))",
+        "Eq(Rational(20,4), Rational(15,3))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B20-0009",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$4 : 20 = 0{,}5 : 2{,}5$",
+      "$\\dfrac{3}{5} : \\dfrac{3}{2} = 2 : 5$",
+      "Từ $2x = 5y$ ($x, y \\ne 0$) suy ra $\\dfrac{x}{y} = \\dfrac{2}{5}$",
+      "Hai tỉ số $12 : 30$ và $2{,}5 : 6{,}25$ lập thành một tỉ lệ thức"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: cùng bằng $\\dfrac{1}{5}$.\nb) Đúng: $\\dfrac{3}{5} \\cdot \\dfrac{2}{3} = \\dfrac{2}{5}$.\nc) Sai: từ $2x = 5y$ suy ra $\\dfrac{x}{y} = \\dfrac{5}{2}$.\nd) Đúng: cùng bằng $\\dfrac{2}{5}$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Rational(4,20), Rational('0.5')/Rational('2.5'))",
+        "Eq(Rational(3,5)/Rational(3,2), Rational(2,5))",
+        "Eq(Rational(5,2), Rational(2,5))",
+        "Eq(Rational(12,30), Rational('2.5')/Rational('6.25'))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B20-0010",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Để pha nước muối sinh lí, cứ $3$ lít nước tinh khiết thì pha với $27$ g muối. Nếu có $63$ g muối thì cần pha với bao nhiêu lít nước tinh khiết?",
+    "options": null,
+    "answer": "7",
+    "solution": "Gọi $x$ (lít) là lượng nước cần dùng. Ta có tỉ lệ thức $\\dfrac{x}{63} = \\dfrac{3}{27}$.\n$x = \\dfrac{63 \\cdot 3}{27} = 7$ (lít).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(63*3,27)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B20-0011",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tỉ số giữa chiều rộng và chiều dài của lá quốc kì Việt Nam luôn bằng $2 : 3$. Một lá quốc kì có chiều dài $1{,}8$ m thì có chiều rộng bao nhiêu mét?",
+    "options": null,
+    "answer": "1,2",
+    "solution": "Gọi $x$ (m) là chiều rộng. Ta có $\\dfrac{x}{1{,}8} = \\dfrac{2}{3}$.\n$x = \\dfrac{1{,}8 \\cdot 2}{3} = 1{,}2$ (m).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('1.8')*2/3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B20-0012",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tìm $x$, biết $\\dfrac{x + 1}{4} = \\dfrac{9}{6}$.",
+    "options": null,
+    "answer": "5",
+    "solution": "$x + 1 = \\dfrac{4 \\cdot 9}{6} = 6$, suy ra $x = 5$.",
+    "source": "ai",
+    "verify": {
+      "expr": "solve((x+1)/4-Rational(9,6), x)[0]"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B20-0013",
+    "lesson_id": "t7-b20",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Tìm số dương $x$, biết $\\dfrac{x}{4} = \\dfrac{9}{x}$.",
+    "options": null,
+    "answer": "6",
+    "solution": "$x \\cdot x = 4 \\cdot 9 = 36$, tức là $x^2 = 36$.\nVì $x > 0$ nên $x = \\sqrt{36} = 6$.",
+    "source": "ai",
+    "verify": {
+      "expr": "sqrt(4*9)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B21-0001",
+    "lesson_id": "t7-b21",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Từ tỉ lệ thức $\\dfrac{a}{b} = \\dfrac{c}{d}$ (giả thiết các tỉ số đều có nghĩa), suy ra:",
+    "options": [
+      "$\\dfrac{a}{b} = \\dfrac{a + c}{b - d}$",
+      "$\\dfrac{a}{b} = \\dfrac{a \\cdot c}{b \\cdot d}$",
+      "$\\dfrac{a}{b} = \\dfrac{a - c}{b + d}$",
+      "$\\dfrac{a}{b} = \\dfrac{a + c}{b + d}$"
+    ],
+    "answer": 3,
+    "solution": "Tính chất của dãy hai tỉ số bằng nhau: $\\dfrac{a}{b} = \\dfrac{c}{d} = \\dfrac{a + c}{b + d} = \\dfrac{a - c}{b - d}$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B21-0002",
+    "lesson_id": "t7-b21",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Ba số $x$, $y$, $z$ tỉ lệ với các số $2$; $3$; $5$. Cách viết nào sau đây đúng?",
+    "options": [
+      "$2x = 3y = 5z$",
+      "$\\dfrac{x}{5} = \\dfrac{y}{3} = \\dfrac{z}{2}$",
+      "$\\dfrac{x}{2} = \\dfrac{y}{3} = \\dfrac{z}{5}$",
+      "$x + 2 = y + 3 = z + 5$"
+    ],
+    "answer": 2,
+    "solution": "$x$, $y$, $z$ tỉ lệ với $2$; $3$; $5$ nghĩa là $\\dfrac{x}{2} = \\dfrac{y}{3} = \\dfrac{z}{5}$, hay viết $x : y : z = 2 : 3 : 5$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B21-0003",
+    "lesson_id": "t7-b21",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Cho $\\dfrac{x}{4} = \\dfrac{y}{7} = 3$. Tính $x + y$.",
+    "options": null,
+    "answer": "33",
+    "solution": "$x = 4 \\cdot 3 = 12$; $y = 7 \\cdot 3 = 21$.\n$x + y = 33$.",
+    "source": "ai",
+    "verify": {
+      "expr": "4*3+7*3"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B21-0004",
+    "lesson_id": "t7-b21",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm $x$, biết $\\dfrac{x}{5} = \\dfrac{y}{8}$ và $x + y = 39$.",
+    "options": null,
+    "answer": "15",
+    "solution": "$\\dfrac{x}{5} = \\dfrac{y}{8} = \\dfrac{x + y}{5 + 8} = \\dfrac{39}{13} = 3$.\n$x = 3 \\cdot 5 = 15$.",
+    "source": "ai",
+    "verify": {
+      "expr": "5*Rational(39,5+8)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B21-0005",
+    "lesson_id": "t7-b21",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm $y$, biết $\\dfrac{x}{11} = \\dfrac{y}{15}$ và $x - y = 8$.",
+    "options": null,
+    "answer": "-30",
+    "solution": "$\\dfrac{x}{11} = \\dfrac{y}{15} = \\dfrac{x - y}{11 - 15} = \\dfrac{8}{-4} = -2$.\n$y = -2 \\cdot 15 = -30$.",
+    "source": "ai",
+    "verify": {
+      "expr": "15*Rational(8,11-15)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B21-0006",
+    "lesson_id": "t7-b21",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Tìm $x$, biết $\\dfrac{x}{y} = \\dfrac{5}{3}$ và $x + y = 24$.",
+    "options": null,
+    "answer": "15",
+    "solution": "Từ $\\dfrac{x}{y} = \\dfrac{5}{3}$ suy ra $\\dfrac{x}{5} = \\dfrac{y}{3} = \\dfrac{x + y}{5 + 3} = \\dfrac{24}{8} = 3$.\n$x = 3 \\cdot 5 = 15$.",
+    "source": "ai",
+    "verify": {
+      "expr": "5*Rational(24,8)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B21-0007",
+    "lesson_id": "t7-b21",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Cho $\\dfrac{x}{2} = \\dfrac{y}{3} = \\dfrac{z}{4}$ và $x + y + z = 27$. Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "Mỗi tỉ số trong dãy đều bằng $3$",
+      "$x = 6$",
+      "$y = 12$",
+      "$z - x = 6$"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "$\\dfrac{x}{2} = \\dfrac{y}{3} = \\dfrac{z}{4} = \\dfrac{x + y + z}{2 + 3 + 4} = \\dfrac{27}{9} = 3$ nên $x = 6$, $y = 9$, $z = 12$.\na) Đúng.\nb) Đúng.\nc) Sai: $y = 9$.\nd) Đúng: $12 - 6 = 6$.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(Rational(27,9), 3)",
+        "Eq(2*Rational(27,9), 6)",
+        "Eq(3*Rational(27,9), 12)",
+        "Eq(4*Rational(27,9)-2*Rational(27,9), 6)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B21-0008",
+    "lesson_id": "t7-b21",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Ba lớp 7A, 7B, 7C được giao trồng $120$ cây. Số cây trồng được của ba lớp tỉ lệ với $7$; $8$; $9$. Lớp 7C trồng được bao nhiêu cây?",
+    "options": null,
+    "answer": "45",
+    "solution": "Gọi $x$, $y$, $z$ (cây) lần lượt là số cây trồng được của ba lớp. Ta có $\\dfrac{x}{7} = \\dfrac{y}{8} = \\dfrac{z}{9} = \\dfrac{x + y + z}{7 + 8 + 9} = \\dfrac{120}{24} = 5$.\nLớp 7C trồng được $z = 5 \\cdot 9 = 45$ (cây).",
+    "source": "ai",
+    "verify": {
+      "expr": "9*Rational(120,24)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B21-0009",
+    "lesson_id": "t7-b21",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Độ dài ba cạnh của một tam giác tỉ lệ với $3$; $5$; $7$. Biết cạnh lớn nhất dài hơn cạnh nhỏ nhất $12$ cm. Chu vi tam giác bằng bao nhiêu xentimét?",
+    "options": null,
+    "answer": "45",
+    "solution": "Gọi độ dài ba cạnh là $x$, $y$, $z$ (cm) với $\\dfrac{x}{3} = \\dfrac{y}{5} = \\dfrac{z}{7} = \\dfrac{z - x}{7 - 3} = \\dfrac{12}{4} = 3$.\n$x = 9$, $y = 15$, $z = 21$. Chu vi: $9 + 15 + 21 = 45$ (cm).",
+    "source": "ai",
+    "verify": {
+      "expr": "(3+5+7)*Rational(12,7-3)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B21-0010",
+    "lesson_id": "t7-b21",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Tỉ số giữa số sản phẩm làm được của người thứ nhất và người thứ hai là $0{,}9$. Biết người thứ hai làm nhiều hơn người thứ nhất $12$ sản phẩm. Người thứ hai làm được bao nhiêu sản phẩm?",
+    "options": null,
+    "answer": "120",
+    "solution": "Gọi số sản phẩm của người thứ nhất, thứ hai là $x$, $y$. Ta có $\\dfrac{x}{y} = 0{,}9 = \\dfrac{9}{10}$ nên $\\dfrac{x}{9} = \\dfrac{y}{10} = \\dfrac{y - x}{10 - 9} = \\dfrac{12}{1} = 12$.\n$y = 12 \\cdot 10 = 120$ (sản phẩm).",
+    "source": "ai",
+    "verify": {
+      "expr": "10*Rational(12,1)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B21-0011",
+    "lesson_id": "t7-b21",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho $\\dfrac{x}{2} = \\dfrac{y}{3} = \\dfrac{z}{4}$ và $x + 2y - 3z = -20$. Tính $x + y + z$.",
+    "options": null,
+    "answer": "45",
+    "solution": "$\\dfrac{x}{2} = \\dfrac{2y}{6} = \\dfrac{3z}{12} = \\dfrac{x + 2y - 3z}{2 + 6 - 12} = \\dfrac{-20}{-4} = 5$.\n$x = 10$, $y = 15$, $z = 20$ nên $x + y + z = 45$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(2+3+4)*Rational(-20,2+6-12)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B21-0012",
+    "lesson_id": "t7-b21",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Cho $\\dfrac{x}{2} = \\dfrac{y}{3}$, $\\dfrac{y}{4} = \\dfrac{z}{5}$ và $x + y + z = 70$. Tìm $z$.",
+    "options": null,
+    "answer": "30",
+    "solution": "$\\dfrac{x}{2} = \\dfrac{y}{3}$ suy ra $\\dfrac{x}{8} = \\dfrac{y}{12}$; $\\dfrac{y}{4} = \\dfrac{z}{5}$ suy ra $\\dfrac{y}{12} = \\dfrac{z}{15}$.\n$\\dfrac{x}{8} = \\dfrac{y}{12} = \\dfrac{z}{15} = \\dfrac{x + y + z}{8 + 12 + 15} = \\dfrac{70}{35} = 2$.\n$z = 2 \\cdot 15 = 30$.",
+    "source": "ai",
+    "verify": {
+      "expr": "15*Rational(70,8+12+15)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B22-0001",
+    "lesson_id": "t7-b22",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $a$ ($a \\ne 0$) khi:",
+    "options": [
+      "$y = \\dfrac{a}{x}$",
+      "$y = ax$",
+      "$y = a + x$",
+      "$xy = a$"
+    ],
+    "answer": 1,
+    "solution": "Nếu $y$ liên hệ với $x$ theo công thức $y = ax$ ($a$ là hằng số khác $0$) thì $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $a$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B22-0002",
+    "lesson_id": "t7-b22",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Công thức nào sau đây cho biết $y$ tỉ lệ thuận với $x$?",
+    "options": [
+      "$y = \\dfrac{5}{x}$",
+      "$y = x + 5$",
+      "$y = -3x$",
+      "$xy = 2$"
+    ],
+    "answer": 2,
+    "solution": "$y = -3x$ có dạng $y = ax$ với $a = -3 \\ne 0$ nên $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $-3$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B22-0003",
+    "lesson_id": "t7-b22",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Biết $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $6$. Tính $y$ khi $x = -2$.",
+    "options": null,
+    "answer": "-12",
+    "solution": "$y = 6x$. Khi $x = -2$ thì $y = 6 \\cdot (-2) = -12$.",
+    "source": "ai",
+    "verify": {
+      "expr": "6*(-2)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B22-0004",
+    "lesson_id": "t7-b22",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho $x$ và $y$ là hai đại lượng tỉ lệ thuận, $y = -15$ khi $x = 3$. Tính $y$ khi $x = 4$.",
+    "options": null,
+    "answer": "-20",
+    "solution": "Hệ số tỉ lệ: $a = \\dfrac{y}{x} = \\dfrac{-15}{3} = -5$ nên $y = -5x$.\nKhi $x = 4$ thì $y = -20$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(-15,3)*4"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B22-0005",
+    "lesson_id": "t7-b22",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Biết $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $\\dfrac{2}{3}$. Khi đó $x$ tỉ lệ thuận với $y$ theo hệ số tỉ lệ:",
+    "options": [
+      "$\\dfrac{2}{3}$",
+      "$-\\dfrac{2}{3}$",
+      "$-\\dfrac{3}{2}$",
+      "$\\dfrac{3}{2}$"
+    ],
+    "answer": 3,
+    "solution": "$y = \\dfrac{2}{3}x$ suy ra $x = \\dfrac{3}{2}y$. Hệ số tỉ lệ là $\\dfrac{3}{2}$.",
+    "source": "ai",
+    "verify": {
+      "expr": "1/Rational(2,3)",
+      "options": [
+        "Rational(2,3)",
+        "Rational(-2,3)",
+        "Rational(-3,2)",
+        "Rational(3,2)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B22-0006",
+    "lesson_id": "t7-b22",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Các giá trị tương ứng của $x$ và $y$ được cho theo từng cặp $(x; y)$. Trường hợp nào $x$ và $y$ có thể là hai đại lượng tỉ lệ thuận?",
+    "options": [
+      "$(2; 6),\\ (3; 9),\\ (5; 15)$",
+      "$(2; 6),\\ (3; 4),\\ (6; 2)$",
+      "$(2; 4),\\ (3; 5),\\ (5; 7)$",
+      "$(1; 1),\\ (2; 4),\\ (3; 9)$"
+    ],
+    "answer": 0,
+    "solution": "Hai đại lượng tỉ lệ thuận thì tỉ số hai giá trị tương ứng không đổi.\nChỉ có trường hợp $\\dfrac{6}{2} = \\dfrac{9}{3} = \\dfrac{15}{5} = 3$ thoả mãn.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "And(Eq(Rational(6,2), Rational(9,3)), Eq(Rational(9,3), Rational(15,5)))",
+        "And(Eq(Rational(6,2), Rational(4,3)), Eq(Rational(4,3), Rational(2,6)))",
+        "And(Eq(Rational(4,2), Rational(5,3)), Eq(Rational(5,3), Rational(7,5)))",
+        "And(Eq(Rational(1,1), Rational(4,2)), Eq(Rational(4,2), Rational(9,3)))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B22-0007",
+    "lesson_id": "t7-b22",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Một ô tô chạy với vận tốc không đổi $60$ km/h. Gọi $s$ (km) là quãng đường ô tô đi được trong thời gian $t$ (giờ). Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$s$ tỉ lệ thuận với $t$ theo hệ số tỉ lệ $60$",
+      "$t$ tỉ lệ thuận với $s$ theo hệ số tỉ lệ $60$",
+      "Trong $1{,}5$ giờ ô tô đi được $90$ km",
+      "Khi thời gian tăng lên $3$ lần thì quãng đường tăng lên $3$ lần"
+    ],
+    "answer": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "solution": "a) Đúng: $s = 60t$.\nb) Sai: $t = \\dfrac{1}{60}s$ nên hệ số tỉ lệ là $\\dfrac{1}{60}$.\nc) Đúng: $60 \\cdot 1{,}5 = 90$ (km).\nd) Đúng: tính chất của hai đại lượng tỉ lệ thuận.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(60*t/t, 60)",
+        "Eq(Rational(1,60), 60)",
+        "Eq(60*Rational('1.5'), 90)",
+        "Eq(60*(3*t), 3*(60*t))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B22-0008",
+    "lesson_id": "t7-b22",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Cứ $4{,}5$ kg củ sắn dây tươi thì thu được khoảng $1$ kg bột. Để thu được khoảng $40$ kg bột sắn dây thì cần khoảng bao nhiêu ki-lô-gam củ sắn dây tươi?",
+    "options": null,
+    "answer": "180",
+    "solution": "Khối lượng củ tươi tỉ lệ thuận với khối lượng bột theo hệ số tỉ lệ $4{,}5$.\nKhối lượng củ tươi cần dùng: $4{,}5 \\cdot 40 = 180$ (kg).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational('4.5')*40"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B22-0009",
+    "lesson_id": "t7-b22",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Hai thanh kim loại đồng chất có thể tích lần lượt là $12$ cm³ và $17$ cm³. Biết thanh thứ hai nặng hơn thanh thứ nhất $45$ g. Thanh thứ nhất nặng bao nhiêu gam?",
+    "options": null,
+    "answer": "108",
+    "solution": "Khối lượng $x$, $y$ (g) của hai thanh tỉ lệ thuận với thể tích: $\\dfrac{x}{12} = \\dfrac{y}{17} = \\dfrac{y - x}{17 - 12} = \\dfrac{45}{5} = 9$.\n$x = 9 \\cdot 12 = 108$ (g).",
+    "source": "ai",
+    "verify": {
+      "expr": "12*Rational(45,17-12)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B22-0010",
+    "lesson_id": "t7-b22",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Chia $560$ quyển vở cho ba lớp 7A, 7B, 7C tỉ lệ thuận với số học sinh của mỗi lớp. Biết sĩ số của ba lớp lần lượt là $35$; $36$; $41$. Lớp 7B nhận được bao nhiêu quyển vở?",
+    "options": null,
+    "answer": "180",
+    "solution": "Gọi $x$, $y$, $z$ (quyển) là số vở của ba lớp: $\\dfrac{x}{35} = \\dfrac{y}{36} = \\dfrac{z}{41} = \\dfrac{x + y + z}{35 + 36 + 41} = \\dfrac{560}{112} = 5$.\nLớp 7B nhận được $y = 5 \\cdot 36 = 180$ (quyển).",
+    "source": "ai",
+    "verify": {
+      "expr": "36*Rational(560,35+36+41)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B22-0011",
+    "lesson_id": "t7-b22",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Biết $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $4$ và $x$ tỉ lệ thuận với $z$ theo hệ số tỉ lệ $-3$. Khi đó $y$ tỉ lệ thuận với $z$ theo hệ số tỉ lệ nào?",
+    "options": null,
+    "answer": "-12",
+    "solution": "$y = 4x$ và $x = -3z$ nên $y = 4 \\cdot (-3z) = -12z$.\nHệ số tỉ lệ là $-12$.",
+    "source": "ai",
+    "verify": {
+      "expr": "4*(-3)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B23-0001",
+    "lesson_id": "t7-b23",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ $a$ ($a \\ne 0$) khi:",
+    "options": [
+      "$y = ax$",
+      "$y = \\dfrac{a}{x}$",
+      "$y = \\dfrac{x}{a}$",
+      "$y = a - x$"
+    ],
+    "answer": 1,
+    "solution": "Nếu $y$ liên hệ với $x$ theo công thức $y = \\dfrac{a}{x}$ ($a$ là hằng số khác $0$) thì $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $a$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B23-0002",
+    "lesson_id": "t7-b23",
+    "grade": 7,
+    "type": "short",
+    "level": "nhan_biet",
+    "content": "Biết $x$ và $y$ tỉ lệ nghịch với nhau, $y = 5$ khi $x = 4$. Tìm hệ số tỉ lệ $a$ trong công thức $y = \\dfrac{a}{x}$.",
+    "options": null,
+    "answer": "20",
+    "solution": "$a = xy = 4 \\cdot 5 = 20$.",
+    "source": "ai",
+    "verify": {
+      "expr": "4*5"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B23-0003",
+    "lesson_id": "t7-b23",
+    "grade": 7,
+    "type": "mcq",
+    "level": "nhan_biet",
+    "content": "Hai đại lượng $x$ và $y$ tỉ lệ nghịch với nhau, $x_1$, $x_2$ là hai giá trị khác nhau của $x$ và $y_1$, $y_2$ là hai giá trị tương ứng của $y$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$\\dfrac{y_1}{x_1} = \\dfrac{y_2}{x_2}$",
+      "$x_1 y_1 = x_2 y_2$",
+      "$\\dfrac{y_1}{y_2} = \\dfrac{x_1}{x_2}$",
+      "$x_1 + y_1 = x_2 + y_2$"
+    ],
+    "answer": 1,
+    "solution": "Hai đại lượng tỉ lệ nghịch thì tích hai giá trị tương ứng luôn không đổi (bằng hệ số tỉ lệ): $x_1 y_1 = x_2 y_2 = a$.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B23-0004",
+    "lesson_id": "t7-b23",
+    "grade": 7,
+    "type": "short",
+    "level": "thong_hieu",
+    "content": "Cho $x$ và $y$ là hai đại lượng tỉ lệ nghịch, $y = -6$ khi $x = 3$. Tính $y$ khi $x = -9$.",
+    "options": null,
+    "answer": "2",
+    "solution": "$a = xy = 3 \\cdot (-6) = -18$ nên $y = \\dfrac{-18}{x}$.\nKhi $x = -9$ thì $y = \\dfrac{-18}{-9} = 2$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(3*(-6),-9)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B23-0005",
+    "lesson_id": "t7-b23",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Các giá trị tương ứng của $x$ và $y$ được cho theo từng cặp $(x; y)$. Trường hợp nào $x$ và $y$ có thể là hai đại lượng tỉ lệ nghịch?",
+    "options": [
+      "$(4; 30),\\ (8; 15),\\ (24; 5)$",
+      "$(3; 160),\\ (6; 80),\\ (16; 40)$",
+      "$(2; 4),\\ (3; 6),\\ (5; 10)$",
+      "$(1; 9),\\ (2; 8),\\ (3; 7)$"
+    ],
+    "answer": 0,
+    "solution": "Hai đại lượng tỉ lệ nghịch thì tích hai giá trị tương ứng không đổi.\n$4 \\cdot 30 = 8 \\cdot 15 = 24 \\cdot 5 = 120$ nên trường hợp này thoả mãn.\nCác trường hợp còn lại: $3 \\cdot 160 = 480 \\ne 16 \\cdot 40 = 640$; $2 \\cdot 4 \\ne 3 \\cdot 6$; $1 \\cdot 9 \\ne 2 \\cdot 8$.",
+    "source": "ai",
+    "verify": {
+      "expr": "True",
+      "options": [
+        "And(Eq(4*30, 8*15), Eq(8*15, 24*5))",
+        "And(Eq(3*160, 6*80), Eq(6*80, 16*40))",
+        "And(Eq(2*4, 3*6), Eq(3*6, 5*10))",
+        "And(Eq(1*9, 2*8), Eq(2*8, 3*7))"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B23-0006",
+    "lesson_id": "t7-b23",
+    "grade": 7,
+    "type": "true_false",
+    "level": "thong_hieu",
+    "content": "Các hình chữ nhật có cùng diện tích $24$ cm², chiều dài $x$ (cm) và chiều rộng $y$ (cm). Xét tính đúng, sai của các khẳng định sau:",
+    "options": [
+      "$x$ và $y$ là hai đại lượng tỉ lệ nghịch",
+      "Hệ số tỉ lệ là $24$",
+      "Khi $x = 8$ thì $y = 4$",
+      "Nếu chiều dài tăng lên $2$ lần thì chiều rộng giảm đi $2$ lần"
+    ],
+    "answer": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "solution": "a) Đúng: $xy = 24$ nên $y = \\dfrac{24}{x}$.\nb) Đúng.\nc) Sai: khi $x = 8$ thì $y = 24 : 8 = 3$.\nd) Đúng: tính chất của hai đại lượng tỉ lệ nghịch.",
+    "source": "ai",
+    "verify": {
+      "statements": [
+        "Eq(x*(24/x), 24)",
+        "Eq(x*(24/x), 24)",
+        "Eq(Rational(24,8), 4)",
+        "Eq(24/(2*x), (24/x)/2)"
+      ]
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B23-0007",
+    "lesson_id": "t7-b23",
+    "grade": 7,
+    "type": "mcq",
+    "level": "thong_hieu",
+    "content": "Hai đại lượng nào sau đây tỉ lệ nghịch với nhau?",
+    "options": [
+      "Số quyển vở mua được và số tiền phải trả (giá mỗi quyển không đổi)",
+      "Quãng đường đi được và thời gian đi (vận tốc không đổi)",
+      "Vận tốc và thời gian đi trên cùng một quãng đường",
+      "Chu vi hình vuông và độ dài cạnh của nó"
+    ],
+    "answer": 2,
+    "solution": "Trên cùng quãng đường $s$ không đổi: $t = \\dfrac{s}{v}$ nên vận tốc và thời gian tỉ lệ nghịch với nhau.\nCác cặp đại lượng còn lại tỉ lệ thuận với nhau.",
+    "source": "ai",
+    "checks": {
+      "sympy": "not_applicable",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B23-0008",
+    "lesson_id": "t7-b23",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Bốn người thợ cùng làm sẽ xây xong một bức tường trong $9$ ngày. Hỏi $12$ người thợ cùng làm sẽ xây xong bức tường đó trong bao nhiêu ngày (biết năng suất lao động của mỗi người như nhau)?",
+    "options": null,
+    "answer": "3",
+    "solution": "Số người thợ và thời gian xây xong là hai đại lượng tỉ lệ nghịch.\nGọi $x$ (ngày) là thời gian cần tìm: $12 \\cdot x = 4 \\cdot 9 = 36$, suy ra $x = 3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(4*9,12)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B23-0009",
+    "lesson_id": "t7-b23",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Một nhà thầu ước tính hoàn thành một công trình trong $15$ tháng với $160$ công nhân. Nếu phải hoàn thành trong $12$ tháng thì cần thêm bao nhiêu công nhân (biết năng suất lao động của mỗi công nhân như nhau)?",
+    "options": null,
+    "answer": "40",
+    "solution": "Số công nhân và thời gian hoàn thành tỉ lệ nghịch: $12 \\cdot x = 15 \\cdot 160 = 2\\,400$, suy ra $x = 200$ (công nhân).\nSố công nhân cần thêm: $200 - 160 = 40$ (công nhân).",
+    "source": "ai",
+    "verify": {
+      "expr": "Rational(15*160,12)-160"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B23-0010",
+    "lesson_id": "t7-b23",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung",
+    "content": "Giá một quyển vở loại 120 trang bằng $75\\%$ giá một quyển vở loại 200 trang. Với số tiền vừa đủ mua $18$ quyển vở loại 200 trang, có thể mua được bao nhiêu quyển vở loại 120 trang?",
+    "options": null,
+    "answer": "24",
+    "solution": "Với cùng số tiền, số quyển vở mua được và giá mỗi quyển tỉ lệ nghịch với nhau.\nGọi $x$ là số quyển vở loại 120 trang: $0{,}75 \\cdot x = 18$, suy ra $x = 24$.",
+    "source": "ai",
+    "verify": {
+      "expr": "18/Rational(75,100)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B23-0011",
+    "lesson_id": "t7-b23",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Ba đội máy cày làm trên ba cánh đồng cùng diện tích. Đội thứ nhất hoàn thành công việc trong $4$ ngày, đội thứ hai trong $6$ ngày, đội thứ ba trong $8$ ngày. Biết đội thứ nhất nhiều hơn đội thứ hai $4$ máy và năng suất các máy như nhau. Cả ba đội có bao nhiêu máy cày?",
+    "options": null,
+    "answer": "26",
+    "solution": "Gọi số máy của ba đội là $x$, $y$, $z$. Số máy và số ngày hoàn thành tỉ lệ nghịch nên $4x = 6y = 8z$.\nChia cho $24$: $\\dfrac{x}{6} = \\dfrac{y}{4} = \\dfrac{z}{3} = \\dfrac{x - y}{6 - 4} = \\dfrac{4}{2} = 2$.\n$x = 12$, $y = 8$, $z = 6$. Cả ba đội có $12 + 8 + 6 = 26$ (máy).",
+    "source": "ai",
+    "verify": {
+      "expr": "(6+4+3)*Rational(4,6-4)"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  },
+  {
+    "id": "T7-B23-0012",
+    "lesson_id": "t7-b23",
+    "grade": 7,
+    "type": "short",
+    "level": "van_dung_cao",
+    "content": "Biết $x$ tỉ lệ nghịch với $y$ theo hệ số tỉ lệ $12$ và $y$ tỉ lệ nghịch với $z$ theo hệ số tỉ lệ $4$. Khi đó $x$ tỉ lệ thuận với $z$ theo hệ số tỉ lệ nào?",
+    "options": null,
+    "answer": "3",
+    "solution": "$x = \\dfrac{12}{y}$ và $y = \\dfrac{4}{z}$.\n$x = 12 : \\dfrac{4}{z} = 3z$. Vậy $x$ tỉ lệ thuận với $z$ theo hệ số tỉ lệ $3$.",
+    "source": "ai",
+    "verify": {
+      "expr": "(12/(4/z))/z"
+    },
+    "checks": {
+      "sympy": "pass",
+      "ai_review": "pass"
+    }
+  }
+]
